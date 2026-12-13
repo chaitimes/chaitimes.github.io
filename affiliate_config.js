@@ -6,7 +6,7 @@
  * 未設定（空文字）の場合は、そのまま通常の検索URLへ遷移します。
  */
 window.AFFILIATE_CONFIG = {
-  amazonTag: '', // 例: 'tokyochaiwalk-22'
+  amazonTag: 'yangyang0217-22', // AmazonアソシエイトID
   rakutenId: ''  // 例: '12345678.abcdef01.12345678.abcdef01'
 };
 
