@@ -10,6 +10,7 @@
 """
 import argparse
 import hashlib
+import html
 import json
 import re
 import urllib.parse
@@ -164,6 +165,86 @@ def parse_js_array(raw_js: str) -> List[Dict[str, Any]]:
         return data
 
 
+def strip_html(raw_html: str) -> str:
+    """HTMLタグを除去し、HTMLエンティティをデコードして整形テキストを返す。"""
+    if not raw_html:
+        return ""
+    text = html.unescape(raw_html)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
+
+
+def split_title_and_source(raw_title: str, source_tag: str = "") -> Tuple[str, str]:
+    """
+    Google News RSS のタイトル末尾に付く ' - 配信元名' を分離し、
+    (クリーンな見出し, 配信元名) を返す。<source> タグがあればそれを優先する。
+    """
+    source = source_tag.strip()
+    clean_title = raw_title.strip()
+    if " - " in clean_title:
+        head, tail = clean_title.rsplit(" - ", 1)
+        if not source and tail.strip():
+            source = tail.strip()
+        if head.strip():
+            clean_title = head.strip()
+    return clean_title, (source or "外部メディア")
+
+
+def build_rss_article_texts(
+    raw_title: str,
+    description_html: str,
+    source_tag: str,
+    category: str,
+    date_str: str,
+    link: str,
+) -> Tuple[str, str, str]:
+    """
+    RSSアイテムから客観事実ベースの (summary, body, source_label) を生成する。
+    体験談や創作表現は一切入れず、配信元・公開日・カテゴリ・記事要点・元記事URL案内を明記する。
+    """
+    clean_title, publisher = split_title_and_source(raw_title, source_tag)
+    desc_text = strip_html(description_html)
+    # Google News の description はタイトルと配信元の繰り返しになることが多いため重複を除外
+    if desc_text:
+        normalized_desc = desc_text.replace(publisher, "").strip(" -|｜　")
+        if not normalized_desc or normalized_desc == clean_title or normalized_desc in raw_title:
+            desc_text = ""
+
+    summary_parts = [
+        f"{publisher}が{date_str}に公開した「{category}」カテゴリのチャイ関連トピックです。",
+        f"記事では「{clean_title}」について報じています。",
+    ]
+    if desc_text:
+        summary_parts.append(f"概要：{desc_text}")
+    else:
+        summary_parts.append("詳細な内容や最新情報は配信元の元記事にて確認できます。")
+    summary = "".join(summary_parts)
+
+    body_lines = [
+        f"【記事要点】",
+        f"{publisher}より{date_str}付で公開された「{clean_title}」に関するニュースです（カテゴリ：{category}）。",
+    ]
+    if desc_text:
+        body_lines.append(f"\n【RSS概要テキスト】\n{desc_text}")
+    body_lines.extend(
+        [
+            "",
+            "【掲載情報】",
+            f"・配信元：{publisher}",
+            f"・公開日：{date_str}",
+            f"・カテゴリ：{category}",
+            "",
+            "【元記事のご案内】",
+            "本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。",
+            f"{link}" if link else "（元記事URLの取得なし）",
+        ]
+    )
+    body = "\n".join(body_lines)
+    source_label = f"{publisher}（Google News RSS）"
+    return summary, body, source_label
+
+
 def fetch_rss(category: str, query: str, limit: int = 5) -> List[Dict[str, Any]]:
     q = urllib.parse.quote(query)
     url = f"https://news.google.com/rss/search?q={q}&hl=ja&gl=JP&ceid=JP:ja"
@@ -176,6 +257,8 @@ def fetch_rss(category: str, query: str, limit: int = 5) -> List[Dict[str, Any]]
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
         pub = (item.findtext("pubDate") or "").strip()
+        description_html = (item.findtext("description") or "").strip()
+        source_tag = (item.findtext("source") or "").strip()
         if not title:
             continue
         try:
@@ -186,6 +269,14 @@ def fetch_rss(category: str, query: str, limit: int = 5) -> List[Dict[str, Any]]
         digest = hashlib.sha1(title.encode("utf-8")).hexdigest()[:8]
         slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:24] or digest
         thumb, affiliate = enrich_item_metadata(title, category)
+        summary, body, source_label = build_rss_article_texts(
+            raw_title=title,
+            description_html=description_html,
+            source_tag=source_tag,
+            category=category,
+            date_str=date_str,
+            link=link,
+        )
         items.append({
             "id": f"rss-{slug}-{digest}",
             "date": date_str,
@@ -193,10 +284,10 @@ def fetch_rss(category: str, query: str, limit: int = 5) -> List[Dict[str, Any]]
             "area": "全国・東京",
             "thumb": thumb,
             "title": title,
-            "summary": title,
-            "body": f"{title}\n\n※ RSSフィードから自動取得した見出しです。詳細は元記事をご確認ください。",
+            "summary": summary,
+            "body": body,
             "url": link,
-            "source": "Google News RSS 自動取得",
+            "source": source_label,
             "affiliate": affiliate,
         })
     return items

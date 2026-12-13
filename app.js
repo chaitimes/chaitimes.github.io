@@ -70,56 +70,64 @@ document.querySelectorAll('[data-view]').forEach(btn => {
   });
 });
 
-/* 1. Editorial Hero Slides */
-const rawEntries = [
-  { label: 'Tokyo Chai Media', title: '東京のチャイ最新ニュースと<br>おうちチャイの楽しみ方。', cls: 'hero-nb', href: '#news', cta: '最新ニュースを読む ↓' },
-  { label: 'Tokyo 23 Wards Guide', title: '東京23区のチャイ専門店を<br>街ごとに巡る。', cls: 'kuramae-nb', href: '#shops', cta: '東京のお店一覧を見る →' }
-];
+/* 1. TOP HEADLINE (Featured News First View: 1 Main + 2 Sub) */
+const NEWS_CATEGORIES = ['', 'チェーン・メーカー', 'スイーツ・グルメ', '新店舗', 'おうちチャイ', 'イベント', '間借り・屋台'];
 
-const rail = $('#rail');
-const dotsEl = $('#dots');
-rail.innerHTML = rawEntries
-  .map((item, i) => {
-    const tag = i === 0 ? 'h1' : 'h3';
-    return `<div class="slide">
-      <div class="photo ${item.cls}"></div>
-      <span class="slide-eyebrow">${item.label}</span>
-      <${tag}>${item.title}</${tag}>
-      <a class="slide-cta" href="${item.href}">${item.cta}</a>
-    </div>`;
-  })
-  .join('');
-
-dotsEl.innerHTML = rawEntries.map(() => '<span class="hero-dot"></span>').join('');
-let current = 0;
-const totalSlides = rawEntries.length;
-const pad2 = n => String(n).padStart(2, '0');
-
-function sync() {
-  if (!rail.clientWidth || !totalSlides) return;
-  current = Math.max(0, Math.min(totalSlides - 1, Math.round(rail.scrollLeft / rail.clientWidth)));
-  $('#num').textContent = `${pad2(current + 1)} / ${pad2(totalSlides)}`;
-  [...rail.children].forEach((el, i) => el.classList.toggle('active', i === current));
-  [...dotsEl.children].forEach((el, i) => el.classList.toggle('active', i === current));
-}
-rail.onscroll = sync;
-sync();
-
-function step(n) {
-  const nextIdx = (current + n + totalSlides) % totalSlides;
-  rail.scrollTo({
-    left: nextIdx * rail.clientWidth,
-    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
-  });
-}
-$('#next').onclick = () => step(1);
-$('#prev').onclick = () => step(-1);
-
-/* 2. CHAI NEWS (Main Content on HOME, with image thumbnails, official quote image support & PR affiliates) */
-let activeHomeNewsCat = '';
 function newsBadgeClass(cat) {
   return cat === 'イベント' ? ' cat-event' : cat === '間借り・屋台' ? ' cat-stall' : '';
 }
+
+function renderHeadlines() {
+  const grid = $('#headline-grid');
+  if (!grid) return;
+  const items = window.chaiNews || [];
+  if (!items.length) {
+    grid.innerHTML = '<p style="margin:0;color:var(--soil-muted);">現在表示できるニュースはありません。</p>';
+    return;
+  }
+  const lead = items[0];
+  const subs = items.slice(1, 3);
+  const leadMedia = lead.quoteImg
+    ? `<img class="headline-lead-media" src="${esc(lead.quoteImg)}" alt="${esc(lead.title)}" referrerpolicy="no-referrer">`
+    : `<div class="photo headline-lead-media ${esc(lead.thumb || 'hero-nb')}" aria-hidden="true"></div>`;
+
+  const leadHtml = `<a class="headline-lead" href="#news/${esc(lead.id)}">
+    ${leadMedia}
+    <div class="headline-lead-body">
+      <div class="news-row-meta">
+        <span class="news-date">${esc(lead.date)}</span>
+        <span class="news-badge${newsBadgeClass(lead.category)}">${esc(lead.category)}</span>
+        ${lead.area ? `<span class="headline-area">${esc(lead.area)}</span>` : ''}
+      </div>
+      <h2 class="headline-lead-title">${esc(lead.title)}</h2>
+      <p class="headline-lead-summary">${esc(lead.summary)}</p>
+      <span class="headline-lead-cta">記事の全文を読む →</span>
+    </div>
+  </a>`;
+
+  const subsHtml = `<div class="headline-subs">
+    ${subs
+      .map(
+        item => `<a class="headline-sub-card" href="#news/${esc(item.id)}">
+          <div class="news-row-meta">
+            <span class="news-date">${esc(item.date)}</span>
+            <span class="news-badge${newsBadgeClass(item.category)}">${esc(item.category)}</span>
+            ${item.area ? `<span class="headline-area">${esc(item.area)}</span>` : ''}
+          </div>
+          <h3 class="headline-sub-title">${esc(item.title)}</h3>
+          <p class="headline-sub-summary">${esc(item.summary)}</p>
+          <span class="headline-lead-cta">記事を読む →</span>
+        </a>`
+      )
+      .join('')}
+  </div>`;
+
+  grid.innerHTML = leadHtml + subsHtml;
+}
+renderHeadlines();
+
+/* 2. CHAI TIMES NEWS FEED (Main Content on HOME, full summary display & PR affiliates) */
+let activeHomeNewsCat = '';
 
 function renderNewsHome() {
   const items = window.chaiNews || [];
@@ -130,11 +138,10 @@ function renderNewsHome() {
   if (allBtn) allBtn.textContent = `すべてのニュースを見る（全${items.length}件） →`;
 
   if (pillsEl) {
-    const cats = ['', '新店舗', 'チェーン・メーカー', 'スイーツ・グルメ', 'おうちチャイ', '間借り・屋台', 'イベント'];
-    pillsEl.innerHTML = cats
+    pillsEl.innerHTML = NEWS_CATEGORIES
       .map(c => {
         const cnt = c ? items.filter(x => x.category === c).length : items.length;
-        return `<button type="button" class="pill${activeHomeNewsCat === c ? ' active' : ''}" data-hcat="${esc(c)}">${c || 'すべて'}<span>${cnt}</span></button>`;
+        return `<button type="button" class="pill${activeHomeNewsCat === c ? ' active' : ''}" data-hcat="${esc(c)}">${c || '全件'}<span>${cnt}</span></button>`;
       })
       .join('');
     pillsEl.querySelectorAll('button').forEach(b => {
@@ -147,7 +154,7 @@ function renderNewsHome() {
 
   const filtered = activeHomeNewsCat ? items.filter(x => x.category === activeHomeNewsCat) : items;
   listEl.innerHTML = filtered
-    .slice(0, 15)
+    .slice(0, 20)
     .map(
       item => `<li>
         <a class="news-row" href="#news/${esc(item.id)}">
@@ -196,6 +203,10 @@ function openNewsArticle(id) {
         </div>
       </div>`
     : '';
+  const sourceLinkHtml =
+    item.url && /^https?:\/\//.test(item.url)
+      ? `<div><a target="_blank" rel="noopener noreferrer" href="${esc(item.url)}" class="btn-source-link">元記事を読む（外部サイト） ↗</a></div>`
+      : '';
   const heroMedia = item.quoteImg
     ? `<div class="shop-quote-media" style="border-radius:14px;margin-bottom:14px;">
         <img src="${esc(item.quoteImg)}" alt="${esc(item.title)}" loading="lazy" referrerpolicy="no-referrer">
@@ -204,7 +215,7 @@ function openNewsArticle(id) {
     : `<div class="photo ${esc(item.thumb || 'p0')}" style="aspect-ratio:16/9;border-radius:14px;margin-bottom:14px;"></div>`;
   d.innerHTML = `
     <div class="dialog-head">
-      <b>CHAI NEWS　／　${esc(item.category)}</b>
+      <b>CHAI TIMES　／　${esc(item.category)}</b>
       <button type="button" class="dialog-close" aria-label="閉じる">×</button>
     </div>
     <div class="dialog-body">
@@ -215,7 +226,8 @@ function openNewsArticle(id) {
         <span style="font-size:12px;color:var(--soil-soft);">${esc(item.area)}</span>
       </div>
       <h2>${esc(item.title)}</h2>
-      <p class="news-article-body">${esc(item.body || item.summary)}</p>
+      <p class="news-article-body" style="white-space:pre-line;">${esc(item.body || item.summary)}</p>
+      ${sourceLinkHtml}
       ${affHtml}
       <div class="dialog-foot">
         <small>※ ${esc(item.source)}（本記事にはプロモーションが含まれる場合があります／実体験レビューではありません）</small>
@@ -231,19 +243,18 @@ function openNewsArticle(id) {
 
 function openNewsArchive(cat = '') {
   const items = window.chaiNews || [];
-  const cats = ['', '新店舗', 'チェーン・メーカー', 'スイーツ・グルメ', 'おうちチャイ', '間借り・屋台', 'イベント'];
   const filtered = cat ? items.filter(x => x.category === cat) : items;
   d.innerHTML = `
     <div class="dialog-head">
-      <b>CHAI NEWS 一覧（全${items.length}件）</b>
+      <b>CHAI TIMES ニュース一覧（全${items.length}件）</b>
       <button type="button" class="dialog-close" aria-label="閉じる">×</button>
     </div>
     <div class="dialog-body">
       <div class="station-pills" style="margin-bottom:16px;">
-        ${cats
+        ${NEWS_CATEGORIES
           .map(c => {
             const cnt = c ? items.filter(x => x.category === c).length : items.length;
-            return `<button type="button" class="pill${cat === c ? ' active' : ''}" data-ncat="${esc(c)}">${c || 'すべて'}<span>${cnt}</span></button>`;
+            return `<button type="button" class="pill${cat === c ? ' active' : ''}" data-ncat="${esc(c)}">${c || '全件'}<span>${cnt}</span></button>`;
           })
           .join('')}
       </div>
@@ -263,6 +274,7 @@ function openNewsArchive(cat = '') {
                     <span class="news-badge${newsBadgeClass(item.category)}">${esc(item.category)}</span>
                   </div>
                   <span class="news-row-title">${esc(item.title)}</span>
+                  <span class="news-row-sub">${esc(item.summary)}</span>
                 </div>
                 <span class="news-row-arrow" aria-hidden="true">→</span>
               </a>
@@ -283,15 +295,15 @@ function openNewsArchive(cat = '') {
 const sitePages = {
   about: {
     title: 'このサイトについて',
-    body: '「東京チャイマップ（Tokyo Chai Media）」は、チャイの新店舗・大手チェーン新商品・イベントニュースを中心に、おうちチャイのおすすめアイテムと東京23区のチャイ専門店ガイドを整理する専門メディアです。\n\n当サイトでは、実際に体験していない内容を体験談のように記述することは一切行いません。公式サイト・SNS・公開一次情報で確認できた客観事実のみを掲載しています。'
+    body: '「CHAI TIMES（チャイタイムズ）」は、チャイの新店舗・大手チェーン新商品・スイーツ・おうちチャイ・イベント情報を届けるチャイ専門ニュースメディアです。別コンテンツとして東京23区のチャイ専門店ガイドも掲載しています。\n\n当サイトでは、実際に体験していない内容を体験談のように記述することは一切行いません。公式サイト・SNS・公開一次情報で確認できた客観事実のみを掲載しています。'
   },
   contact: {
     title: '掲載依頼・情報提供',
-    body: '新店舗のオープン情報、間借り・屋台の出店スケジュール、掲載情報の修正依頼などを随時受け付けています。\n\n店舗オーナー様からの公式写真のご提供・掲載許諾も歓迎しております。'
+    body: '新店舗のオープン情報、新商品のリリース情報、間借り・屋台の出店スケジュール、掲載情報の修正依頼などを随時受け付けています。\n\n店舗オーナー様・メーカー様からの公式写真のご提供・掲載許諾も歓迎しております。'
   },
   policy: {
     title: '運営者情報・免責事項・プライバシーポリシー',
-    body: '【運営】東京チャイマップ編集部\n\n【アフィリエイト広告について】当サイトはアフィリエイト広告（Amazonアソシエイト・楽天アフィリエイト等）を利用しています。東京チャイマップは、Amazon.co.jpを宣伝しリンクすることによってサイトが紹介料を獲得できる手段を提供することを目的に設定されたアフィリエイトプログラムである、Amazonアソシエイト・プログラムの参加者です。\n\n【免責事項】掲載しているメニュー・価格・営業情報は公開一次情報をもとに整理していますが、変更・終了している場合があります。来店前に各店舗の公式サイト・SNSをご確認ください。\n\n【著作権・画像について】他社サイトやSNSの画像を無断転載することは行いません。店舗許諾済み写真または公式API連携以外の画像はAIイメージであることを明記しています。\n\n【プライバシーポリシー・Cookie】当サイトではアフィリエイト成果計測やアクセス解析のため、第三者配信事業者がCookieを使用する場合があります。Cookieを無効にする設定はお使いのブラウザから行えます。'
+    body: '【運営】CHAI TIMES（チャイタイムズ）編集部\n\n【アフィリエイト広告について】当サイトはアフィリエイト広告（Amazonアソシエイト・楽天アフィリエイト等）を利用しています。CHAI TIMES（チャイタイムズ）は、Amazon.co.jpを宣伝しリンクすることによってサイトが紹介料を獲得できる手段を提供することを目的に設定されたアフィリエイトプログラムである、Amazonアソシエイト・プログラムの参加者です。\n\n【免責事項】掲載しているメニュー・価格・営業情報は公開一次情報をもとに整理していますが、変更・終了している場合があります。来店・購入前に各店舗・メーカーの公式サイト・SNSをご確認ください。\n\n【著作権・画像について】他社サイトやSNSの画像を無断転載することは行いません。店舗許諾済み写真または公式API連携以外の画像はAIイメージであることを明記しています。\n\n【プライバシーポリシー・Cookie】当サイトではアフィリエイト成果計測やアクセス解析のため、第三者配信事業者がCookieを使用する場合があります。Cookieを無効にする設定はお使いのブラウザから行えます。'
   }
 };
 
