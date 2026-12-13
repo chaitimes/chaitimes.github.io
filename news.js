@@ -978,4 +978,4 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.13 22:10 JST", "totalNews": 47};
+window.chaiMeta = {"updatedAt": "2026.12.13 22:21 JST", "totalNews": 47};

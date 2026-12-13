@@ -1,0 +1,41 @@
+{
+  "name": "CHAI TIMES: RSS (feed_ig.xml) to Instagram & X Auto Post",
+  "flow": [
+    {
+      "id": 1,
+      "module": "rss:TriggerNewArticle",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "url": "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/feed_ig.xml",
+        "maxResults": 1
+      },
+      "metadata": {
+        "designer": { "x": 0, "y": 0 }
+      }
+    },
+    {
+      "id": 2,
+      "module": "instagram-business:CreatePhotoPost",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "photoUrl": "{{1.enclosures[1].url}}",
+        "caption": "{{1.description}}"
+      },
+      "metadata": {
+        "designer": { "x": 300, "y": 0 }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "sequential": false
+    }
+  }
+}

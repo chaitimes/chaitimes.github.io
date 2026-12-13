@@ -25,6 +25,8 @@ SHOPS_JS = ROOT / "shops.js"
 NEWS_JS = ROOT / "news.js"
 SITEMAP_XML = ROOT / "sitemap.xml"
 FEED_XML = ROOT / "feed.xml"
+FEED_X_XML = ROOT / "feed_x.xml"
+FEED_IG_XML = ROOT / "feed_ig.xml"
 EXPORT_PY = ROOT / "export.py"
 
 DEFAULT_SITE_URL = os.environ.get("SITE_URL", "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map").rstrip("/")
@@ -136,10 +138,32 @@ def build_sitemap_xml(site_url: str, shops: List[Dict[str, Any]], news: List[Dic
     return xml_body.replace("?>\n", f"?>\n{comment}", 1) + "\n"
 
 
-def build_rss_feed_xml(site_url: str, news: List[Dict[str, Any]]) -> str:
+def pick_selfie_photo_url(site_url: str, item: Dict[str, Any], idx: int) -> str:
+    """記事カテゴリ・順番に応じて検証済みNano Banana自撮り風写真URLを割り当てる。"""
+    cat = str(item.get("category", ""))
+    if cat in ("スイーツ・グルメ", "チェーン・メーカー"):
+        num = "02"
+    elif cat in ("イベント", "おうちチャイ"):
+        num = "03"
+    elif cat in ("新店舗", "間借り・屋台"):
+        num = "01"
+    else:
+        num = f"0{(idx % 3) + 1}"
+    return f"{site_url}/sns_photos/chai_selfie_{num}.jpg"
+
+
+def build_rss_feed_xml(site_url: str, news: List[Dict[str, Any]], mode: str = "default") -> str:
     from email.utils import format_datetime
-    rss = ET.Element("rss", version="2.0", attrib={"xmlns:atom": "http://www.w3.org/2005/Atom"})
+    media_ns = "http://search.yahoo.com/mrss/"
+    content_ns = "http://purl.org/rss/1.0/modules/content/"
+    atom_ns = "http://www.w3.org/2005/Atom"
+    ET.register_namespace("media", media_ns)
+    ET.register_namespace("content", content_ns)
+    ET.register_namespace("atom", atom_ns)
+
+    rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
+    feed_name = "feed_x.xml" if mode == "x" else "feed_ig.xml" if mode == "ig" else "feed.xml"
     ET.SubElement(channel, "title").text = "CHAI TIMES（チャイタイムズ）"
     ET.SubElement(channel, "link").text = f"{site_url}/"
     ET.SubElement(channel, "description").text = "チャイの新店舗・大手チェーン新作・スイーツ・おうちチャイ・イベント情報を毎日届けるチャイ専門ニュースメディア。"
@@ -147,25 +171,46 @@ def build_rss_feed_xml(site_url: str, news: List[Dict[str, Any]]) -> str:
     ET.SubElement(channel, "lastBuildDate").text = format_datetime(datetime.now(JST))
     ET.SubElement(
         channel,
-        "{http://www.w3.org/2005/Atom}link",
-        href=f"{site_url}/feed.xml",
+        f"{{{atom_ns}}}link",
+        href=f"{site_url}/{feed_name}",
         rel="self",
         type="application/rss+xml",
     )
 
     sorted_news = sorted(news, key=lambda x: fetch_news_rss.date_sort_key(x.get("date", "")), reverse=True)
-    for n in sorted_news[:20]:
+    for idx, n in enumerate(sorted_news[:20]):
         item = ET.SubElement(channel, "item")
-        clean_t, _ = fetch_news_rss.split_title_and_source(str(n.get("title", "")), "")
+        clean_t, pub = fetch_news_rss.split_title_and_source(str(n.get("title", "")), "")
         item_url = f"{site_url}/#news/{n.get('id', '')}"
-        ET.SubElement(item, "title").text = clean_t
+        photo_url = pick_selfie_photo_url(site_url, n, idx)
+        aff = n.get("affiliate") or {}
+
+        if mode == "x":
+            short_t = clean_t if len(clean_t) <= 68 else clean_t[:67] + "…"
+            desc_text = f"【今日のチャイニュース】\n{short_t}\n\n{item_url}\n#チャイ #CHAITIMES"
+            ET.SubElement(item, "title").text = short_t
+        elif mode == "ig":
+            desc_text = (
+                f"☕ {clean_t}\n\n"
+                f"{n.get('summary', '')}\n\n"
+                f"おうちチャイおすすめ：{aff.get('title', 'スパイスチャイ')}\n"
+                f"（※画像はAI生成イメージです）\n\n"
+                f"詳細と全国のお店ガイドはプロフィールのリンク（CHAI TIMES）へ。\n"
+                f"{item_url}\n\n"
+                f"#チャイ #マサラチャイ #チャイ専門店 #おうちチャイ #CHAITIMES"
+            )
+            ET.SubElement(item, "title").text = clean_t
+        else:
+            desc_text = f"{n.get('summary', '')}（画像：AI生成イメージ）"
+            ET.SubElement(item, "title").text = clean_t
+
         ET.SubElement(item, "link").text = item_url
         ET.SubElement(item, "guid", isPermaLink="true").text = item_url
         ET.SubElement(item, "category").text = str(n.get("category", ""))
-        ET.SubElement(item, "description").text = str(n.get("summary", ""))
-        aff_img = (n.get("affiliate") or {}).get("img", "")
-        if aff_img.startswith("https://"):
-            ET.SubElement(item, "enclosure", url=aff_img, length="0", type="image/jpeg")
+        ET.SubElement(item, "description").text = desc_text
+        ET.SubElement(item, f"{{{content_ns}}}encoded").text = f'<p><img src="{photo_url}" alt="{clean_t}" /></p><p>{desc_text}</p>'
+        ET.SubElement(item, "enclosure", url=photo_url, length="700000", type="image/jpeg")
+        ET.SubElement(item, f"{{{media_ns}}}content", url=photo_url, medium="image", type="image/jpeg")
 
     ET.indent(rss, space="  ")
     return ET.tostring(rss, encoding="unicode", xml_declaration=True) + "\n"
@@ -211,16 +256,20 @@ def main() -> int:
         return 1
     print(f"OK: shops.js ({len(shops)}件), news.js ({len(news)}件) ともに正常です。")
 
-    print("=== [3/5] sitemap.xml & feed.xml 自動更新 ===")
+    print("=== [3/5] sitemap.xml & RSS feeds (feed.xml / feed_x.xml / feed_ig.xml) 自動更新 ===")
     site_base = args.site_url.rstrip("/")
     sitemap_content = build_sitemap_xml(site_base, shops, news)
-    feed_content = build_rss_feed_xml(site_base, news)
+    feed_content = build_rss_feed_xml(site_base, news, mode="default")
+    feed_x_content = build_rss_feed_xml(site_base, news, mode="x")
+    feed_ig_content = build_rss_feed_xml(site_base, news, mode="ig")
     if args.dry_run:
-        print(f"[DRY-RUN] Would write sitemap.xml ({len(sitemap_content)} bytes) & feed.xml ({len(feed_content)} bytes) for {args.site_url}")
+        print(f"[DRY-RUN] Would write sitemap.xml & 3 RSS feeds for {args.site_url}")
     else:
         SITEMAP_XML.write_text(sitemap_content, encoding="utf-8")
         FEED_XML.write_text(feed_content, encoding="utf-8")
-        print(f"OK: sitemap.xml & feed.xml を更新しました ({args.site_url})。")
+        FEED_X_XML.write_text(feed_x_content, encoding="utf-8")
+        FEED_IG_XML.write_text(feed_ig_content, encoding="utf-8")
+        print(f"OK: sitemap.xml & feed.xml / feed_x.xml / feed_ig.xml を更新しました ({args.site_url})。")
 
     print("=== [4/5] X・Instagram 発信コンテンツ生成 ===")
     if args.dry_run:

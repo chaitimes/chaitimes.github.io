@@ -219,17 +219,16 @@ def generate() -> Dict[str, str]:
   <h1>CHAI TIMES｜Instagram 投稿用 4:5 カルーセルカード</h1>
   <p class="hint">生成日時：{html.escape(now_str)} ／ 各カードをそのままスクリーンショットして Instagram に投稿できます。</p>
   <div class="grid">
-    <div class="card card-dark">
+    <div class="card card-dark" style="background: linear-gradient(180deg, rgba(28,16,10,0.28) 0%, rgba(28,16,10,0.88) 72%), url('../sns_photos/chai_selfie_01.jpg') center/cover no-repeat;">
       <div>
         <div class="eyebrow">CHAI TIMES / DAILY PICKUP</div>
-        <div class="title">今日のチャイ<br>最新ニュース＆<br>全国のお店案内</div>
-        <p class="sub">新店舗・大手チェーン新作・おうちチャイ情報を毎日更新中。</p>
+        <div class="title" style="text-shadow:0 2px 12px rgba(0,0,0,0.5);">今日のチャイ<br>最新ニュース＆<br>全国のお店案内</div>
       </div>
-      <div class="ig-news-item" style="background:rgba(255,250,242,0.1);border-color:rgba(216,155,72,0.4);color:#f7efe1;">
+      <div class="ig-news-item" style="background:rgba(28,16,10,0.78);border-color:rgba(216,155,72,0.5);color:#f7efe1;backdrop-filter:blur(6px);">
         <span class="ig-cat" style="background:#d89b48;color:#2b1d14;">TOP STORY</span>
         <strong>{html.escape(lead_clean_title)}</strong>
       </div>
-      <div class="foot">CHAI TIMES（チャイタイムズ）｜詳細はプロフリンクへ</div>
+      <div class="foot">CHAI TIMES（チャイタイムズ）｜画像：AIイメージ</div>
     </div>
 
     <div class="card">
