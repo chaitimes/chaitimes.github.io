@@ -27,14 +27,24 @@ jobs:
       - name: Run 0-yen auto update pipeline
         run: python3 auto_update.py --site-url "$SITE_URL" --skip-export
 
+      - name: Auto post to X and Instagram (if secrets are configured)
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python3 post_to_sns.py
+
       - name: Commit and push updated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.js sitemap.xml sns_out/
+          git add news.js sitemap.xml feed.xml sns_out/
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore: daily auto update news, sitemap & sns pack"
+          git commit -m "chore: daily auto update news, feed, sitemap & sns"
           git push origin HEAD:gh-pages

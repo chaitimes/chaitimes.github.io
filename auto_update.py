@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent
 SHOPS_JS = ROOT / "shops.js"
 NEWS_JS = ROOT / "news.js"
 SITEMAP_XML = ROOT / "sitemap.xml"
+FEED_XML = ROOT / "feed.xml"
 EXPORT_PY = ROOT / "export.py"
 
 DEFAULT_SITE_URL = os.environ.get("SITE_URL", "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map").rstrip("/")
@@ -135,6 +136,41 @@ def build_sitemap_xml(site_url: str, shops: List[Dict[str, Any]], news: List[Dic
     return xml_body.replace("?>\n", f"?>\n{comment}", 1) + "\n"
 
 
+def build_rss_feed_xml(site_url: str, news: List[Dict[str, Any]]) -> str:
+    from email.utils import format_datetime
+    rss = ET.Element("rss", version="2.0", attrib={"xmlns:atom": "http://www.w3.org/2005/Atom"})
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = "CHAI TIMES（チャイタイムズ）"
+    ET.SubElement(channel, "link").text = f"{site_url}/"
+    ET.SubElement(channel, "description").text = "チャイの新店舗・大手チェーン新作・スイーツ・おうちチャイ・イベント情報を毎日届けるチャイ専門ニュースメディア。"
+    ET.SubElement(channel, "language").text = "ja"
+    ET.SubElement(channel, "lastBuildDate").text = format_datetime(datetime.now(JST))
+    ET.SubElement(
+        channel,
+        "{http://www.w3.org/2005/Atom}link",
+        href=f"{site_url}/feed.xml",
+        rel="self",
+        type="application/rss+xml",
+    )
+
+    sorted_news = sorted(news, key=lambda x: fetch_news_rss.date_sort_key(x.get("date", "")), reverse=True)
+    for n in sorted_news[:20]:
+        item = ET.SubElement(channel, "item")
+        clean_t, _ = fetch_news_rss.split_title_and_source(str(n.get("title", "")), "")
+        item_url = f"{site_url}/#news/{n.get('id', '')}"
+        ET.SubElement(item, "title").text = clean_t
+        ET.SubElement(item, "link").text = item_url
+        ET.SubElement(item, "guid", isPermaLink="true").text = item_url
+        ET.SubElement(item, "category").text = str(n.get("category", ""))
+        ET.SubElement(item, "description").text = str(n.get("summary", ""))
+        aff_img = (n.get("affiliate") or {}).get("img", "")
+        if aff_img.startswith("https://"):
+            ET.SubElement(item, "enclosure", url=aff_img, length="0", type="image/jpeg")
+
+    ET.indent(rss, space="  ")
+    return ET.tostring(rss, encoding="unicode", xml_declaration=True) + "\n"
+
+
 def run_export(dry_run: bool) -> None:
     if dry_run:
         print(f"[DRY-RUN] Would run: {sys.executable} {EXPORT_PY.name}")
@@ -175,13 +211,16 @@ def main() -> int:
         return 1
     print(f"OK: shops.js ({len(shops)}件), news.js ({len(news)}件) ともに正常です。")
 
-    print("=== [3/5] sitemap.xml 自動更新 ===")
-    sitemap_content = build_sitemap_xml(args.site_url.rstrip("/"), shops, news)
+    print("=== [3/5] sitemap.xml & feed.xml 自動更新 ===")
+    site_base = args.site_url.rstrip("/")
+    sitemap_content = build_sitemap_xml(site_base, shops, news)
+    feed_content = build_rss_feed_xml(site_base, news)
     if args.dry_run:
-        print(f"[DRY-RUN] Would write sitemap.xml ({len(sitemap_content)} bytes) for {args.site_url}")
+        print(f"[DRY-RUN] Would write sitemap.xml ({len(sitemap_content)} bytes) & feed.xml ({len(feed_content)} bytes) for {args.site_url}")
     else:
         SITEMAP_XML.write_text(sitemap_content, encoding="utf-8")
-        print(f"OK: sitemap.xml を更新しました ({args.site_url})。")
+        FEED_XML.write_text(feed_content, encoding="utf-8")
+        print(f"OK: sitemap.xml & feed.xml を更新しました ({args.site_url})。")
 
     print("=== [4/5] X・Instagram 発信コンテンツ生成 ===")
     if args.dry_run:
