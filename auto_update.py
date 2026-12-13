@@ -1,27 +1,24 @@
 #!/usr/bin/env python3
 """
-東京チャイマップ｜0円・完全自動運用パイプライン（標準ライブラリのみ・追加課金ゼロ）
+CHAI TIMES（チャイタイムズ）｜0円・完全自動運用パイプライン
 1コマンドで以下を一気通貫で実行します：
-  1. fetch_news_rss.py による最新チャイニュースのRSS取得＆アフィリエイト/thumb自動付与
-  2. shops.js / news.js の構文・必須フィールド妥当性検証
-  3. sitemap.xml の自動更新（最終更新日・主要セクション・店舗/ニュース反映）
-  4. export.py による単一HTML（TokyoChai.html）の再生成
-
-実行例:
-  python3 auto_update.py
-  python3 auto_update.py --dry-run
-  python3 auto_update.py --skip-rss
+  1. fetch_news_rss.py による最新チャイニュースのRSS取得＆ノイズ除去＆商品画像付きアフィリエイト付与
+  2. shops.js / news.js の構文・必須フィールド・画像URL妥当性検証
+  3. sitemap.xml の自動更新
+  4. generate_sns_posts.py による X・Instagram 発信パック（sns_out/）自動生成
+  5. export.py による単一HTML（TokyoChai.html）の再生成（--skip-export でスキップ可）
 """
 import argparse
 import os
 import subprocess
 import sys
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 from xml.etree import ElementTree as ET
 
 import fetch_news_rss
+import generate_sns_posts
 
 ROOT = Path(__file__).resolve().parent
 SHOPS_JS = ROOT / "shops.js"
@@ -29,7 +26,7 @@ NEWS_JS = ROOT / "news.js"
 SITEMAP_XML = ROOT / "sitemap.xml"
 EXPORT_PY = ROOT / "export.py"
 
-DEFAULT_SITE_URL = os.environ.get("SITE_URL", "https://tokyo-chai-map.pages.dev").rstrip("/")
+DEFAULT_SITE_URL = os.environ.get("SITE_URL", "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map").rstrip("/")
 JST = timezone(timedelta(hours=9))
 
 
@@ -84,6 +81,8 @@ def validate_news(news: List[Dict[str, Any]]) -> List[str]:
         if aff is not None:
             if not isinstance(aff, dict) or not aff.get("amazon") or not aff.get("rakuten"):
                 errors.append(f"news.js[{nid or idx}]: affiliate に amazon/rakuten URL が不足しています")
+            if not str(aff.get("img", "")).startswith("https://"):
+                errors.append(f"news.js[{nid or idx}]: affiliate.img（公式商品画像URL）が未設定です")
     return errors
 
 
@@ -123,7 +122,6 @@ def build_sitemap_xml(site_url: str, shops: List[Dict[str, Any]], news: List[Dic
         (f"{site_url}/", today, "daily", "1.0"),
         (f"{site_url}/index.html", today, "daily", "0.9"),
     ]
-    # 主要な公開ページ（アンカーなしの正規URLのみをsitemap.xmlへ出力するのがSEOベストプラクティス）
     for loc, lastmod, changefreq, priority in entries:
         url_el = ET.SubElement(urlset, f"{{{ns}}}url")
         ET.SubElement(url_el, f"{{{ns}}}loc").text = loc
@@ -155,19 +153,20 @@ def run_export(dry_run: bool) -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="東京チャイマップ 完全自動運用パイプライン")
+    parser = argparse.ArgumentParser(description="CHAI TIMES 完全自動運用パイプライン")
     parser.add_argument("--dry-run", action="store_true", help="ファイルを書き換えずに全ステップを検証する")
     parser.add_argument("--skip-rss", action="store_true", help="RSS取得をスキップして検証・更新のみ行う")
+    parser.add_argument("--skip-export", action="store_true", help="TokyoChai.html 生成をスキップする")
     parser.add_argument("--site-url", default=DEFAULT_SITE_URL, help=f"sitemap.xml に出力する公開URL (default: {DEFAULT_SITE_URL})")
     args = parser.parse_args()
 
-    print("=== [1/4] RSSニュース自動取得＆アフィリエイト付与 ===")
+    print("=== [1/5] RSSニュース自動取得＆クレンジング＆商品画像紐付け ===")
     if args.skip_rss:
         print("Skipped (--skip-rss)")
     else:
         fetch_news_rss.run(dry_run=args.dry_run)
 
-    print("=== [2/4] shops.js / news.js 妥当性検証 ===")
+    print("=== [2/5] shops.js / news.js 妥当性検証 ===")
     shops, news, errors = validate_data_files()
     if errors:
         print("[ERROR] データ検証でエラーが検出されました:")
@@ -176,7 +175,7 @@ def main() -> int:
         return 1
     print(f"OK: shops.js ({len(shops)}件), news.js ({len(news)}件) ともに正常です。")
 
-    print("=== [3/4] sitemap.xml 自動更新 ===")
+    print("=== [3/5] sitemap.xml 自動更新 ===")
     sitemap_content = build_sitemap_xml(args.site_url.rstrip("/"), shops, news)
     if args.dry_run:
         print(f"[DRY-RUN] Would write sitemap.xml ({len(sitemap_content)} bytes) for {args.site_url}")
@@ -184,8 +183,17 @@ def main() -> int:
         SITEMAP_XML.write_text(sitemap_content, encoding="utf-8")
         print(f"OK: sitemap.xml を更新しました ({args.site_url})。")
 
-    print("=== [4/4] export.py 実行（単一HTML生成） ===")
-    run_export(dry_run=args.dry_run)
+    print("=== [4/5] X・Instagram 発信コンテンツ生成 ===")
+    if args.dry_run:
+        print("[DRY-RUN] Would generate sns_out/latest_sns_pack.md & ig_cards.html")
+    else:
+        generate_sns_posts.generate()
+
+    print("=== [5/5] export.py 実行（単一HTML生成） ===")
+    if args.skip_export:
+        print("Skipped (--skip-export)")
+    else:
+        run_export(dry_run=args.dry_run)
 
     print("=== 完了: 全ステップが正常終了しました ===")
     return 0

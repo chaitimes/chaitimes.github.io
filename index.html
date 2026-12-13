@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>CHAI TIMES（チャイタイムズ）｜チャイ専門ニュースメディア</title>
-<meta name="description" content="CHAI TIMES（チャイタイムズ）は、チャイの新店舗・大手チェーン新商品・スイーツ・おうちチャイ・イベント情報を届けるチャイ専門ニュースメディア。東京23区のチャイ専門店ガイドも掲載。">
+<title>CHAI TIMES（チャイタイムズ）｜チャイ専門ニュースメディア＆全国のお店ガイド</title>
+<meta name="description" content="CHAI TIMES（チャイタイムズ）は、チャイの新店舗・大手チェーン新商品・スイーツ・おうちチャイ・イベント情報を毎日届けるチャイ専門ニュースメディア。全国のチャイ専門店ガイドも掲載。">
 <link rel="canonical" href="https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/">
 <meta property="og:title" content="CHAI TIMES（チャイタイムズ）｜チャイ専門ニュースメディア">
-<meta property="og:description" content="チャイの新店舗・大手チェーン新作・スイーツ・イベント情報を届けるチャイ専門ニュースメディア。">
+<meta property="og:description" content="チャイの新店舗・大手チェーン新作・スイーツ・おうちチャイ・イベント情報と全国のチャイ専門店ガイドを届ける専門メディア。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CHAI TIMES（チャイタイムズ）">
 <meta property="og:locale" content="ja_JP">
@@ -37,9 +37,12 @@
 <!-- VIEW 1: HOME (NEWS MAIN + AFFILIATE PICKS) -->
 <div id="view-home">
   <section id="top" class="headline-section" aria-labelledby="headline-heading">
-    <div class="headline-head">
-      <p class="eyebrow">TOP HEADLINE</p>
-      <h1 id="headline-heading">注目ニュース <i>Featured Stories</i></h1>
+    <div class="headline-head headline-head-row">
+      <div>
+        <p class="eyebrow">TOP HEADLINE</p>
+        <h1 id="headline-heading">注目ニュース <i>Featured Stories</i></h1>
+      </div>
+      <div id="news-updated" class="updated-pill" aria-live="polite">毎日自動更新</div>
     </div>
     <div id="headline-grid" class="headline-grid"></div>
   </section>
@@ -58,48 +61,15 @@
     </div>
   </section>
 
-  <section class="affiliate-home-section" aria-labelledby="aff-title">
+  <section id="picks" class="affiliate-home-section" aria-labelledby="aff-title">
     <div class="section-head">
       <div>
         <p class="eyebrow">PR / HOME CHAI PICKS</p>
         <h2 id="aff-title">おうちで本格チャイを始める <i>Recommended Items</i></h2>
       </div>
+      <button type="button" id="aff-toggle-all" class="btn-news-all">全商品を見る（12点）</button>
     </div>
-    <div class="aff-grid">
-      <div class="aff-card">
-        <div class="aff-body">
-          <div class="aff-head-row"><span class="aff-pr-tag">PR</span><span class="aff-cat">茶葉＆スパイス</span></div>
-          <h3>アッサムCTC茶葉＆ホールスパイスセット</h3>
-          <p>濃厚なミルクに負けないアッサムCTC茶葉と、カルダモン・シナモン・クローブの基本セット。実商品の写真・価格・レビューは各ストアで確認できます。</p>
-          <div class="affiliate-btns">
-            <a target="_blank" rel="noopener noreferrer sponsored" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%83%E3%82%B5%E3%83%A0+CTC+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9" class="btn-aff-amz">Amazonで商品を見る ↗</a>
-            <a target="_blank" rel="noopener noreferrer sponsored" href="https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%83%83%E3%82%B5%E3%83%A0+CTC+%E3%83%81%E3%83%A3%E3%82%A4/" class="btn-aff-rak">楽天で商品を見る ↗</a>
-          </div>
-        </div>
-      </div>
-      <div class="aff-card">
-        <div class="aff-body">
-          <div class="aff-head-row"><span class="aff-pr-tag">PR</span><span class="aff-cat">手軽な濃縮ベース</span></div>
-          <h3>牛乳で割るだけ・クラフトチャイシロップ</h3>
-          <p>ホットでもアイスでも、ミルクやオーツミルクで割るだけでカフェ風のスパイスチャイが完成。実商品の写真・価格は各ストアで確認できます。</p>
-          <div class="affiliate-btns">
-            <a target="_blank" rel="noopener noreferrer sponsored" href="https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B7%E3%83%AD%E3%83%83%E3%83%97+%E3%83%99%E3%83%BC%E3%82%B9" class="btn-aff-amz">Amazonで商品を見る ↗</a>
-            <a target="_blank" rel="noopener noreferrer sponsored" href="https://search.rakuten.co.jp/search/mall/%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B7%E3%83%AD%E3%83%83%E3%83%97+%E3%83%99%E3%83%BC%E3%82%B9/" class="btn-aff-rak">楽天で商品を見る ↗</a>
-          </div>
-        </div>
-      </div>
-      <div class="aff-card">
-        <div class="aff-body">
-          <div class="aff-head-row"><span class="aff-pr-tag">PR</span><span class="aff-cat">道具・鍋</span></div>
-          <h3>チャイ作り専用ミルクパン・片手鍋</h3>
-          <p>スパイスと茶葉をじっくり煮出し、カップへ注ぎやすい注ぎ口付きの定番ミルクパン。実商品の写真・価格は各ストアで確認できます。</p>
-          <div class="affiliate-btns">
-            <a target="_blank" rel="noopener noreferrer sponsored" href="https://www.amazon.co.jp/s?k=%E3%83%81%E3%83%A3%E3%82%A4+%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%91%E3%83%B3+%E6%B3%A8%E3%81%8E%E5%8F%A3" class="btn-aff-amz">Amazonで商品を見る ↗</a>
-            <a target="_blank" rel="noopener noreferrer sponsored" href="https://search.rakuten.co.jp/search/mall/%E3%83%81%E3%83%A3%E3%82%A4+%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%91%E3%83%B3/" class="btn-aff-rak">楽天で商品を見る ↗</a>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div id="aff-grid" class="aff-grid"></div>
   </section>
 
   <section class="shop-banner-section">
@@ -107,14 +77,18 @@
       <div>
         <p class="eyebrow">JAPAN CHAI GUIDE</p>
         <h2>全国のチャイ専門店・スタンド一覧</h2>
-        <p>東京・大阪・京都・神奈川・愛知・福岡など、全国のチャイ専門店を都道府県別＆Googleマップで探せます。</p>
+        <p>東京・大阪・京都・神奈川・愛知・福岡など、全国のチャイ専門店を都道府県別＆キーワード＆Googleマップで探せます。</p>
       </div>
       <button type="button" class="btn-go-shops" data-view="shops">全国のお店一覧を見る →</button>
     </div>
   </section>
+
+  <section id="sns-section" class="sns-banner-section" aria-label="X・Instagram公式発信">
+    <div id="sns-follow-bar" class="sns-banner-card"></div>
+  </section>
 </div>
 
-<!-- VIEW 2: TOKYO SHOPS DIRECTORY (SEPARATE CONTENT) -->
+<!-- VIEW 2: NATIONWIDE SHOPS DIRECTORY -->
 <div id="view-shops" hidden>
   <section class="guide-section" aria-labelledby="title">
     <div class="section-head">
@@ -130,7 +104,7 @@
       <small class="pin-map-hint">※ 都道府県を選ぶとGoogleマップの表示エリアも連動します</small>
     </div>
 
-    <nav class="filter-bar" aria-label="都道府県から絞り込む">
+    <nav class="filter-bar filter-bar-grid" aria-label="都道府県・キーワードから絞り込む">
       <label class="filter-field">
         <span>都道府県を選ぶ</span>
         <div class="select-wrap">
@@ -139,6 +113,17 @@
           </select>
         </div>
       </label>
+      <label class="filter-field">
+        <span>キーワード検索（店名・駅・メニュー）</span>
+        <input type="search" id="shop-search" class="filter-input" placeholder="例：蔵前、和紅茶、ノンカフェイン、ソーダ" autocomplete="off">
+      </label>
+      <div class="filter-actions-col">
+        <label class="filter-check">
+          <input type="checkbox" id="shop-online-only">
+          <span>公式通販ありのみ</span>
+        </label>
+        <button type="button" id="shop-random" class="btn-lucky"><span class="lucky-dot" aria-hidden="true"></span>今日の一杯おまかせ</button>
+      </div>
     </nav>
 
     <aside class="result-bar">
@@ -171,6 +156,7 @@
   <button type="button" class="dock-btn" data-view="shops"><span>全国のお店一覧</span></button>
 </nav>
 
+<div id="copy-toast" class="copy-toast" role="status" aria-live="polite" hidden>コピーしました</div>
 <dialog aria-label="詳細"></dialog>
 
 <script src="affiliate_config.js"></script>
