@@ -83,10 +83,62 @@ function newsBadgeClass(cat) {
   return cat === 'イベント' ? ' cat-event' : cat === '間借り・屋台' ? ' cat-stall' : '';
 }
 
+function newsSortKey(dStr) {
+  const m = String(dStr || '').match(/(\d{4})[.\-\/](\d{1,2})(?:[.\-\/](\d{1,2}))?/);
+  if (!m) return 0;
+  return Number(m[1]) * 10000 + Number(m[2]) * 100 + Number(m[3] || 1);
+}
+
+function getSortedNews() {
+  return [...(window.chaiNews || [])].sort((a, b) => newsSortKey(b.date) - newsSortKey(a.date));
+}
+
+function productSvg(kind) {
+  if (kind === 'syrup') {
+    return `<svg viewBox="0 0 80 80" class="prod-svg" aria-hidden="true"><rect width="80" height="80" rx="10" fill="#f2e4d0"/><rect x="30" y="14" width="20" height="8" rx="2" fill="#5a3822"/><path d="M27 28 C27 23 32 22 32 22 H48 C48 22 53 23 53 28 V62 C53 66 50 68 46 68 H34 C30 68 27 66 27 62 Z" fill="#9e3f1f"/><rect x="30" y="37" width="20" height="16" rx="2" fill="#fcf6ea"/><text x="40" y="48" text-anchor="middle" font-size="7" font-weight="bold" fill="#2b1d14">CHAI</text></svg>`;
+  }
+  return `<svg viewBox="0 0 80 80" class="prod-svg" aria-hidden="true"><rect width="80" height="80" rx="10" fill="#f2e4d0"/><path d="M22 20 H58 L54 64 H26 Z" fill="#2f4b3a"/><rect x="28" y="32" width="24" height="18" rx="3" fill="#fcf6ea"/><text x="40" y="43" text-anchor="middle" font-size="7" font-weight="bold" fill="#2b1d14">SPICE</text></svg>`;
+}
+
+const inFeedPrCards = [
+  {
+    kind: 'tea',
+    title: 'おうちで本格マサラチャイ：アッサムCTC茶葉＆ホールスパイス',
+    desc: '記事を読んで飲みたくなったら。鍋で煮出すだけで専門店風の香り。',
+    amazon: 'https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%83%E3%82%B5%E3%83%A0+CTC+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9',
+    rakuten: 'https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%83%83%E3%82%B5%E3%83%A0+CTC+%E3%83%81%E3%83%A3%E3%82%A4/'
+  },
+  {
+    kind: 'syrup',
+    title: '牛乳で割るだけ：人気のクラフトチャイシロップ・濃縮ベース',
+    desc: 'アイスもホットも30秒。忙しい朝や仕事の合間におすすめ。',
+    amazon: 'https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B7%E3%83%AD%E3%83%83%E3%83%97+%E3%83%99%E3%83%BC%E3%82%B9',
+    rakuten: 'https://search.rakuten.co.jp/search/mall/%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B7%E3%83%AD%E3%83%83%E3%83%97+%E3%83%99%E3%83%BC%E3%82%B9/'
+  }
+];
+
+function renderInFeedPr(idx) {
+  const pr = inFeedPrCards[idx % inFeedPrCards.length];
+  return `<li class="infeed-pr">
+    <div class="infeed-pr-box">
+      ${productSvg(pr.kind)}
+      <div class="infeed-pr-body">
+        <span class="affiliate-pr">PR・おすすめ商品</span>
+        <strong>${esc(pr.title)}</strong>
+        <p>${esc(pr.desc)}</p>
+        <div class="affiliate-btns">
+          <a target="_blank" rel="noopener noreferrer sponsored" href="${esc(affUrl(pr.amazon, 'amazon'))}" class="btn-aff-amz">Amazonで見る ↗</a>
+          <a target="_blank" rel="noopener noreferrer sponsored" href="${esc(affUrl(pr.rakuten, 'rakuten'))}" class="btn-aff-rak">楽天で見る ↗</a>
+        </div>
+      </div>
+    </div>
+  </li>`;
+}
+
 function renderHeadlines() {
   const grid = $('#headline-grid');
   if (!grid) return;
-  const items = window.chaiNews || [];
+  const items = getSortedNews();
   if (!items.length) {
     grid.innerHTML = '<p style="margin:0;color:var(--soil-muted);">現在表示できるニュースはありません。</p>';
     return;
@@ -100,12 +152,12 @@ function renderHeadlines() {
   const leadHtml = `<a class="headline-lead" href="#news/${esc(lead.id)}">
     ${leadMedia}
     <div class="headline-lead-body">
-      <div class="news-row-meta">
+      <h2 class="headline-lead-title">${esc(lead.title)}</h2>
+      <div class="news-row-meta" style="margin:6px 0;">
         <span class="news-date">${esc(lead.date)}</span>
         <span class="news-badge${newsBadgeClass(lead.category)}">${esc(lead.category)}</span>
         ${lead.area ? `<span class="headline-area">${esc(lead.area)}</span>` : ''}
       </div>
-      <h2 class="headline-lead-title">${esc(lead.title)}</h2>
       <p class="headline-lead-summary">${esc(lead.summary)}</p>
       <span class="headline-lead-cta">記事の全文を読む →</span>
     </div>
@@ -115,12 +167,12 @@ function renderHeadlines() {
     ${subs
       .map(
         item => `<a class="headline-sub-card" href="#news/${esc(item.id)}">
-          <div class="news-row-meta">
+          <h3 class="headline-sub-title">${esc(item.title)}</h3>
+          <div class="news-row-meta" style="margin:4px 0 6px;">
             <span class="news-date">${esc(item.date)}</span>
             <span class="news-badge${newsBadgeClass(item.category)}">${esc(item.category)}</span>
             ${item.area ? `<span class="headline-area">${esc(item.area)}</span>` : ''}
           </div>
-          <h3 class="headline-sub-title">${esc(item.title)}</h3>
           <p class="headline-sub-summary">${esc(item.summary)}</p>
           <span class="headline-lead-cta">記事を読む →</span>
         </a>`
@@ -132,11 +184,11 @@ function renderHeadlines() {
 }
 renderHeadlines();
 
-/* 2. CHAI TIMES NEWS FEED (Main Content on HOME, full summary display & PR affiliates) */
+/* 2. CHAI TIMES NEWS FEED (Main Content on HOME, chronological, title on top, in-feed PR) */
 let activeHomeNewsCat = '';
 
 function renderNewsHome() {
-  const items = window.chaiNews || [];
+  const items = getSortedNews();
   const listEl = $('#news-list');
   const allBtn = $('#news-all-btn');
   const pillsEl = $('#news-cat-pills');
@@ -159,29 +211,30 @@ function renderNewsHome() {
   }
 
   const filtered = activeHomeNewsCat ? items.filter(x => x.category === activeHomeNewsCat) : items;
-  listEl.innerHTML = filtered
-    .slice(0, 20)
-    .map(
-      item => `<li>
-        <a class="news-row" href="#news/${esc(item.id)}">
-          ${
-            item.quoteImg
-              ? `<img class="news-thumb" src="${esc(item.quoteImg)}" alt="" loading="lazy" referrerpolicy="no-referrer" style="object-fit:cover;">`
-              : `<div class="photo news-thumb ${esc(item.thumb || 'p0')}" aria-hidden="true"></div>`
-          }
-          <div class="news-row-main">
-            <div class="news-row-meta">
-              <span class="news-date">${esc(item.date)}</span>
-              <span class="news-badge${newsBadgeClass(item.category)}">${esc(item.category)}</span>
-            </div>
-            <span class="news-row-title">${esc(item.title)}</span>
-            <span class="news-row-sub">${esc(item.summary)}</span>
+  const rows = [];
+  filtered.slice(0, 20).forEach((item, i) => {
+    rows.push(`<li>
+      <a class="news-row" href="#news/${esc(item.id)}">
+        ${
+          item.quoteImg
+            ? `<img class="news-thumb" src="${esc(item.quoteImg)}" alt="" loading="lazy" referrerpolicy="no-referrer" style="object-fit:cover;">`
+            : `<div class="photo news-thumb ${esc(item.thumb || 'p0')}" aria-hidden="true"></div>`
+        }
+        <div class="news-row-main">
+          <span class="news-row-title">${esc(item.title)}</span>
+          <div class="news-row-meta">
+            <span class="news-date">${esc(item.date)}</span>
+            <span class="news-badge${newsBadgeClass(item.category)}">${esc(item.category)}</span>
           </div>
-          <span class="news-row-arrow" aria-hidden="true">→</span>
-        </a>
-      </li>`
-    )
-    .join('');
+          <span class="news-row-sub">${esc(item.summary)}</span>
+        </div>
+        <span class="news-row-arrow" aria-hidden="true">→</span>
+      </a>
+    </li>`);
+    if (i === 4) rows.push(renderInFeedPr(0));
+    if (i === 9) rows.push(renderInFeedPr(1));
+  });
+  listEl.innerHTML = rows.join('');
 }
 renderNewsHome();
 

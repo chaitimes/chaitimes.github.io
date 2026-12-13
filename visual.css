@@ -170,6 +170,46 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   flex: 1;
 }
 
+.infeed-pr {
+  padding: 14px 0;
+}
+
+.infeed-pr-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: #fff7eb;
+  border: 1px solid #d7b68a;
+}
+
+.prod-svg {
+  width: 68px;
+  height: 68px;
+  flex: 0 0 68px;
+  border-radius: 10px;
+}
+
+.infeed-pr-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.infeed-pr-body strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 15px;
+  margin: 2px 0 4px;
+  color: var(--soil);
+}
+
+.infeed-pr-body p {
+  margin: 0 0 10px;
+  font-size: 12px;
+  color: var(--soil-muted);
+}
+
 .aff-head-row {
   display: flex;
   align-items: center;
