@@ -176,19 +176,23 @@ function openNewsArticle(id) {
   const items = window.chaiNews || [];
   const item = items.find(x => x.id === id);
   if (!item) return;
+  const affImgHtml =
+    item.affiliate && item.affiliate.img && /^https:\/\//.test(item.affiliate.img)
+      ? `<img class="aff-modal-thumb" src="${esc(item.affiliate.img)}" alt="${esc(item.affiliate.title)}" loading="lazy" style="object-fit:contain;background:#fff;padding:4px;">`
+      : '';
   const affHtml = item.affiliate
     ? `<div class="affiliate-box">
         <span class="affiliate-pr">PR・関連商品</span>
         <div class="aff-modal-row">
-          <div class="photo aff-modal-thumb ${esc(item.thumb || 'kuramae-nb')}" aria-hidden="true"></div>
+          ${affImgHtml}
           <div>
             <h3>${esc(item.affiliate.title)}</h3>
             <p style="margin-bottom:0;">${esc(item.affiliate.desc)}</p>
           </div>
         </div>
         <div class="affiliate-btns">
-          <a target="_blank" rel="noopener noreferrer sponsored" href="${esc(affUrl(item.affiliate.amazon, 'amazon'))}" class="btn-aff-amz">Amazonで見る ↗</a>
-          <a target="_blank" rel="noopener noreferrer sponsored" href="${esc(affUrl(item.affiliate.rakuten, 'rakuten'))}" class="btn-aff-rak">楽天市場で見る ↗</a>
+          <a target="_blank" rel="noopener noreferrer sponsored" href="${esc(affUrl(item.affiliate.amazon, 'amazon'))}" class="btn-aff-amz">Amazonで商品を見る ↗</a>
+          <a target="_blank" rel="noopener noreferrer sponsored" href="${esc(affUrl(item.affiliate.rakuten, 'rakuten'))}" class="btn-aff-rak">楽天市場で商品を見る ↗</a>
         </div>
       </div>`
     : '';
