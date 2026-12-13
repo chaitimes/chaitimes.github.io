@@ -1,0 +1,11 @@
+# 東京チャイマップ｜robots.txt
+# 独自ドメインまたは別URLで公開する場合は、最下行の Sitemap URL を公開ドメインに合わせて変更してください。
+
+User-agent: *
+Allow: /
+Disallow: /*.py$
+Disallow: /UPDATE.md
+Disallow: /DEPLOY.md
+Disallow: /daily-update.yml
+
+Sitemap: https://tokyo-chai-map.pages.dev/sitemap.xml
