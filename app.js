@@ -130,7 +130,7 @@ function renderNewsHome() {
   if (allBtn) allBtn.textContent = `すべてのニュースを見る（全${items.length}件） →`;
 
   if (pillsEl) {
-    const cats = ['', '新店舗', 'チェーン・メーカー', '間借り・屋台', 'イベント'];
+    const cats = ['', '新店舗', 'チェーン・メーカー', 'スイーツ・グルメ', 'おうちチャイ', '間借り・屋台', 'イベント'];
     pillsEl.innerHTML = cats
       .map(c => {
         const cnt = c ? items.filter(x => x.category === c).length : items.length;
@@ -147,7 +147,7 @@ function renderNewsHome() {
 
   const filtered = activeHomeNewsCat ? items.filter(x => x.category === activeHomeNewsCat) : items;
   listEl.innerHTML = filtered
-    .slice(0, 6)
+    .slice(0, 15)
     .map(
       item => `<li>
         <a class="news-row" href="#news/${esc(item.id)}">
@@ -227,7 +227,7 @@ function openNewsArticle(id) {
 
 function openNewsArchive(cat = '') {
   const items = window.chaiNews || [];
-  const cats = ['', '新店舗', 'チェーン・メーカー', '間借り・屋台', 'イベント'];
+  const cats = ['', '新店舗', 'チェーン・メーカー', 'スイーツ・グルメ', 'おうちチャイ', '間借り・屋台', 'イベント'];
   const filtered = cat ? items.filter(x => x.category === cat) : items;
   d.innerHTML = `
     <div class="dialog-head">
