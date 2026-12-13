@@ -30,7 +30,7 @@
   </a>
   <nav class="header-nav" aria-label="メインメニュー">
     <button type="button" class="nav-tab active" data-view="home">チャイニュース</button>
-    <button type="button" class="nav-tab" data-view="shops">東京のお店一覧</button>
+    <button type="button" class="nav-tab" data-view="shops">全国のお店一覧</button>
   </nav>
 </header>
 
@@ -105,11 +105,11 @@
   <section class="shop-banner-section">
     <div class="shop-banner-card">
       <div>
-        <p class="eyebrow">TOKYO 23 WARDS GUIDE</p>
-        <h2>東京23区のチャイ専門店・スタンド一覧（15店）</h2>
-        <p>蔵前・中目黒・恵比寿・下北沢・両国・高円寺・代々木公園など、東京23区のチャイ店舗をエリア別＆Googleマップで探せます。</p>
+        <p class="eyebrow">JAPAN CHAI GUIDE</p>
+        <h2>全国のチャイ専門店・スタンド一覧</h2>
+        <p>東京・大阪・京都・神奈川・愛知・福岡など、全国のチャイ専門店を都道府県別＆Googleマップで探せます。</p>
       </div>
-      <button type="button" class="btn-go-shops" data-view="shops">東京のお店一覧を見る →</button>
+      <button type="button" class="btn-go-shops" data-view="shops">全国のお店一覧を見る →</button>
     </div>
   </section>
 </div>
@@ -119,23 +119,23 @@
   <section class="guide-section" aria-labelledby="title">
     <div class="section-head">
       <div>
-        <p class="eyebrow">STREET GUIDE</p>
-        <h2 id="title">東京23区のチャイお店一覧 <i>Chai Guide</i></h2>
+        <p class="eyebrow">JAPAN CHAI GUIDE</p>
+        <h2 id="title">全国のチャイお店一覧 <i>Chai Guide</i></h2>
       </div>
-      <div id="station-pills" class="station-pills" role="group" aria-label="駅から選ぶ"></div>
+      <div id="station-pills" class="station-pills" role="group" aria-label="都道府県から選ぶ"></div>
     </div>
 
     <div class="pin-map-box">
-      <iframe id="gmap-area" class="gmap-area-frame" title="東京23区 チャイマップ（Googleマップ）" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E6%9D%B1%E4%BA%AC23%E5%8C%BA+%E3%83%81%E3%83%A3%E3%82%A4%E5%B0%82%E9%96%80%E5%BA%97&t=&z=12&ie=UTF8&iwloc=&output=embed"></iframe>
-      <small class="pin-map-hint">※ 駅ピルを選ぶとGoogleマップの表示エリアも連動します</small>
+      <iframe id="gmap-area" class="gmap-area-frame" title="全国チャイマップ（Googleマップ）" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E6%97%A5%E6%9C%AC+%E3%83%81%E3%83%A3%E3%82%A4%E5%B0%82%E9%96%80%E5%BA%97&t=&z=6&ie=UTF8&iwloc=&output=embed"></iframe>
+      <small class="pin-map-hint">※ 都道府県を選ぶとGoogleマップの表示エリアも連動します</small>
     </div>
 
-    <nav class="filter-bar" aria-label="場所から絞り込む">
+    <nav class="filter-bar" aria-label="都道府県から絞り込む">
       <label class="filter-field">
-        <span>場所（駅）を選ぶ</span>
+        <span>都道府県を選ぶ</span>
         <div class="select-wrap">
           <select id="station">
-            <option value="">すべての場所</option>
+            <option value="">すべての都道府県</option>
           </select>
         </div>
       </label>
@@ -168,7 +168,7 @@
 
 <nav class="mobile-dock" aria-label="クイックナビ">
   <button type="button" class="dock-btn active" data-view="home"><span>ニュース</span></button>
-  <button type="button" class="dock-btn" data-view="shops"><span>東京のお店一覧</span></button>
+  <button type="button" class="dock-btn" data-view="shops"><span>全国のお店一覧</span></button>
 </nav>
 
 <dialog aria-label="詳細"></dialog>

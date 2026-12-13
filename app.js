@@ -7,17 +7,23 @@ const link = (url, label, cls = '') =>
   /^https:\/\//.test(url)
     ? `<a target="_blank" rel="noopener noreferrer" class="${cls}" href="${esc(url)}">${label} ↗</a>`
     : '';
+const prefOf = s => (s.pref && s.pref.value) || '東京都';
+const fullAddr = s => {
+  const p = prefOf(s);
+  const a = s.address.value || '';
+  return a.startsWith(p) ? a : p + a;
+};
 const route = s =>
   link(
     'https://www.google.com/maps/dir/?api=1&destination=' +
-      encodeURIComponent('東京都' + s.address.value + ' ' + s.name.value),
+      encodeURIComponent(fullAddr(s) + ' ' + s.name.value),
     '経路',
     'route'
   );
 const mapsPhotoReviewLink = s =>
   link(
     'https://www.google.com/maps/search/?api=1&query=' +
-      encodeURIComponent('東京都' + s.address.value + ' ' + s.name.value),
+      encodeURIComponent(fullAddr(s) + ' ' + s.name.value),
     'Googleマップで写真・口コミを見る',
     'dialog-link'
   );
@@ -333,32 +339,32 @@ function openShopPage(shopId) {
   const s = shops[idx];
   const info = ed(s.id);
   const pl = placeInfo(s.id);
-  const mapQuery = encodeURIComponent('東京都' + s.address.value + ' ' + s.name.value);
+  const mapQuery = encodeURIComponent(fullAddr(s) + ' ' + s.name.value);
   const prevShop = shops[(idx - 1 + shops.length) % shops.length];
   const nextShop = shops[(idx + 1) % shops.length];
 
   const heroHtml =
     pl && pl.photoUrl
       ? `<div class="shop-quote-media" style="border-radius:14px;margin-bottom:16px;">
-          <mark>${v(s.station)}駅</mark>
+          <mark>${esc(prefOf(s))}</mark>
           <img src="${esc(pl.photoUrl)}" alt="${v(s.name)}" loading="lazy" referrerpolicy="no-referrer">
           <div class="shop-quote-cite">${esc(pl.photoAttribution || 'Googleマップ公式写真')}</div>
         </div>`
       : `<div class="photo ${pics[s.id] ?? 'p7'}" style="height:240px;border-radius:14px;margin-bottom:16px;">
-          <mark>${v(s.station)}駅</mark>
+          <mark>${esc(prefOf(s))}</mark>
           <span class="photo-source-tag">AIイメージ</span>
         </div>`;
 
   d.innerHTML = `
     <div class="dialog-head">
-      <b>店舗紹介ページ　／　${v(s.station)}駅</b>
+      <b>店舗紹介ページ　／　${esc(prefOf(s))}</b>
       <button type="button" class="dialog-close" aria-label="閉じる">×</button>
     </div>
     <div class="dialog-body">
       ${heroHtml}
       <div class="card-meta" style="margin-bottom:4px;">
         <span>${v(s.kind)}</span>
-        <span>東京都${v(s.address)}</span>
+        <span>${esc(fullAddr(s))}</span>
       </div>
       <h2>${v(s.name)}</h2>
       ${info ? `<p class="entry-overview">${esc(info.overview)}</p>` : ''}
@@ -395,25 +401,25 @@ function openShopPage(shopId) {
   d.scrollTop = 0;
 }
 
-/* 5. Tokyo Shops Directory (Separate Content) */
+/* 5. Nationwide Shops Directory (Prefecture-based, no stations) */
 function populateFilterOptions() {
-  const stationSel = $('#station');
-  if (!stationSel) return;
-  const stations = [...new Set(shops.map(s => s.station.value))];
-  stationSel.innerHTML =
-    '<option value="">すべての場所</option>' +
-    stations.map(st => `<option value="${esc(st)}">${esc(st)}</option>`).join('');
+  const prefSel = $('#station');
+  if (!prefSel) return;
+  const prefs = [...new Set(shops.map(prefOf))];
+  prefSel.innerHTML =
+    '<option value="">すべての都道府県</option>' +
+    prefs.map(pf => `<option value="${esc(pf)}">${esc(pf)}</option>`).join('');
 }
 populateFilterOptions();
 
 function updatePinMap() {
   const frame = $('#gmap-area');
   if (!frame) return;
-  const st = $('#station').value;
-  const q = st
-    ? encodeURIComponent(`東京都 ${st}駅 チャイ`)
-    : encodeURIComponent('東京23区 チャイ専門店');
-  const z = st ? 15 : 12;
+  const pf = $('#station').value;
+  const q = pf
+    ? encodeURIComponent(`${pf} チャイ専門店`)
+    : encodeURIComponent('日本 チャイ専門店');
+  const z = pf ? 11 : 6;
   const nextSrc = `https://maps.google.com/maps?q=${q}&t=&z=${z}&ie=UTF8&iwloc=&output=embed`;
   if (frame.dataset.src !== nextSrc) {
     frame.dataset.src = nextSrc;
@@ -422,23 +428,23 @@ function updatePinMap() {
 }
 
 function renderStationPills() {
-  const stationCounts = new Map();
+  const prefCounts = new Map();
   shops.forEach(s => {
-    const st = s.station.value;
-    stationCounts.set(st, (stationCounts.get(st) || 0) + 1);
+    const pf = prefOf(s);
+    prefCounts.set(pf, (prefCounts.get(pf) || 0) + 1);
   });
-  const activeStation = $('#station').value;
+  const activePref = $('#station').value;
   const pillsHtml = [
-    `<button type="button" class="pill${activeStation === '' ? ' active' : ''}" data-station="">全駅<span>${shops.length}</span></button>`,
-    ...[...stationCounts.entries()].map(
-      ([st, cnt]) =>
-        `<button type="button" class="pill${activeStation === st ? ' active' : ''}" data-station="${esc(st)}">${esc(st)}<span>${cnt}</span></button>`
+    `<button type="button" class="pill${activePref === '' ? ' active' : ''}" data-pref="">全国<span>${shops.length}</span></button>`,
+    ...[...prefCounts.entries()].map(
+      ([pf, cnt]) =>
+        `<button type="button" class="pill${activePref === pf ? ' active' : ''}" data-pref="${esc(pf)}">${esc(pf)}<span>${cnt}</span></button>`
     )
   ].join('');
   $('#station-pills').innerHTML = pillsHtml;
   $('#station-pills').querySelectorAll('button').forEach(btn => {
     btn.onclick = () => {
-      $('#station').value = btn.dataset.station;
+      $('#station').value = btn.dataset.pref;
       render();
     };
   });
@@ -451,7 +457,7 @@ function render() {
   let total = 0;
   const html = shops
     .map(s => {
-      if (filters[0].value && filters[0].value !== s.station.value) return '';
+      if (filters[0].value && filters[0].value !== prefOf(s)) return '';
       n++;
       total += s.menus.length;
       const info = ed(s.id);
@@ -459,12 +465,12 @@ function render() {
       const mediaHtml =
         pl && pl.photoUrl
           ? `<div class="shop-quote-media">
-              <mark>${v(s.station)}駅</mark>
+              <mark>${esc(prefOf(s))}</mark>
               <img src="${esc(pl.photoUrl)}" alt="${v(s.name)}" loading="lazy" referrerpolicy="no-referrer" onclick="location.hash='shop-page/${s.id}'" style="cursor:pointer;">
               <div class="shop-quote-cite">${esc(pl.photoAttribution || 'Googleマップ公式写真')}</div>
             </div>`
           : `<a href="#shop-page/${s.id}" class="photo ${pics[s.id] ?? 'p7'}" style="height:250px;width:100%;" aria-label="${v(s.name)}の紹介ページを見る">
-              <mark>${v(s.station)}駅</mark>
+              <mark>${esc(prefOf(s))}</mark>
               <span class="photo-source-tag">AIイメージ</span>
             </a>`;
 
@@ -474,7 +480,7 @@ function render() {
           <div class="entry-head-body">
             <div class="card-meta">
               <span>${v(s.kind)}</span>
-              <span class="card-address">東京都${v(s.address)}</span>
+              <span class="card-address">${esc(fullAddr(s))}</span>
             </div>
             <h2><a href="#shop-page/${s.id}">${v(s.name)}</a></h2>
             ${info ? `<p class="entry-overview">${esc(info.overview)}</p>` : ''}
