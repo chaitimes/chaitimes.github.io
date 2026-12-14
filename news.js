@@ -228,6 +228,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-11-13-2-6a41ab78",
+    "date": "2026.11.13",
+    "category": "スイーツ・グルメ",
+    "area": "全国・東京",
+    "thumb": "p2",
+    "title": "【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ - えん食べ [グルメニュース]",
+    "summary": "えん食べ [グルメニュース]が2026.11.13に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nえん食べ [グルメニュース]より2026.11.13付で公開された「【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：えん食べ [グルメニュース]\n・公開日：2026.11.13\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQVEMxZGphbGk3WnA4cXJ3M1IyV2RfWlduYk9lNU9KbmRvb0VUc0lxX2J3ZHpadmc3VkdSSHpPcWNndDFnVjJVUFBUaXVRQjdGQTJjV3JDSTFicVluQ2NyU193ZFIwWHR5ZU9sa0lnWWNPRG4wWGU4MFQ2cmRTU1kza3dvZ3NJcy1rWmlDRHQxNmtXYXhxdnl1MTd3UTF0V3EtYUVIeTJiV0ZrOFcwTmJnZV9PcDJvUEswRTh0czBQZlFSMW9pU2RMaHd30gHPAUFVX3lxTE9vUDN3MkdzOWRmQWxWSllEb3dhUTBRQkVUUEV1UXdUSk5uTzFuYnlvWjBJNk9KXzVla3JIR1dpRUQxVE5TamNua0dxcFhJa2d4MEdHSFpib2ZjVDhMQkFvV0M0M29raEllQlJ3Q1Mtc19MUnBINnJ6anRaUFdwdGZTU1V1OWRhZUNxS2dvRDFUdWpvaXoyVWVZc0hTUDdiczRnWWpvQVJVY0lZT3V5bEdmdVpBRmNUTGpBV0pyOTNqekQtLVF3R2JmSWJaNWZYZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEMxZGphbGk3WnA4cXJ3M1IyV2RfWlduYk9lNU9KbmRvb0VUc0lxX2J3ZHpadmc3VkdSSHpPcWNndDFnVjJVUFBUaXVRQjdGQTJjV3JDSTFicVluQ2NyU193ZFIwWHR5ZU9sa0lnWWNPRG4wWGU4MFQ2cmRTU1kza3dvZ3NJcy1rWmlDRHQxNmtXYXhxdnl1MTd3UTF0V3EtYUVIeTJiV0ZrOFcwTmJnZV9PcDJvUEswRTh0czBQZlFSMW9pU2RMaHd30gHPAUFVX3lxTE9vUDN3MkdzOWRmQWxWSllEb3dhUTBRQkVUUEV1UXdUSk5uTzFuYnlvWjBJNk9KXzVla3JIR1dpRUQxVE5TamNua0dxcFhJa2d4MEdHSFpib2ZjVDhMQkFvV0M0M29raEllQlJ3Q1Mtc19MUnBINnJ6anRaUFdwdGZTU1V1OWRhZUNxS2dvRDFUdWpvaXoyVWVZc0hTUDdiczRnWWpvQVJVY0lZT3V5bEdmdVpBRmNUTGpBV0pyOTNqekQtLVF3R2JmSWJaNWZYZw?oc=5",
+    "source": "えん食べ [グルメニュース]（Google News RSS）",
+    "affiliate": {
+      "id": "chai_syrup",
+      "title": "イトク食品 クラフトジンジャーチャイ 濃縮シロップ 200ml",
+      "desc": "牛乳やオーツミルクで割るだけで、ホットもアイスも30秒で完成する国産生姜＆スパイスのクラフトチャイベース。",
+      "img": "https://m.media-amazon.com/images/I/61EGnf9uvjL._AC_SL1500_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
+      "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
+    }
+  },
+  {
     "id": "rss-b5a8393d-b5a8393d",
     "date": "2026.11.06",
     "category": "スイーツ・グルメ",
@@ -978,4 +999,4 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.13 22:21 JST", "totalNews": 47};
+window.chaiMeta = {"updatedAt": "2026.12.14 18:48 JST", "totalNews": 48};
