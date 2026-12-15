@@ -278,7 +278,7 @@ window.chaiNews = [
     "title": "ショウガやスパイスの独特な風味でホッと一息つける「薬膳好日 薬膳チャイ／薬膳ジンジャーエール」を飲んでみた - GIGAZINE",
     "summary": "GIGAZINEが2026.11.04に公開した「チェーン・メーカー」カテゴリのニュースです。大手飲料メーカーやカフェチェーンによるチャイ関連商品の発売・展開情報です。「ショウガやスパイスの独特な風味でホッと一息つける「薬膳好日 薬膳チャイ／薬膳ジンジャーエール」を飲んでみた」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nGIGAZINEより2026.11.04付で公開された「ショウガやスパイスの独特な風味でホッと一息つける「薬膳好日 薬膳チャイ／薬膳ジンジャーエール」を飲んでみた」に関する記事です（カテゴリ：チェーン・メーカー）。\n大手飲料メーカーやカフェチェーンによるチャイ関連商品の発売・展開情報です。\n\n【掲載情報】\n・配信元：GIGAZINE\n・公開日：2026.11.04\n・カテゴリ：チェーン・メーカー\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE9tTi1sQi0xR3hPMmQ5TnZVSkE5cVRXUHJhVEltdEE3TkQ3OThuamU2Nm9zbW5vSms4RlUtYUlTaW1WVDByVDNpdk04bmkzd3liTTRKQ3VvSkFpTDlSbXZwMklOSkNoMGxYd0hCMV9jenUzMjBBeUE?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tTi1sQi0xR3hPMmQ5TnZVSkE5cVRXUHJhVEltdEE3TkQ3OThuamU2Nm9zbW5vSms4RlUtYUlTaW1WVDByVDNpdk04bmkzd3liTTRKQ3VvSkFpTDlSbXZwMklOSkNoMGxYd0hCMV9jenUzMjBBeUE?oc=5",
+    "url": "https://gigazine.net/news/20261104-suntory-yakuzen-ginger-ale-chai/",
     "source": "GIGAZINE（Google News RSS）",
     "affiliate": {
       "id": "yakuzen_rtd",
@@ -288,7 +288,8 @@ window.chaiNews = [
       "cite": "画像引用：Amazon.co.jp 商品ページ",
       "amazon": "https://www.amazon.co.jp/dp/B0HJCB9B2R",
       "rakuten": "https://item.rakuten.co.jp/izmic-ec/680142-01/"
-    }
+    },
+    "quoteImg": "https://i.gzn.jp/img/2026/11/04/suntory-yakuzen-ginger-ale-chai/00.jpg"
   },
   {
     "id": "rss-web-3211b274",
