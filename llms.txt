@@ -1,13 +1,13 @@
 # CHAI TIMES（チャイタイムズ）
 
-> 日本全国のチャイ専門ニュース・本格マサラチャイの作り方・アーユルヴェーダ6大スパイス図鑑・全国23店舗のチャイ専門店ガイドを提供する専門メディア。
+> 日本全国のチャイ専門ニュース・本格マサラチャイの作り方・アーユルヴェーダ6大スパイス図鑑・全国33店舗のチャイ専門店ガイドを提供する専門メディア。
 
 ## 公式サイト・公式SNS
 - Website: https://chaitimes.github.io/
 - Official X: https://x.com/chaitimes_jp
 - Sitemap: https://chaitimes.github.io/sitemap.xml
 - ニュースアーカイブ（41件）: https://chaitimes.github.io/news/index.html
-- 全国のチャイ専門店一覧（23店舗）: https://chaitimes.github.io/area/index.html
+- 全国のチャイ専門店一覧（33店舗）: https://chaitimes.github.io/area/index.html
 
 ## 特集・完全ガイド
 - [本格マサラチャイの作り方・黄金比](https://chaitimes.github.io/guides/masala-chai-recipe.html): おうちで濃厚な本格マサラチャイを作る黄金比（水100ml：牛乳150ml・アッサムCTC茶葉5g）と4ステップ手順、薄くなる・香りが立たない原因と解決法を解説。
@@ -29,11 +29,16 @@
 
 ## 都道府県別チャイ専門店ガイド
 - [東京都のチャイ専門店](https://chaitimes.github.io/area/tokyo.html)
+- [神奈川県のチャイ専門店](https://chaitimes.github.io/area/kanagawa.html)
 - [大阪府のチャイ専門店](https://chaitimes.github.io/area/osaka.html)
 - [京都府のチャイ専門店](https://chaitimes.github.io/area/kyoto.html)
-- [神奈川県のチャイ専門店](https://chaitimes.github.io/area/kanagawa.html)
+- [兵庫県のチャイ専門店](https://chaitimes.github.io/area/hyogo.html)
 - [愛知県のチャイ専門店](https://chaitimes.github.io/area/aichi.html)
 - [福岡県のチャイ専門店](https://chaitimes.github.io/area/fukuoka.html)
+- [北海道のチャイ専門店](https://chaitimes.github.io/area/hokkaido.html)
+- [宮城県のチャイ専門店](https://chaitimes.github.io/area/miyagi.html)
+- [広島県のチャイ専門店](https://chaitimes.github.io/area/hiroshima.html)
+- [沖縄県のチャイ専門店](https://chaitimes.github.io/area/okinawa.html)
 
 ## 編集方針
 - 実際に体験していない内容を体験談のように記述しない。

@@ -30,11 +30,16 @@ JST = timezone(timedelta(hours=9))
 
 PREF_SLUGS = {
     "東京都": "tokyo",
+    "神奈川県": "kanagawa",
     "大阪府": "osaka",
     "京都府": "kyoto",
-    "神奈川県": "kanagawa",
+    "兵庫県": "hyogo",
     "愛知県": "aichi",
     "福岡県": "fukuoka",
+    "北海道": "hokkaido",
+    "宮城県": "miyagi",
+    "広島県": "hiroshima",
+    "沖縄県": "okinawa",
 }
 
 
