@@ -8,6 +8,7 @@
 - Sitemap: https://chaitimes.github.io/sitemap.xml
 - ニュースアーカイブ（41件）: https://chaitimes.github.io/news/index.html
 - 全国のチャイ専門店一覧（33店舗）: https://chaitimes.github.io/area/index.html
+- 主要駅別ガイド: https://chaitimes.github.io/station/index.html
 
 ## 特集・完全ガイド
 - [本格マサラチャイの作り方・黄金比](https://chaitimes.github.io/guides/masala-chai-recipe.html): おうちで濃厚な本格マサラチャイを作る黄金比（水100ml：牛乳150ml・アッサムCTC茶葉5g）と4ステップ手順、薄くなる・香りが立たない原因と解決法を解説。
@@ -39,6 +40,13 @@
 - [宮城県のチャイ専門店](https://chaitimes.github.io/area/miyagi.html)
 - [広島県のチャイ専門店](https://chaitimes.github.io/area/hiroshima.html)
 - [沖縄県のチャイ専門店](https://chaitimes.github.io/area/okinawa.html)
+
+## 主要駅別チャイ専門店ガイド
+- [蔵前駅のチャイ専門店](https://chaitimes.github.io/station/kuramae.html)
+- [両国駅のチャイ専門店](https://chaitimes.github.io/station/ryogoku.html)
+- [中目黒駅のチャイ専門店](https://chaitimes.github.io/station/nakameguro.html)
+- [恵比寿駅のチャイ専門店](https://chaitimes.github.io/station/ebisu.html)
+- [下北沢駅のチャイ専門店](https://chaitimes.github.io/station/shimokitazawa.html)
 
 ## 編集方針
 - 実際に体験していない内容を体験談のように記述しない。

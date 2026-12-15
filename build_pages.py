@@ -42,6 +42,14 @@ PREF_SLUGS = {
     "沖縄県": "okinawa",
 }
 
+STATION_SLUGS = {
+    "蔵前": "kuramae",
+    "両国": "ryogoku",
+    "中目黒": "nakameguro",
+    "恵比寿": "ebisu",
+    "下北沢": "shimokitazawa",
+}
+
 
 def load_shops() -> List[Dict[str, Any]]:
     raw = SHOPS_JS.read_text(encoding="utf-8")
@@ -662,6 +670,10 @@ def render_shell(
         f'<a href="{prefix}area/{slug}.html">{esc(pref)}の専門店</a>'
         for pref, slug in PREF_SLUGS.items()
     )
+    station_links = "".join(
+        f'<a href="{prefix}station/{slug}.html">{esc(st)}駅</a>'
+        for st, slug in STATION_SLUGS.items()
+    )
 
     return f"""<!doctype html>
 <html lang="ja">
@@ -728,6 +740,7 @@ def render_shell(
       <a href="{prefix}index.html">トップページ</a>
       {guide_links}
       {area_links}
+      {station_links}
     </div>
   </section>
 </main>
@@ -1282,9 +1295,117 @@ def generate_news_pages(
     return urls
 
 
+def generate_station_pages(
+    site_url: str,
+    shops: List[Dict[str, Any]],
+    today: str,
+) -> List[Tuple[str, str, str, str]]:
+    out_dir = ROOT / "station"
+    out_dir.mkdir(exist_ok=True)
+    urls: List[Tuple[str, str, str, str]] = []
+
+    by_station: Dict[str, List[Dict[str, Any]]] = {}
+    for sh in shops:
+        st = val(sh.get("station"))
+        if st and st not in PREF_SLUGS:
+            by_station.setdefault(st, []).append(sh)
+
+    target_stations = {st: items for st, items in by_station.items() if len(items) >= 2}
+
+    idx_cards = ""
+    for st, items in target_stations.items():
+        slug = STATION_SLUGS.get(st, sanitize_slug(st))
+        idx_cards += (
+            f'<a class="seo-mini-card" href="{slug}.html">'
+            f'<strong>{esc(st)}駅のチャイ専門店（{len(items)}件）</strong>'
+            f'<span>{esc(st)}周辺で巡れるチャイ専門店・カフェまとめ</span></a>'
+        )
+    idx_canon = f"{site_url}/station/index.html"
+    idx_html = render_shell(
+        title="主要駅別のチャイ専門店・街歩きガイド一覧 | CHAI TIMES",
+        description="蔵前・中目黒・恵比寿・下北沢・両国など、複数店舗が徒歩圏内に集まる主要駅のチャイ専門店まとめ。",
+        canonical_url=idx_canon,
+        og_image=f"{site_url}/shop-kuramae.jpg",
+        depth=1,
+        json_ld={"@context": "https://schema.org", "@graph": [breadcrumb_ld([("ホーム", f"{site_url}/"), ("駅別ガイド", idx_canon)])]},
+        breadcrumbs=[("ホーム", "../index.html"), ("駅別ガイド", "")],
+        body_html=f"""
+<header class="seo-hero">
+  <p class="seo-eyebrow">STATION CHAI GUIDE</p>
+  <h1 class="seo-h1">主要駅別のチャイ専門店・街歩きガイド</h1>
+  <p class="seo-lead">複数店舗が集まる駅を中心に、街歩きと合わせて巡れるチャイ専門店・カフェを駅別にまとめました。</p>
+</header>
+<section class="seo-card">
+  <h2>駅別まとめ一覧</h2>
+  <div class="seo-grid">{idx_cards}</div>
+</section>
+""",
+    )
+    (out_dir / "index.html").write_text(idx_html, encoding="utf-8")
+    urls.append((idx_canon, today, "weekly", "0.85"))
+
+    for st, items in target_stations.items():
+        slug = STATION_SLUGS.get(st, sanitize_slug(st))
+        pref = val(items[0].get("pref")) or "東京都"
+        canon = f"{site_url}/station/{slug}.html"
+        title = f"{st}のチャイ専門店・おすすめカフェまとめ（{len(items)}選）｜CHAI TIMES"
+        desc = f"{st}駅周辺（{pref}）で本格チャイが飲める人気専門店・カフェ{len(items)}店舗を徹底整理。メニュー価格・住所・経路を比較。"
+
+        cards = ""
+        item_list = []
+        for idx, sh in enumerate(items):
+            sid = sanitize_slug(sh["id"])
+            sname = val(sh.get("name"))
+            kind = val(sh.get("kind")) or "チャイ専門店"
+            addr = val(sh.get("address"))
+            menus = sh.get("menus") or []
+            menu_preview = " / ".join(f"{val(m.get('name'))}({val(m.get('price')) or '価格未確認'})" for m in menus[:2]) or "チャイ各種"
+            cards += (
+                f'<a class="seo-mini-card" href="../shops/{sid}.html">'
+                f'<strong>{esc(sname)}</strong>'
+                f'<span>{esc(kind)}｜{esc(addr)}</span>'
+                f'<span style="margin-top:4px;color:#8c4a27;">{esc(menu_preview)}</span></a>'
+            )
+            item_list.append({"@type": "ListItem", "position": idx + 1, "name": sname, "url": f"{site_url}/shops/{sid}.html"})
+
+        body = f"""
+<header class="seo-hero">
+  <p class="seo-eyebrow">STATION GUIDE ・ {esc(st)}駅（{esc(pref)}）</p>
+  <h1 class="seo-h1">{esc(st)}のチャイ専門店・おすすめカフェ（{len(items)}店舗）</h1>
+  <p class="seo-lead">{esc(desc)}</p>
+</header>
+<section class="seo-card">
+  <h2>{esc(st)}駅周辺の掲載店舗</h2>
+  <div class="seo-grid">{cards}</div>
+</section>
+"""
+        ld = {
+            "@context": "https://schema.org",
+            "@graph": [
+                breadcrumb_ld([("ホーム", f"{site_url}/"), ("駅別ガイド", idx_canon), (f"{st}駅", canon)]),
+                {"@type": "ItemList", "name": f"{st}のチャイ専門店", "itemListElement": item_list},
+            ],
+        }
+        html_doc = render_shell(
+            title=title,
+            description=desc,
+            canonical_url=canon,
+            og_image=f"{site_url}/shop-kuramae.jpg",
+            depth=1,
+            json_ld=ld,
+            breadcrumbs=[("ホーム", "../index.html"), ("駅別ガイド", "index.html"), (f"{st}駅", "")],
+            body_html=body,
+        )
+        (out_dir / f"{slug}.html").write_text(html_doc, encoding="utf-8")
+        urls.append((canon, today, "weekly", "0.85"))
+
+    return urls
+
+
 def update_llms_txt(site_url: str, shops: List[Dict[str, Any]], news: List[Dict[str, Any]]) -> None:
     guide_lines = "\n".join(f"- [{g['short_title']}]({site_url}/guides/{g['slug']}.html): {g['description']}" for g in GUIDES)
     area_lines = "\n".join(f"- [{pref}のチャイ専門店]({site_url}/area/{slug}.html)" for pref, slug in PREF_SLUGS.items())
+    station_lines = "\n".join(f"- [{st}駅のチャイ専門店]({site_url}/station/{slug}.html)" for st, slug in STATION_SLUGS.items())
     content = f"""# CHAI TIMES（チャイタイムズ）
 
 > 日本全国のチャイ専門ニュース・本格マサラチャイの作り方・アーユルヴェーダ6大スパイス図鑑・全国{len(shops)}店舗のチャイ専門店ガイドを提供する専門メディア。
@@ -1295,12 +1416,16 @@ def update_llms_txt(site_url: str, shops: List[Dict[str, Any]], news: List[Dict[
 - Sitemap: {site_url}/sitemap.xml
 - ニュースアーカイブ（{len(news)}件）: {site_url}/news/index.html
 - 全国のチャイ専門店一覧（{len(shops)}店舗）: {site_url}/area/index.html
+- 主要駅別ガイド: {site_url}/station/index.html
 
 ## 特集・完全ガイド
 {guide_lines}
 
 ## 都道府県別チャイ専門店ガイド
 {area_lines}
+
+## 主要駅別チャイ専門店ガイド
+{station_lines}
 
 ## 編集方針
 - 実際に体験していない内容を体験談のように記述しない。
@@ -1322,6 +1447,7 @@ def generate_all(site_url: str = "https://chaitimes.github.io") -> List[Tuple[st
     ]
     urls.extend(generate_guide_pages(site_url, today))
     urls.extend(generate_area_pages(site_url, shops, today))
+    urls.extend(generate_station_pages(site_url, shops, today))
     urls.extend(generate_shop_pages(site_url, shops, editorial, today))
     urls.extend(generate_news_pages(site_url, news, today))
     update_llms_txt(site_url, shops, news)

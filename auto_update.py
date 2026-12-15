@@ -9,12 +9,15 @@ CHAI TIMES（チャイタイムズ）｜0円・完全自動運用パイプライ
   5. export.py による単一HTML（TokyoChai.html）の再生成（--skip-export でスキップ可）
 """
 import argparse
+import json
 import os
 import subprocess
 import sys
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
+from urllib.parse import urlparse
 from xml.etree import ElementTree as ET
 
 import build_pages
@@ -31,6 +34,7 @@ FEED_IG_XML = ROOT / "feed_ig.xml"
 EXPORT_PY = ROOT / "export.py"
 
 DEFAULT_SITE_URL = os.environ.get("SITE_URL", "https://chaitimes.github.io").rstrip("/")
+INDEXNOW_KEY = "4f82ce5825c94139a4fe88e9832bac36"
 JST = timezone(timedelta(hours=9))
 
 
@@ -224,6 +228,34 @@ def build_rss_feed_xml(site_url: str, news: List[Dict[str, Any]], mode: str = "d
     return ET.tostring(rss, encoding="unicode", xml_declaration=True) + "\n"
 
 
+def ping_indexnow(site_base: str, url_list: List[str], dry_run: bool = False) -> None:
+    key_file = ROOT / f"{INDEXNOW_KEY}.txt"
+    if not key_file.exists():
+        print(f"[INFO] IndexNow key file ({key_file.name}) not found; skipping IndexNow ping.")
+        return
+    if dry_run:
+        print(f"[DRY-RUN] Would submit {len(url_list)} URLs to IndexNow.")
+        return
+    host = urlparse(site_base).netloc
+    payload = json.dumps({
+        "host": host,
+        "key": INDEXNOW_KEY,
+        "keyLocation": f"{site_base}/{INDEXNOW_KEY}.txt",
+        "urlList": url_list[:10000],
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.indexnow.org/indexnow",
+        data=payload,
+        headers={"Content-Type": "application/json; charset=utf-8"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            print(f"OK: IndexNow submitted {len(url_list)} URLs (HTTP {resp.status}).")
+    except Exception as e:
+        print(f"[WARN] IndexNow ping skipped/failed (non-fatal): {e}")
+
+
 def run_export(dry_run: bool) -> None:
     if dry_run:
         print(f"[DRY-RUN] Would run: {sys.executable} {EXPORT_PY.name}")
@@ -246,6 +278,7 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="ファイルを書き換えずに全ステップを検証する")
     parser.add_argument("--skip-rss", action="store_true", help="RSS取得をスキップして検証・更新のみ行う")
     parser.add_argument("--skip-export", action="store_true", help="TokyoChai.html 生成をスキップする")
+    parser.add_argument("--skip-indexnow", action="store_true", help="IndexNow 送信をスキップする")
     parser.add_argument("--site-url", default=DEFAULT_SITE_URL, help=f"sitemap.xml に出力する公開URL (default: {DEFAULT_SITE_URL})")
     args = parser.parse_args()
 
@@ -280,6 +313,8 @@ def main() -> int:
         FEED_X_XML.write_text(feed_x_content, encoding="utf-8")
         FEED_IG_XML.write_text(feed_ig_content, encoding="utf-8")
         print(f"OK: 静的ページ({len(generated_entries)} URLs), sitemap.xml, llms.txt & RSS feeds を更新しました ({args.site_url})。")
+        if not args.skip_indexnow:
+            ping_indexnow(site_base, [u[0] for u in generated_entries], dry_run=args.dry_run)
 
     print("=== [4/5] X・Instagram 発信コンテンツ生成 ===")
     if args.dry_run:

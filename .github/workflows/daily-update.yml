@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.js sitemap.xml llms.txt feed.xml feed_x.xml feed_ig.xml sns_out/ shops/ area/ guides/ news/
+          git add news.js sitemap.xml llms.txt feed.xml feed_x.xml feed_ig.xml sns_out/ shops/ area/ station/ guides/ news/
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
