@@ -289,7 +289,7 @@ function renderNewsHome() {
 
   const filtered = activeHomeNewsCat ? items.filter(x => x.category === activeHomeNewsCat) : items;
   const rows = [];
-  filtered.slice(0, 20).forEach((item, i) => {
+  filtered.slice(0, 4).forEach((item, i) => {
     const srcName = (item.source || 'CHAI NEWS').split(/[（(]/)[0].trim().slice(0, 14);
     const thumbMedia = item.quoteImg
       ? `<img class="news-thumb" src="${esc(item.quoteImg)}" alt="" loading="lazy" referrerpolicy="no-referrer" style="object-fit:cover;">`
