@@ -44,6 +44,14 @@ def search_place(api_key: str, query: str) -> dict:
         return (data.get("places") or [{}])[0]
 
 
+def fetch_photo_uri(api_key: str, photo_name: str) -> str:
+    url = f"https://places.googleapis.com/v1/{photo_name}/media?maxWidthPx=800&skipHttpRedirect=true"
+    req = urllib.request.Request(url, headers={"X-Goog-Api-Key": api_key})
+    with urllib.request.urlopen(req, timeout=15) as res:
+        data = json.loads(res.read().decode("utf-8"))
+        return data.get("photoUri", "")
+
+
 def main():
     api_key = os.getenv("GOOGLE_PLACES_API_KEY")
     if not api_key:
@@ -57,15 +65,34 @@ def main():
     shops = load_shops()
     cache = {}
     for s in shops:
-        q = f"東京都{s['address']['value']} {s['name']['value']}"
-        place = search_place(api_key, q)
-        cache[s["id"]] = {
-            "rating": place.get("rating"),
-            "userRatingCount": place.get("userRatingCount"),
-            "googleMapsUri": place.get("googleMapsUri"),
-            "hours": (place.get("regularOpeningHours") or {}).get("weekdayDescriptions", []),
-            "attribution": "Powered by Google",
-        }
+        pref = (s.get("pref") or {}).get("value", "東京都")
+        addr = s["address"]["value"]
+        full_addr = addr if addr.startswith(pref) else pref + addr
+        q = f"{full_addr} {s['name']['value']}"
+        try:
+            place = search_place(api_key, q)
+            photos = place.get("photos") or []
+            photo_url = ""
+            photo_attr = "Powered by Google"
+            if photos:
+                pname = photos[0].get("name", "")
+                if pname:
+                    photo_url = fetch_photo_uri(api_key, pname)
+                attrs = photos[0].get("authorAttributions") or []
+                if attrs and attrs[0].get("displayName"):
+                    photo_attr = f"Photo by {attrs[0]['displayName']} / Google"
+            cache[s["id"]] = {
+                "rating": place.get("rating"),
+                "userRatingCount": place.get("userRatingCount"),
+                "googleMapsUri": place.get("googleMapsUri"),
+                "photoUrl": photo_url,
+                "photoAttribution": photo_attr,
+                "hours": (place.get("regularOpeningHours") or {}).get("weekdayDescriptions", []),
+                "attribution": "Powered by Google",
+            }
+            print("OK:", s["id"], "rating:", place.get("rating"), "photo:", bool(photo_url))
+        except Exception as e:
+            print("ERR:", s["id"], e)
     OUT_JS.write_text(
         "window.placesCache = " + json.dumps(cache, ensure_ascii=False, indent=2) + ";\n",
         encoding="utf-8",

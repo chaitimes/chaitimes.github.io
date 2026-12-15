@@ -6,12 +6,24 @@
 - Website: https://chaitimes.github.io/
 - Official X: https://x.com/chaitimes_jp
 - Sitemap: https://chaitimes.github.io/sitemap.xml
+- ニュースアーカイブ（41件）: https://chaitimes.github.io/news/index.html
+- 全国のチャイ専門店一覧（23店舗）: https://chaitimes.github.io/area/index.html
 
-## 主なコンテンツ
-- **チャイ最新ニュース（#news）**: 大手チェーン（スターバックス・タリーズ・無印良品・ゴディバ等）の新作チャイ、コンビニ・飲料メーカーの新発売、新店舗オープン、スイーツ・イベント情報を毎日更新。
-- **本格マサラチャイの作り方（#recipe）**: 黄金比（水100ml：牛乳150ml・アッサムCTC茶葉5g・ホールスパイス）と4ステップ手順、よくある失敗と解決法Q&A。
-- **6大スパイス図鑑＆アーユルヴェーダ（#spices）**: カルダモン・シナモン・ジンジャー・クローブ・ブラックペッパー・スターアニスの特徴と、アーユルヴェーダ（ヴァータ・ピッタ・カパ、アグニ）の知恵に基づく楽しみ方。
-- **全国のチャイ専門店ガイド（#shops）**: 東京都・大阪府・京都府・神奈川県・愛知県・福岡県など全国23店舗のチャイ専門店・スタンドを都道府県別に網羅。
+## 特集・完全ガイド
+- [本格マサラチャイの作り方・黄金比](https://chaitimes.github.io/guides/masala-chai-recipe.html): おうちで濃厚な本格マサラチャイを作る黄金比（水100ml：牛乳150ml・アッサムCTC茶葉5g）と4ステップ手順、薄くなる・香りが立たない原因と解決法を解説。
+- [チャイの6大スパイス図鑑](https://chaitimes.github.io/guides/chai-spices.html): カルダモン・シナモン・ジンジャー・クローブ・ブラックペッパー・スターアニスの特徴と香りの役割、アーユルヴェーダ（3ドーシャ）視点での選び方を解説。
+- [市販・おうちチャイ比較ガイド](https://chaitimes.github.io/guides/commercial-chai-comparison.html): 無印良品・カルディ・日東紅茶のインスタント粉末から、濃縮チャイベース、ティーバッグ、専門店のお取り寄せキットまでタイプ別の選び方を整理。
+- [カフェインレス・ノンカフェインチャイ](https://chaitimes.github.io/guides/caffeine-free-chai.html): 寝る前のリラックスタイムやカフェインを控えたい方におすすめの、ルイボスチャイ・デカフェ紅茶チャイ・ハーブ＆和漢チャイの選び方と作り方。
+- [東京のチャイ専門店エリア別ガイド](https://chaitimes.github.io/guides/tokyo-chai-guide.html): 東京で本格チャイが飲める専門店をエリア別に徹底整理。蔵前・両国・中目黒・恵比寿・下北沢など、街歩きと合わせて巡りたい人気店まとめ。
+- [チャイとは？歴史と紅茶との違い](https://chaitimes.github.io/guides/what-is-chai.html): 『チャイ』の語源や本来の意味、一般的なロイヤルミルクティーとの作り方の違い、スパイス入りマサラチャイが日本で愛される理由をわかりやすく解説。
+
+## 都道府県別チャイ専門店ガイド
+- [東京都のチャイ専門店](https://chaitimes.github.io/area/tokyo.html)
+- [大阪府のチャイ専門店](https://chaitimes.github.io/area/osaka.html)
+- [京都府のチャイ専門店](https://chaitimes.github.io/area/kyoto.html)
+- [神奈川県のチャイ専門店](https://chaitimes.github.io/area/kanagawa.html)
+- [愛知県のチャイ専門店](https://chaitimes.github.io/area/aichi.html)
+- [福岡県のチャイ専門店](https://chaitimes.github.io/area/fukuoka.html)
 
 ## 編集方針
 - 実際に体験していない内容を体験談のように記述しない。

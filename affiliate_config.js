@@ -11,7 +11,7 @@ window.AFFILIATE_CONFIG = {
 };
 
 window.SNS_CONFIG = {
-  siteUrl: 'https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/',
+  siteUrl: 'https://chaitimes.github.io/',
   xHandle: '',        // 例: 'chaitimes_jp'（@なし）
   xUrl: '',           // 例: 'https://x.com/chaitimes_jp'
   instagramHandle: '', // 例: 'chaitimes_jp'（@なし）

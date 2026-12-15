@@ -33,8 +33,8 @@ SHOPS_JS = ROOT / "shops.js"
 SNS_DIR = ROOT / "sns_out"
 STATE_FILE = SNS_DIR / "posted_state.json"
 
-SITE_URL = "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/"
-DEFAULT_IG_IMAGE = "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/hero-main.jpg"
+SITE_URL = "https://chaitimes.github.io/"
+DEFAULT_IG_IMAGE = "https://chaitimes.github.io/hero-main.jpg"
 JST = timezone(timedelta(hours=9))
 
 

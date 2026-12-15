@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Tuple
 from xml.etree import ElementTree as ET
 
+import build_pages
 import fetch_news_rss
 import generate_sns_posts
 
@@ -29,7 +30,7 @@ FEED_X_XML = ROOT / "feed_x.xml"
 FEED_IG_XML = ROOT / "feed_ig.xml"
 EXPORT_PY = ROOT / "export.py"
 
-DEFAULT_SITE_URL = os.environ.get("SITE_URL", "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map").rstrip("/")
+DEFAULT_SITE_URL = os.environ.get("SITE_URL", "https://chaitimes.github.io").rstrip("/")
 JST = timezone(timedelta(hours=9))
 
 
@@ -115,16 +116,22 @@ def validate_data_files() -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]], L
     return shops, news, errors
 
 
-def build_sitemap_xml(site_url: str, shops: List[Dict[str, Any]], news: List[Dict[str, Any]]) -> str:
+def build_sitemap_xml(
+    site_url: str,
+    shops: List[Dict[str, Any]],
+    news: List[Dict[str, Any]],
+    entries: List[Tuple[str, str, str, str]] | None = None,
+) -> str:
     today = datetime.now(JST).strftime("%Y-%m-%d")
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     ET.register_namespace("", ns)
     urlset = ET.Element(f"{{{ns}}}urlset")
 
-    entries = [
-        (f"{site_url}/", today, "daily", "1.0"),
-        (f"{site_url}/index.html", today, "daily", "0.9"),
-    ]
+    if entries is None:
+        entries = [
+            (f"{site_url}/", today, "daily", "1.0"),
+            (f"{site_url}/index.html", today, "daily", "0.9"),
+        ]
     for loc, lastmod, changefreq, priority in entries:
         url_el = ET.SubElement(urlset, f"{{{ns}}}url")
         ET.SubElement(url_el, f"{{{ns}}}loc").text = loc
@@ -181,7 +188,8 @@ def build_rss_feed_xml(site_url: str, news: List[Dict[str, Any]], mode: str = "d
     for idx, n in enumerate(sorted_news[:20]):
         item = ET.SubElement(channel, "item")
         clean_t, pub = fetch_news_rss.split_title_and_source(str(n.get("title", "")), "")
-        item_url = f"{site_url}/#news/{n.get('id', '')}"
+        nid_slug = build_pages.sanitize_slug(str(n.get("id", "")))
+        item_url = f"{site_url}/news/{nid_slug}.html"
         photo_url = pick_selfie_photo_url(site_url, n, idx)
         aff = n.get("affiliate") or {}
 
@@ -256,20 +264,22 @@ def main() -> int:
         return 1
     print(f"OK: shops.js ({len(shops)}件), news.js ({len(news)}件) ともに正常です。")
 
-    print("=== [3/5] sitemap.xml & RSS feeds (feed.xml / feed_x.xml / feed_ig.xml) 自動更新 ===")
+    print("=== [3/5] 静的SEOページ生成 & sitemap.xml & RSS feeds 自動更新 ===")
     site_base = args.site_url.rstrip("/")
-    sitemap_content = build_sitemap_xml(site_base, shops, news)
-    feed_content = build_rss_feed_xml(site_base, news, mode="default")
-    feed_x_content = build_rss_feed_xml(site_base, news, mode="x")
-    feed_ig_content = build_rss_feed_xml(site_base, news, mode="ig")
     if args.dry_run:
-        print(f"[DRY-RUN] Would write sitemap.xml & 3 RSS feeds for {args.site_url}")
+        sitemap_content = build_sitemap_xml(site_base, shops, news)
+        print(f"[DRY-RUN] Would generate static SEO pages, sitemap.xml & 3 RSS feeds for {args.site_url}")
     else:
+        generated_entries = build_pages.generate_all(site_base)
+        sitemap_content = build_sitemap_xml(site_base, shops, news, entries=generated_entries)
+        feed_content = build_rss_feed_xml(site_base, news, mode="default")
+        feed_x_content = build_rss_feed_xml(site_base, news, mode="x")
+        feed_ig_content = build_rss_feed_xml(site_base, news, mode="ig")
         SITEMAP_XML.write_text(sitemap_content, encoding="utf-8")
         FEED_XML.write_text(feed_content, encoding="utf-8")
         FEED_X_XML.write_text(feed_x_content, encoding="utf-8")
         FEED_IG_XML.write_text(feed_ig_content, encoding="utf-8")
-        print(f"OK: sitemap.xml & feed.xml / feed_x.xml / feed_ig.xml を更新しました ({args.site_url})。")
+        print(f"OK: 静的ページ({len(generated_entries)} URLs), sitemap.xml, llms.txt & RSS feeds を更新しました ({args.site_url})。")
 
     print("=== [4/5] X・Instagram 発信コンテンツ生成 ===")
     if args.dry_run:

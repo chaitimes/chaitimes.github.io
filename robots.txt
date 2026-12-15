@@ -7,4 +7,4 @@ Disallow: /DEPLOY.md
 Disallow: /daily-update.yml
 Disallow: /sns_out/
 
-Sitemap: https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/sitemap.xml
+Sitemap: https://chaitimes.github.io/sitemap.xml

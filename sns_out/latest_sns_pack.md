@@ -1,5 +1,5 @@
 # CHAI TIMES SNS発信パック
-生成日時：2026.12.14 18:48 JST
+生成日時：2026.12.15 15:37 JST
 
 ---
 
@@ -10,16 +10,16 @@
 【今日のチャイニュース】
 MILK TEA SERVICE 原宿店 オープン予定
 
-https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/#news/milk-tea-service-harajuku-2026
+https://chaitimes.github.io/#news/milk-tea-service-harajuku-2026
 #チャイ #CHAITIMES
 ```
 
 ### パターンB：全国のお店紹介
 ```text
-【全国のチャイのお店】ムンバイダイニング アトレ恵比寿店（東京都・恵比寿）
-アトレ恵比寿 本館6Fにあるインド料理店。公式ページでは通常のマサラチャイ（550円）に加え、14〜17時・2時間おかわり自由のムンバイマサラ…
+【全国のチャイのお店】BLISS 蔵前店（東京都・蔵前）
+台東区蔵前にあるダイニングバー。公式掲載ページにてチャイ（HOT / ICE・440円）の提供が確認されている。公式通販の有無は未確認。
 
-https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/#shop-page/mumbai
+https://chaitimes.github.io/#shop-page/bliss
 #チャイ専門店 #チャイ
 ```
 
@@ -37,21 +37,21 @@ https://www.amazon.co.jp/dp/B0967ZLVYK?tag=yangyang0217-22
 ## 2. Instagram フィード・リール用キャプション案
 
 ```text
-☕ 今日のチャイまとめ（2026/12/14）
+☕ 今日のチャイまとめ（2026/12/15）
 
 ① 最新ニュース
 MILK TEA SERVICE 原宿店 オープン予定（外部メディア）
 
 ② 今日のお店ピックアップ
-ムンバイダイニング アトレ恵比寿店（東京都・恵比寿）
-アトレ恵比寿 本館6Fにあるインド料理店。公式ページでは通常のマサラチャイ（550円）に加え、14〜17時・2時間おかわり自由のムンバイマサラチャイ（700円）が案内されている。
+BLISS 蔵前店（東京都・蔵前）
+台東区蔵前にあるダイニングバー。公式掲載ページにてチャイ（HOT / ICE・440円）の提供が確認されている。公式通販の有無は未確認。
 
 ③ おうちで楽しむチャイ（PR）
 神戸スパイス アッサムCTC 紅茶 茶葉＆チャイマサラ
 濃厚なミルクに負けないインド産アッサムCTC茶葉。鍋で短時間煮出すだけで専門店のようなコクが出せます。
 
 最新ニュースと全国23店舗の詳細はプロフィールのリンク（CHAI TIMES）からチェックできます。
-https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/
+https://chaitimes.github.io/
 
 #チャイ #マサラチャイ #チャイ専門店 #おうちチャイ #スパイスチャイ #チャイ好き #CHAITIMES
 ```

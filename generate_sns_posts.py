@@ -20,7 +20,7 @@ SHOPS_JS = ROOT / "shops.js"
 EDITORIAL_JS = ROOT / "editorial.js"
 SNS_DIR = ROOT / "sns_out"
 
-SITE_URL = "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/"
+SITE_URL = "https://chaitimes.github.io/"
 AMAZON_TAG = "yangyang0217-22"
 JST = timezone(timedelta(hours=9))
 
