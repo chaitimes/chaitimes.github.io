@@ -913,6 +913,95 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   }
 }
 
+/* Cardless Flowing Editorial Override (Magazine-style open layout, hairlines & whitespace instead of boxed cards) */
+.news-box,
+.ratio-card,
+.shop-banner-card,
+.step-card,
+.spice-card,
+.dosha-card,
+.qa-card,
+.aff-card,
+.infeed-pr-box,
+article {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.news-box {
+  padding: 20px 0 32px !important;
+  border-top: 1px solid rgba(90, 67, 52, 0.28) !important;
+}
+
+.ratio-card,
+.shop-banner-card {
+  padding: 24px 0 !important;
+  border-top: 1px solid rgba(90, 67, 52, 0.28) !important;
+  border-bottom: 1px solid rgba(90, 67, 52, 0.28) !important;
+}
+
+.step-card,
+.spice-card,
+.dosha-card,
+.qa-card,
+.aff-card {
+  padding: 16px 0 24px !important;
+  border-top: 1px solid rgba(90, 67, 52, 0.24) !important;
+}
+
+.aff-card:hover,
+.step-card:hover,
+.spice-card:hover,
+.dosha-card:hover,
+.qa-card:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.infeed-pr-box {
+  padding: 18px 0 !important;
+  border-top: 1px dashed rgba(158, 63, 31, 0.4) !important;
+  border-bottom: 1px dashed rgba(158, 63, 31, 0.4) !important;
+}
+
+article {
+  padding: 24px 0 !important;
+  border-top: 1px solid rgba(90, 67, 52, 0.3) !important;
+}
+
+.entry-details-grid {
+  background: transparent !important;
+  border-top: 1px solid rgba(90, 67, 52, 0.16) !important;
+  padding: 16px 0 8px !important;
+}
+
+.menu-item {
+  background: rgba(255, 250, 242, 0.55) !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(90, 67, 52, 0.18) !important;
+  border-radius: 0 !important;
+}
+
+.headline-slider-wrap {
+  background: rgba(249, 242, 230, 0.55) !important;
+  border: none !important;
+  border-top: 1px solid rgba(90, 67, 52, 0.3) !important;
+  border-bottom: 1px solid rgba(90, 67, 52, 0.3) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.step-photo,
+.spice-photo,
+.feature-hero,
+.visual-nav-card {
+  border-radius: 6px !important;
+}
+
 /* Flowing Editorial Polish: Progress Bar, Sticky Glass Header, Smooth Reveal & Micro-interactions */
 .scroll-progress {
   position: fixed;
