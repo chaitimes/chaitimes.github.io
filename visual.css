@@ -698,6 +698,148 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   line-height: 1.8;
 }
 
+/* Graphical Ratio Bar, Step Photos & Ayurveda Dosha Cards */
+.ratio-card {
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  background: #fffaf2;
+  border: 1px solid var(--line);
+  margin-bottom: 22px;
+}
+
+.ratio-bar {
+  display: flex;
+  height: 36px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 12px 0 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.ratio-water {
+  width: 40%;
+  background: var(--cardamom);
+  display: grid;
+  place-items: center;
+}
+
+.ratio-milk {
+  width: 60%;
+  background: #b87638;
+  display: grid;
+  place-items: center;
+}
+
+.step-photo,
+.spice-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  background-size: 202% 202%;
+  background-repeat: no-repeat;
+}
+
+.step-photo { background-image: url(recipe-steps.jpg); }
+.spice-photo { background-image: url(spices-macro.jpg); }
+.q-tl { background-position: 0% 0%; }
+.q-tr { background-position: 100% 0%; }
+.q-bl { background-position: 0% 100%; }
+.q-br { background-position: 100% 100%; }
+
+.step-tip {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--earth-sub);
+  font-size: 12px;
+  color: var(--soil);
+}
+
+.dosha-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.dosha-card {
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: #fffaf2;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--terracotta);
+}
+
+.dosha-card.d-pitta { border-top-color: #c77816; }
+.dosha-card.d-kapha { border-top-color: var(--cardamom); }
+
+.dosha-card h3 {
+  margin: 2px 0 6px;
+  font-family: var(--font-serif);
+  font-size: 16px;
+}
+
+.dosha-card p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--soil-muted);
+  line-height: 1.65;
+}
+
+.spice-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 6px;
+}
+
+.spice-pill {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--earth-sub);
+  color: var(--soil);
+  font-weight: 600;
+}
+
+.qa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.qa-card {
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: #fffaf2;
+  border: 1px solid var(--line);
+}
+
+.qa-card strong {
+  display: block;
+  font-size: 14px;
+  color: var(--terracotta);
+  margin-bottom: 6px;
+}
+
+.qa-card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--soil-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 780px) {
+  .dosha-grid,
+  .qa-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .step-cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
