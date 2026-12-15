@@ -6,7 +6,7 @@
 - Website: https://chaitimes.github.io/
 - Official X: https://x.com/chaitimes_jp
 - Sitemap: https://chaitimes.github.io/sitemap.xml
-- ニュースアーカイブ（49件）: https://chaitimes.github.io/news/index.html
+- ニュースアーカイブ（41件）: https://chaitimes.github.io/news/index.html
 - 全国のチャイ専門店一覧（23店舗）: https://chaitimes.github.io/area/index.html
 
 ## 特集・完全ガイド
@@ -16,6 +16,16 @@
 - [カフェインレス・ノンカフェインチャイ](https://chaitimes.github.io/guides/caffeine-free-chai.html): 寝る前のリラックスタイムやカフェインを控えたい方におすすめの、ルイボスチャイ・デカフェ紅茶チャイ・ハーブ＆和漢チャイの選び方と作り方。
 - [東京のチャイ専門店エリア別ガイド](https://chaitimes.github.io/guides/tokyo-chai-guide.html): 東京で本格チャイが飲める専門店をエリア別に徹底整理。蔵前・両国・中目黒・恵比寿・下北沢など、街歩きと合わせて巡りたい人気店まとめ。
 - [チャイとは？歴史と紅茶との違い](https://chaitimes.github.io/guides/what-is-chai.html): 『チャイ』の語源や本来の意味、一般的なロイヤルミルクティーとの作り方の違い、スパイス入りマサラチャイが日本で愛される理由をわかりやすく解説。
+- [アイスチャイ・チャイソーダの作り方](https://chaitimes.github.io/guides/iced-chai-recipe.html): 夏やリフレッシュに最適な濃厚アイスチャイと、専門店で人気のクラフトチャイソーダ（スパイスシロップ）の作り方・黄金比を解説。
+- [ティーバッグチャイの選び方とコツ](https://chaitimes.github.io/guides/chai-tea-bag-ranking.html): 小鍋を使わずにマグカップだけで本格チャイが楽しめる、スパイス入りティーバッグの選び方と電子レンジを使った濃厚抽出テクニックを解説。
+- [豆乳・オーツミルクチャイの作り方](https://chaitimes.github.io/guides/soy-oat-milk-chai.html): 牛乳を使わずに濃厚で美味しいソイチャイ・オーツミルクチャイを作るポイント。豆乳が分離・凝固する原因と、相性の良い植物性ミルクの選び方を解説。
+- [チャイラテとマサラチャイの違い](https://chaitimes.github.io/guides/chai-latte-vs-masala-chai.html): カフェのメニューにある「チャイティーラテ」と「マサラチャイ」は別の飲み物？製法・甘さ・スパイスの違いと、大手カフェでの楽しみ方をわかりやすく整理。
+- [チャイの温活とスパイス・飲み過ぎ注意](https://chaitimes.github.io/guides/spice-tea-benefits.html): チャイに含まれる生姜・シナモン・カルダモンの伝統的な活用法（温活・気分転換）と、カフェインや糖分の摂りすぎを防ぐ日常の飲み方ポイントを整理。
+- [チャイギフト・お取り寄せの選び方](https://chaitimes.github.io/guides/chai-gift-guide.html): 誕生日や内祝い、手土産に人気のチャイギフト。濃縮シロップ、ティーバッグ、本格スパイス＆茶葉キットなど相手のライフスタイルに合わせた選び方を解説。
+- [大阪・京都のチャイ専門店ガイド](https://chaitimes.github.io/guides/osaka-kyoto-chai-guide.html): 大阪（北加賀屋・本町）や京都（下京区・河原町エリア）で本格マサラチャイや和紅茶チャイが楽しめる専門店・スパイスカフェをまとめました。
+- [チャイ作りの道具・ミルクパン選び](https://chaitimes.github.io/guides/milk-pan-pot-guide.html): おうちチャイが劇的に美味しく・洗いやすくなる片手ミルクパン、細かい茶こし（ストレーナー）、スパイスを潰すすり鉢の選び方を解説。
+- [アーユルヴェーダ体質別チャイ診断](https://chaitimes.github.io/guides/ayurveda-chai-dosha.html): インドの伝統医学アーユルヴェーダの3ドーシャ（ヴァータ・ピッタ・カパ）の考え方に基づき、その日の体調・気分に合わせたチャイのスパイス選びを整理。
+- [おうちチャイの1杯あたりコスパ比較](https://chaitimes.github.io/guides/home-chai-cost.html): カフェで飲むチャイ（550〜750円）と、市販パウダー・濃縮ベース・本格手作りチャイの1杯あたりのコスト目安を比較整理しました。
 
 ## 都道府県別チャイ専門店ガイド
 - [東京都のチャイ専門店](https://chaitimes.github.io/area/tokyo.html)
