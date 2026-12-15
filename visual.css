@@ -300,6 +300,56 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   }
 }
 
+.infeed-pr-media {
+  width: 132px;
+  height: 132px;
+  flex: 0 0 132px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  padding: 6px;
+}
+
+.infeed-pr-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.aff-card img,
+.aff-img img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: #fff;
+  padding: 10px;
+  display: block;
+}
+
+.aff-modal-thumb {
+  width: 120px !important;
+  height: 120px !important;
+  min-height: 120px !important;
+  border-radius: 12px;
+  flex: 0 0 120px;
+}
+
+@media (max-width: 650px) {
+  .infeed-pr-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .infeed-pr-media {
+    width: 100%;
+    height: 180px;
+    flex: none;
+  }
+}
+
 .infeed-pr {
   padding: 14px 0;
 }
