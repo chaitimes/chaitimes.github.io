@@ -28,7 +28,7 @@ window.chaiNews = [
     "title": "ＢＡＧＥＬ＆ＢＡＧＥＬ ベーグル チャイ（アルテゴ）クチコミ1件・評価5.0/7点 - もぐナビ",
     "summary": "もぐナビが2026.12.12に公開した「スイーツ・グルメ」カテゴリのニュースです。チャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。「ＢＡＧＥＬ＆ＢＡＧＥＬ ベーグル チャイ（アルテゴ）クチコミ1件・評価5.0/7点」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nもぐナビより2026.12.12付で公開された「ＢＡＧＥＬ＆ＢＡＧＥＬ ベーグル チャイ（アルテゴ）クチコミ1件・評価5.0/7点」に関する記事です（カテゴリ：スイーツ・グルメ）。\nチャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。\n\n【掲載情報】\n・配信元：もぐナビ\n・公開日：2026.12.12\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiSkFVX3lxTE4yNGpfVUtpYnI2V1hUQ0dwS0xqYU4xLWxPcW1SLXI5UTIzTUJBVXRHZ1NfVmx3bGJZTi1qNmV3MVlJbXRpXzcyQlV3?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4yNGpfVUtpYnI2V1hUQ0dwS0xqYU4xLWxPcW1SLXI5UTIzTUJBVXRHZ1NfVmx3bGJZTi1qNmV3MVlJbXRpXzcyQlV3?oc=5",
+    "url": "https://mognavi.jp/product/1426197",
     "source": "もぐナビ（Google News RSS）",
     "affiliate": {
       "id": "spice_set",
@@ -38,7 +38,8 @@ window.chaiNews = [
       "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/s?k=%E7%A5%9E%E6%88%B8%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88",
       "rakuten": "https://item.rakuten.co.jp/kobe-spice/10004836/"
-    }
+    },
+    "quoteImg": "https://mognavi.jp/image/food/02/81/93/3697181_original.jpg"
   },
   {
     "id": "rss-omeza-370980a1",
@@ -49,7 +50,7 @@ window.chaiNews = [
     "title": "チャイを飲み比べ！ キリン「午後の紅茶」とサントリー「薬膳チャイ」を実飲レポ #Omezaトーク - 千葉テレビ放送株式会社",
     "summary": "千葉テレビ放送株式会社が2026.12.11に公開した「チェーン・メーカー」カテゴリのニュースです。大手飲料メーカーやカフェチェーンによるチャイ関連商品の発売・展開情報です。「チャイを飲み比べ！ キリン「午後の紅茶」とサントリー「薬膳チャイ」を実飲レポ #Omezaトーク」に関する最新情報を取り上げています。",
     "body": "【記事要点】\n千葉テレビ放送株式会社より2026.12.11付で公開された「チャイを飲み比べ！ キリン「午後の紅茶」とサントリー「薬膳チャイ」を実飲レポ #Omezaトーク」に関する記事です（カテゴリ：チェーン・メーカー）。\n大手飲料メーカーやカフェチェーンによるチャイ関連商品の発売・展開情報です。\n\n【掲載情報】\n・配信元：千葉テレビ放送株式会社\n・公開日：2026.12.11\n・カテゴリ：チェーン・メーカー\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiZEFVX3lxTFBjLXpBSUlaMTBZcWo3bkZmOUFxREJkOEJOaVo1Qk05clVDREc1V0ZrcVFsRkgweEtocFJBUl83NEs4XzdCQmRYam1URTk4ci1oOXU4dHA1dlZJNTk3MVdNQVlPTzc?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjLXpBSUlaMTBZcWo3bkZmOUFxREJkOEJOaVo1Qk05clVDREc1V0ZrcVFsRkgweEtocFJBUl83NEs4XzdCQmRYam1URTk4ci1oOXU4dHA1dlZJNTk3MVdNQVlPTzc?oc=5",
+    "url": "https://www.chiba-tv.com/plus/detail/amp/2026122313364",
     "source": "千葉テレビ放送株式会社（Google News RSS）",
     "affiliate": {
       "id": "yakuzen_rtd",
@@ -59,7 +60,8 @@ window.chaiNews = [
       "cite": "画像引用：Amazon.co.jp 商品ページ",
       "amazon": "https://www.amazon.co.jp/dp/B0HJCB9B2R",
       "rakuten": "https://item.rakuten.co.jp/izmic-ec/680142-01/"
-    }
+    },
+    "quoteImg": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1504229888520079093/origin_1.jpg"
   },
   {
     "id": "rss-12-4-hot-7c96a205",
@@ -70,7 +72,7 @@ window.chaiNews = [
     "title": "エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー” - ウォーカープラス",
     "summary": "ウォーカープラスが2026.12.08に公開した「おうちチャイ」カテゴリのニュースです。自宅で楽しめるクラフトチャイシロップ・茶葉・レシピや関連メニューの情報です。「エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nウォーカープラスより2026.12.08付で公開された「エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」に関する記事です（カテゴリ：おうちチャイ）。\n自宅で楽しめるクラフトチャイシロップ・茶葉・レシピや関連メニューの情報です。\n\n【掲載情報】\n・配信元：ウォーカープラス\n・公開日：2026.12.08\n・カテゴリ：おうちチャイ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiVkFVX3lxTE40d2JHN3drUXhmMzhLNEQwdU1uUGZLNW85b0xmcUFGZUVVTkZqSUVubG1TWTJuQkRLZEMxWU1aZ2ZRM2RIQjlHVEY1dFhRLW40XzBxV05B0gFbQVVfeXFMT2JfRWRxRy1zR3lQWExjX2EtZFpWbUlVcEl2TUNrOHZudDlRUWJja25QS2xIUThqOVdzRE1ETF9HaU5fdkR1RW1vbDU4ZDJ2LWYzZXpmTTJWS3lzOA?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40d2JHN3drUXhmMzhLNEQwdU1uUGZLNW85b0xmcUFGZUVVTkZqSUVubG1TWTJuQkRLZEMxWU1aZ2ZRM2RIQjlHVEY1dFhRLW40XzBxV05B0gFbQVVfeXFMT2JfRWRxRy1zR3lQWExjX2EtZFpWbUlVcEl2TUNrOHZudDlRUWJja25QS2xIUThqOVdzRE1ETF9HaU5fdkR1RW1vbDU4ZDJ2LWYzZXpmTTJWS3lzOA?oc=5",
+    "url": "https://www.walkerplus.com/article/1308591/",
     "source": "ウォーカープラス（Google News RSS）",
     "affiliate": {
       "id": "chai_syrup",
@@ -80,28 +82,8 @@ window.chaiNews = [
       "cite": "画像引用：Amazon.co.jp 商品ページ",
       "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
       "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
-    }
-  },
-  {
-    "id": "rss-4-8-12-4-hot-503fda3e",
-    "date": "2026.12.07",
-    "category": "スイーツ・グルメ",
-    "area": "全国・東京",
-    "thumb": "p4",
-    "title": "画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー” - ウォーカープラス",
-    "summary": "ウォーカープラスが2026.12.07に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
-    "body": "【記事要点】\nウォーカープラスより2026.12.07付で公開された「画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：ウォーカープラス\n・公開日：2026.12.07\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMibkFVX3lxTE1XVU01c2dEaUJ1YWZHUlJleE9IbmlYVHkwempnRV91dmhMb3luZGprMjNIMUZ1b1JORm80Y0QyWXZId1lBTlBQaEU4Y2RhUld6SkhKOVVqVzg3ZEVOYS1OR0RDWHZ4R0FHclVaSWJ3?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XVU01c2dEaUJ1YWZHUlJleE9IbmlYVHkwempnRV91dmhMb3luZGprMjNIMUZ1b1JORm80Y0QyWXZId1lBTlBQaEU4Y2RhUld6SkhKOVVqVzg3ZEVOYS1OR0RDWHZ4R0FHclVaSWJ3?oc=5",
-    "source": "ウォーカープラス（Google News RSS）",
-    "affiliate": {
-      "id": "prana_chai",
-      "title": "PRANA CHAI（プラナチャイ）オリジナルブレンド 250g",
-      "desc": "メルボルン発の100%セイロン紅茶とホールスパイス、蜂蜜を絡めた人気スティッキーチャイ。全国のカフェでも採用。",
-      "img": "https://tshop.r10s.jp/goodplants/cabinet/13886937/chai250_1.jpg?fitin=500:500",
-      "cite": "画像引用：PRANA CHAI 正規取扱店（楽天市場公式商品画像）",
-      "amazon": "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%A9%E3%83%8A%E3%83%81%E3%83%A3%E3%82%A4+250g",
-      "rakuten": "https://item.rakuten.co.jp/goodplants/prc250/"
-    }
+    },
+    "quoteImg": "https://news.walkerplus.com/article/1308591/15691804_615.jpg"
   },
   {
     "id": "rss-12-12-t-538c5825",
@@ -112,7 +94,7 @@ window.chaiNews = [
     "title": "写真12/12｜キス トリーツ”パンプキン×チャイ”の限定アイス、かぼちゃ畑着想のTシャツやスウェットも - ファッションプレス",
     "summary": "ファッションプレスが2026.12.04に公開した「スイーツ・グルメ」カテゴリのニュースです。チャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。「写真12/12｜キス トリーツ”パンプキン×チャイ”の限定アイス、かぼちゃ畑着想のTシャツやスウェットも」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nファッションプレスより2026.12.04付で公開された「写真12/12｜キス トリーツ”パンプキン×チャイ”の限定アイス、かぼちゃ畑着想のTシャツやスウェットも」に関する記事です（カテゴリ：スイーツ・グルメ）。\nチャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。\n\n【掲載情報】\n・配信元：ファッションプレス\n・公開日：2026.12.04\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiaEFVX3lxTFBPOC11NmxNMVpwVmY1Tlh5RTdITUtXQzFBYWxDd3ZjMi14dmZEa2RHZkc4V3R4QWVmZ1JLU0VvXy1Fb29MRm0wV0VDSmk5UXRUR2pScFFZY2o2WnFSQUpIMklIOVVYUm9W?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPOC11NmxNMVpwVmY1Tlh5RTdITUtXQzFBYWxDd3ZjMi14dmZEa2RHZkc4V3R4QWVmZ1JLU0VvXy1Fb29MRm0wV0VDSmk5UXRUR2pScFFZY2o2WnFSQUpIMklIOVVYUm9W?oc=5",
+    "url": "https://www.fashion-press.net/news/gallery/152135/2571982",
     "source": "ファッションプレス（Google News RSS）",
     "affiliate": {
       "id": "spice_set",
@@ -122,7 +104,8 @@ window.chaiNews = [
       "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/s?k=%E7%A5%9E%E6%88%B8%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88",
       "rakuten": "https://item.rakuten.co.jp/kobe-spice/10004836/"
-    }
+    },
+    "quoteImg": "https://www.fashion-press.net/img/news/152135/Pts.jpg"
   },
   {
     "id": "muji-chai-chocolat-2026",
@@ -153,7 +136,7 @@ window.chaiNews = [
     "title": "三越前のチャイ専門店「アーン チャイ&ティー」を取材！話題の自家製チャイやホリデー限定ラテをレポ｜レッツエンジョイ東京 - レッツエンジョイ東京",
     "summary": "レッツエンジョイ東京が2026.11.30に公開した「スイーツ・グルメ」カテゴリのニュースです。チャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。「三越前のチャイ専門店「アーン チャイ&ティー」を取材！話題の自家製チャイやホリデー限定ラテをレポ｜レッツエンジョイ東京」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nレッツエンジョイ東京より2026.11.30付で公開された「三越前のチャイ専門店「アーン チャイ&ティー」を取材！話題の自家製チャイやホリデー限定ラテをレポ｜レッツエンジョイ東京」に関する記事です（カテゴリ：スイーツ・グルメ）。\nチャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。\n\n【掲載情報】\n・配信元：レッツエンジョイ東京\n・公開日：2026.11.30\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiT0FVX3lxTE11ck1ybGZpdnBFUm9CQlU5UlM3RkZqWGZaa1NXMlV6QkJiMWYxR2dtdGVrSmlGVVVueWlHWi1fLWdhMHBjNDFpX0M2c3FsbWc?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11ck1ybGZpdnBFUm9CQlU5UlM3RkZqWGZaa1NXMlV6QkJiMWYxR2dtdGVrSmlGVVVueWlHWi1fLWdhMHBjNDFpX0M2c3FsbWc?oc=5",
+    "url": "https://www.enjoytokyo.jp/news/205258/",
     "source": "レッツエンジョイ東京（Google News RSS）",
     "affiliate": {
       "id": "prana_chai",
@@ -163,7 +146,8 @@ window.chaiNews = [
       "cite": "画像引用：PRANA CHAI 正規取扱店（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%A9%E3%83%8A%E3%83%81%E3%83%A3%E3%82%A4+250g",
       "rakuten": "https://item.rakuten.co.jp/goodplants/prc250/"
-    }
+    },
+    "quoteImg": "https://rstatic.enjoytokyo.jp/assets/images/article/d0/227887/main.jpg?1796008055&p=t&w=1200"
   },
   {
     "id": "rss-2026-11-3-1368b738",
@@ -174,7 +158,7 @@ window.chaiNews = [
     "title": "薬膳好日＜薬膳チャイ＞（サントリービバレッジ＆フード）2026年11月3日発売 - 日本食糧新聞・電子版",
     "summary": "日本食糧新聞・電子版が2026.11.30に公開した「チェーン・メーカー」カテゴリのチャイ関連トピックです。記事では「薬膳好日＜薬膳チャイ＞（サントリービバレッジ＆フード）2026年11月3日発売」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
     "body": "【記事要点】\n日本食糧新聞・電子版より2026.11.30付で公開された「薬膳好日＜薬膳チャイ＞（サントリービバレッジ＆フード）2026年11月3日発売」に関するニュースです（カテゴリ：チェーン・メーカー）。\n\n【掲載情報】\n・配信元：日本食糧新聞・電子版\n・公開日：2026.11.30\n・カテゴリ：チェーン・メーカー\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiW0FVX3lxTE5XUkNZa1JWWVZBcGxmSXF5TkNRVkJFX2VFZnEtSzBLWHlmbkk2by1CajFVeDRVeWhnQUsyZGVkdHRiellxVDlSRHlKTFFGRmtXNGotM19oUk15X2s?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XUkNZa1JWWVZBcGxmSXF5TkNRVkJFX2VFZnEtSzBLWHlmbkk2by1CajFVeDRVeWhnQUsyZGVkdHRiellxVDlSRHlKTFFGRmtXNGotM19oUk15X2s?oc=5",
+    "url": "https://news.nissyoku.co.jp/foodsnews/261029-28",
     "source": "日本食糧新聞・電子版（Google News RSS）",
     "affiliate": {
       "id": "yakuzen_rtd",
@@ -184,7 +168,8 @@ window.chaiNews = [
       "cite": "画像引用：Amazon.co.jp 商品ページ",
       "amazon": "https://www.amazon.co.jp/dp/B0HJCB9B2R",
       "rakuten": "https://item.rakuten.co.jp/izmic-ec/680142-01/"
-    }
+    },
+    "quoteImg": "https://news.nissyoku.co.jp/wp-content/uploads/2026/11/261029-28.jpg"
   },
   {
     "id": "rss-lee-94ef70a1",
@@ -195,7 +180,7 @@ window.chaiNews = [
     "title": "気になっていたチャイ、無印良品と久世福商店で買ってみました。 - LEE",
     "summary": "LEEが2026.11.24に公開した「チェーン・メーカー」カテゴリのニュースです。大手飲料メーカーやカフェチェーンによるチャイ関連商品の発売・展開情報です。「気になっていたチャイ、無印良品と久世福商店で買ってみました。」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nLEEより2026.11.24付で公開された「気になっていたチャイ、無印良品と久世福商店で買ってみました。」に関する記事です（カテゴリ：チェーン・メーカー）。\n大手飲料メーカーやカフェチェーンによるチャイ関連商品の発売・展開情報です。\n\n【掲載情報】\n・配信元：LEE\n・公開日：2026.11.24\n・カテゴリ：チェーン・メーカー\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiUkFVX3lxTE82T0tXcnlvMjI2MHpvbGRyaEtxR1dVRG1rTy1vOWxNVzk4SFVDdXRYdms5VDZGdjF6VUtSaTNtZWVNYk5WNGJBOEZKX1pRWHUzRGc?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82T0tXcnlvMjI2MHpvbGRyaEtxR1dVRG1rTy1vOWxNVzk4SFVDdXRYdms5VDZGdjF6VUtSaTNtZWVNYk5WNGJBOEZKX1pRWHUzRGc?oc=5",
+    "url": "https://lee.hpplus.jp/100nintai/3807480/",
     "source": "LEE（Google News RSS）",
     "affiliate": {
       "id": "muji_chai",
@@ -205,7 +190,8 @@ window.chaiNews = [
       "cite": "画像引用：Amazon.co.jp 商品ページ",
       "amazon": "https://www.amazon.co.jp/dp/B0HMZL887Y",
       "rakuten": "https://item.rakuten.co.jp/united-shop01/un0hmzl887y/"
-    }
+    },
+    "quoteImg": "https://lee.hpplus.jp/wp-content/uploads/2026/11/24/DSC02819.jpg"
   },
   {
     "id": "starbucks-chai-teavana-2026",
@@ -236,7 +222,7 @@ window.chaiNews = [
     "title": "エクセルシオール カフェ、冬限定「オレンジショコラマサラチャイティー」/ベリー香る「ガトーショコラ」発売 - グルメ Watch",
     "summary": "グルメ Watchが2026.11.06に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「エクセルシオール カフェ、冬限定「オレンジショコラマサラチャイティー」/ベリー香る「ガトーショコラ」発売」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
     "body": "【記事要点】\nグルメ Watchより2026.11.06付で公開された「エクセルシオール カフェ、冬限定「オレンジショコラマサラチャイティー」/ベリー香る「ガトーショコラ」発売」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：グルメ Watch\n・公開日：2026.11.06\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiakFVX3lxTFBDTUlOekFJWkJreEY1UWFSUFRLcFVieEtWV09xb3g4MWRWMWFLNkx4aldobG83aW1TM1JZVXBuNURoa2V5ZGVEeGhVRkpsaTFHbUNTZFR4QlBQbHh4b3VkeUUxSUVLRlBSZUE?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDTUlOekFJWkJreEY1UWFSUFRLcFVieEtWV09xb3g4MWRWMWFLNkx4aldobG83aW1TM1JZVXBuNURoa2V5ZGVEeGhVRkpsaTFHbUNTZFR4QlBQbHh4b3VkeUUxSUVLRlBSZUE?oc=5",
+    "url": "https://gourmet.watch.impress.co.jp/docs/news/2153944.html",
     "source": "グルメ Watch（Google News RSS）",
     "affiliate": {
       "id": "spice_set",
@@ -246,7 +232,8 @@ window.chaiNews = [
       "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/s?k=%E7%A5%9E%E6%88%B8%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88",
       "rakuten": "https://item.rakuten.co.jp/kobe-spice/10004836/"
-    }
+    },
+    "quoteImg": "https://gourmet.watch.impress.co.jp/img/grw/list/2153/944/01.jpg"
   },
   {
     "id": "rss-pr-times-645c2b81",
@@ -257,7 +244,7 @@ window.chaiNews = [
     "title": "久世福商店 季節限定「クラフトチャイの素」新発売。スパイスが香る大人のための一杯を手軽にお家で楽しめるドリンクベース - PR TIMES",
     "summary": "PR TIMESが2026.11.04に公開した「おうちチャイ」カテゴリのニュースです。自宅で楽しめるクラフトチャイシロップ・茶葉・レシピや関連メニューの情報です。「久世福商店 季節限定「クラフトチャイの素」新発売。スパイスが香る大人のための一杯を手軽にお家で楽しめるドリンクベース」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nPR TIMESより2026.11.04付で公開された「久世福商店 季節限定「クラフトチャイの素」新発売。スパイスが香る大人のための一杯を手軽にお家で楽しめるドリンクベース」に関する記事です（カテゴリ：おうちチャイ）。\n自宅で楽しめるクラフトチャイシロップ・茶葉・レシピや関連メニューの情報です。\n\n【掲載情報】\n・配信元：PR TIMES\n・公開日：2026.11.04\n・カテゴリ：おうちチャイ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiakFVX3lxTFBqOTRDWE9rTzFGbmY4MklnSl9URkxYUHZBTEpZekFRLTdvS2JtNnNFQVdVV25JRjZ5M1EtMGdmMjBlZFpwdEk3NDNrZjYybTBqVGROU0lfUGYwUVJBYXk4VVJiNzJZdFBMbnc?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqOTRDWE9rTzFGbmY4MklnSl9URkxYUHZBTEpZekFRLTdvS2JtNnNFQVdVV25JRjZ5M1EtMGdmMjBlZFpwdEk3NDNrZjYybTBqVGROU0lfUGYwUVJBYXk4VVJiNzJZdFBMbnc?oc=5",
+    "url": "https://prtimes.jp/main/html/rd/p/000000259.000158568.html",
     "source": "PR TIMES（Google News RSS）",
     "affiliate": {
       "id": "chai_syrup",
@@ -267,7 +254,8 @@ window.chaiNews = [
       "cite": "画像引用：Amazon.co.jp 商品ページ",
       "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
       "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
-    }
+    },
+    "quoteImg": "https://prcdn.freetls.fastly.net/release_image/158568/259/158568-259-4bf4148aa4e6b4ecdc1d59fdc00d3d5a-1024x1024.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
   },
   {
     "id": "rss-gigazine-12b56d60",
