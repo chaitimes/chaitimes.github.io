@@ -97,13 +97,12 @@ function buildXIntentUrl(text, hash = '') {
 
 /* 0. View Switcher: HOME vs Nationwide Shops Directory */
 function switchView(viewName, skipScroll = false) {
-  const target = viewName === 'shops' ? 'shops' : viewName === 'guide' ? 'guide' : 'home';
-  const vHome = $('#view-home');
-  const vGuide = $('#view-guide');
-  const vShops = $('#view-shops');
-  if (vHome) vHome.hidden = target !== 'home';
-  if (vGuide) vGuide.hidden = target !== 'guide';
-  if (vShops) vShops.hidden = target !== 'shops';
+  const allowed = ['home', 'recipe', 'spices', 'shops'];
+  const target = allowed.includes(viewName) ? viewName : 'home';
+  allowed.forEach(k => {
+    const el = $('#view-' + k);
+    if (el) el.hidden = k !== target;
+  });
   document.querySelectorAll('[data-view]').forEach(el => {
     el.classList.toggle('active', el.dataset.view === target);
   });
@@ -113,11 +112,11 @@ function switchView(viewName, skipScroll = false) {
 document.querySelectorAll('[data-view]').forEach(btn => {
   btn.addEventListener('click', () => {
     const vName = btn.dataset.view;
-    if (vName === 'shops' || vName === 'guide') {
-      location.hash = vName;
-    } else {
+    if (vName === 'home') {
       history.replaceState(null, '', location.href.split('#')[0]);
       switchView('home');
+    } else {
+      location.hash = vName;
     }
   });
 });
@@ -841,9 +840,14 @@ function handleHash() {
     switchView('home', true);
     return;
   }
-  if (rawHash === 'guide') {
+  if (rawHash === 'recipe' || rawHash === 'guide') {
     if (d.open) d.close();
-    switchView('guide');
+    switchView('recipe');
+    return;
+  }
+  if (rawHash === 'spices') {
+    if (d.open) d.close();
+    switchView('spices');
     return;
   }
   if (rawHash === 'shops' || rawHash === 'title') {

@@ -595,6 +595,39 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   line-height: 1.8;
 }
 
+.step-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 14px;
+}
+
+.step-card {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: #fffaf2;
+  border: 1px solid var(--line);
+}
+
+.step-card h3 {
+  margin: 4px 0 6px;
+  font-family: var(--font-serif);
+  font-size: 16px;
+}
+
+.step-card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--soil-muted);
+  line-height: 1.7;
+}
+
+.illust-svg {
+  width: 56px;
+  height: 56px;
+  display: block;
+  margin-bottom: 10px;
+}
+
 .spice-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));

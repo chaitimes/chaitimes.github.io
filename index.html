@@ -58,8 +58,9 @@
   </a>
   <nav class="header-nav" aria-label="メインメニュー">
     <button type="button" class="nav-tab active" data-view="home">チャイニュース</button>
-    <button type="button" class="nav-tab" data-view="guide">作り方＆スパイス</button>
-    <button type="button" class="nav-tab" data-view="shops">全国のお店一覧</button>
+    <button type="button" class="nav-tab" data-view="recipe">作り方</button>
+    <button type="button" class="nav-tab" data-view="spices">スパイス図鑑</button>
+    <button type="button" class="nav-tab" data-view="shops">全国のお店</button>
   </nav>
 </header>
 
@@ -117,79 +118,112 @@
   </section>
 </div>
 
-<!-- VIEW 1.5: HOW TO MAKE CHAI & SPICE GUIDE -->
-<div id="view-guide" hidden>
+<!-- VIEW 1.5: HOW TO MAKE CHAI -->
+<div id="view-recipe" hidden>
   <section class="guide-section" aria-labelledby="recipe-title">
-    <div class="news-box" style="margin-bottom:28px;">
+    <div class="news-box">
       <p class="eyebrow">HOW TO MAKE CHAI</p>
       <h2 id="recipe-title" style="margin:0 0 10px;font-family:var(--font-serif);font-size:clamp(22px,2.8vw,30px);">おうちで失敗しない本格マサラチャイの作り方</h2>
-      <p style="margin:0 0 18px;font-size:14px;color:var(--soil-muted);">専門店のような濃厚なコクと香りを引き出す基本の黄金比（1杯分）と4ステップです。</p>
-      <div class="recipe-grid">
-        <div class="recipe-box">
-          <h3>基本の材料（1杯分）</h3>
-          <ul>
-            <li>アッサムCTC茶葉：小さじ2（約5g）</li>
-            <li>水：100ml</li>
-            <li>牛乳（またはオーツミルク）：150ml</li>
-            <li>きび砂糖（または黒糖）：小さじ2〜お好み</li>
-            <li>お好みのホールスパイス（カルダモン2粒・シナモン1/2本・クローブ2粒・生姜スライス2枚）</li>
-          </ul>
-        </div>
-        <div class="recipe-box">
-          <h3>香り高く仕上げる4ステップ</h3>
-          <ol>
-            <li><strong>スパイスを潰して水から煮出す</strong>：カルダモンの鞘を軽く割り、水100mlと一緒に小鍋で沸騰させて2分煮出す。</li>
-            <li><strong>茶葉を加えてしっかり抽出</strong>：アッサムCTC茶葉を入れ、弱中火で1〜2分煮出して濃い紅茶液を作る。</li>
-            <li><strong>牛乳と砂糖を加えて再沸騰</strong>：牛乳150mlと砂糖を加え、吹きこぼれ直前まで温めて弱火で1分。</li>
-            <li><strong>茶こしで濾して完成</strong>：高めの位置からカップへ注ぐと、きめ細かな泡立ちと香りが立ちます。</li>
-          </ol>
-        </div>
+      <p style="margin:0 0 18px;font-size:14px;color:var(--soil-muted);">専門店のような濃厚なコクと香りを引き出す基本の黄金比（1杯分）と、イラストで見る4ステップ。</p>
+      <div class="recipe-box" style="margin-bottom:20px;">
+        <h3>基本の材料（1杯分）</h3>
+        <ul>
+          <li>アッサムCTC茶葉：小さじ2（約5g） ／ 水：100ml ／ 牛乳（またはオーツミルク）：150ml</li>
+          <li>きび砂糖（または黒糖）：小さじ2〜お好み</li>
+          <li>ホールスパイス：カルダモン2粒・シナモン1/2本・クローブ2粒・生姜スライス2枚</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="news-box">
-      <p class="eyebrow">SPICE ENCYCLOPEDIA</p>
-      <h2 style="margin:0 0 10px;font-family:var(--font-serif);font-size:clamp(22px,2.8vw,30px);">チャイを彩る6大スパイスの特徴と楽しみ方</h2>
-      <p style="margin:0 0 18px;font-size:13px;color:var(--soil-muted);">※各スパイスの特徴は一般的な食文化・香辛料としての知見に基づく整理です（医療上の効能を保証するものではありません）。</p>
-      <div class="spice-grid">
-        <div class="spice-card">
-          <span class="spice-en">CARDAMOM</span>
-          <h3>カルダモン（スパイスの女王）</h3>
-          <p>爽やかで甘く高貴な香りが特徴。ミルクのコクを引き立て、食後のリフレッシュや気分転換したい一杯に欠かせない主役スパイスです。</p>
+      <div class="step-cards">
+        <div class="step-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#f3e5d0"/><path d="M16 34 H48 C48 46 40 52 32 52 C24 52 16 46 16 34Z" fill="#8b5a34"/><path d="M36 16 L46 28" stroke="#5a3822" stroke-width="4" stroke-linecap="round"/><circle cx="28" cy="30" r="3" fill="#2f4b3a"/><circle cx="35" cy="31" r="2.5" fill="#9e3f1f"/></svg>
+          <span class="spice-en">STEP 01</span>
+          <h3>スパイスを潰して水から煮出す</h3>
+          <p>カルダモンの鞘を軽く割り、水100mlと一緒に小鍋で沸騰させて2分煮出し、香りを水へ移します。</p>
         </div>
-        <div class="spice-card">
-          <span class="spice-en">CINNAMON</span>
-          <h3>シナモン（ニッキ・桂皮）</h3>
-          <p>甘く温かみのある芳醇な香り。砂糖を控えめにしても満足感のある甘みを感じやすく、寒い季節の温活ドリンクとしても親しまれています。</p>
+        <div class="step-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#f3e5d0"/><path d="M18 32 H46 V44 C46 49 40 52 32 52 C24 52 18 49 18 44Z" fill="#5a3822"/><path d="M24 22 Q26 16 24 12 M32 22 Q34 16 32 12 M40 22 Q42 16 40 12" stroke="#9e3f1f" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          <span class="spice-en">STEP 02</span>
+          <h3>茶葉を加えて濃く抽出</h3>
+          <p>アッサムCTC茶葉を入れ、弱中火で1〜2分煮出して、ミルクに負けない濃い紅茶液を作ります。</p>
         </div>
-        <div class="spice-card">
-          <span class="spice-en">GINGER</span>
-          <h3>ジンジャー（生姜）</h3>
-          <p>キリッとした辛味と爽快感。すりおろしや薄切りを煮出すことで、体の芯からほっと温まるような冬定番のマサラチャイに仕上がります。</p>
+        <div class="step-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#f3e5d0"/><path d="M16 34 H44 V46 C44 50 38 53 30 53 C22 53 16 50 16 46Z" fill="#d8a86e"/><rect x="44" y="37" width="12" height="4" rx="2" fill="#2b1d14"/><ellipse cx="30" cy="34" rx="14" ry="3" fill="#fffaf2"/></svg>
+          <span class="spice-en">STEP 03</span>
+          <h3>牛乳と砂糖を加えて再沸騰</h3>
+          <p>牛乳150mlと砂糖を加え、吹きこぼれ直前まで温めて弱火で1分。コクと甘みをなじませます。</p>
         </div>
-        <div class="spice-card">
-          <span class="spice-en">CLOVE</span>
-          <h3>クローブ（丁子）</h3>
-          <p>濃厚で甘くスパイシーな香り。1〜2粒加えるだけで味に奥行きと専門店らしい複雑さが生まれます（入れすぎ注意のアクセント役）。</p>
-        </div>
-        <div class="spice-card">
-          <span class="spice-en">BLACK PEPPER</span>
-          <h3>ブラックペッパー（黒胡椒）</h3>
-          <p>ピリッと引き締まる刺激的な余韻。甘めのミルクチャイに2〜3粒砕いて加えると、後味がすっきりとキレのある大人味になります。</p>
-        </div>
-        <div class="spice-card">
-          <span class="spice-en">STAR ANISE</span>
-          <h3>スターアニス（八角）</h3>
-          <p>エキゾチックで甘い香り。チャイにひと片加えるだけでアジアンテイストや和漢風の華やかなニュアンスを楽しめます。</p>
+        <div class="step-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#f3e5d0"/><path d="M22 34 H42 V48 C42 52 38 54 32 54 C26 54 22 52 22 48Z" fill="#9e3f1f"/><path d="M42 38 C48 38 48 46 42 46" stroke="#9e3f1f" stroke-width="3" fill="none"/><path d="M32 14 V32" stroke="#d89b48" stroke-width="3" stroke-linecap="round"/></svg>
+          <span class="spice-en">STEP 04</span>
+          <h3>高めの位置から濾して完成</h3>
+          <p>茶こしで濾しながら高い位置から注ぐと、空気を含んでふんわりまろやかな口当たりに。</p>
         </div>
       </div>
       <div class="affiliate-box" style="margin-top:22px;">
-        <span class="affiliate-pr">PR・おうちチャイ定番セット</span>
-        <h3>スパイス＆アッサムCTC茶葉をまとめて揃える</h3>
-        <p>カルダモン・シナモン・クローブとアッサムCTC茶葉があれば、今日から専門店クオリティのチャイが作れます。</p>
+        <span class="affiliate-pr">PR・チャイ作り定番アイテム</span>
+        <h3>アッサムCTC茶葉＆ミルクパンで今日から始める</h3>
+        <p>注ぎ口付きのミルクパンとアッサムCTC茶葉があれば、おうちが一瞬でチャイ専門店の香りに包まれます。</p>
         <div class="affiliate-btns">
-          <a target="_blank" rel="noopener noreferrer sponsored" href="https://www.amazon.co.jp/s?k=%E3%83%81%E3%83%A3%E3%82%A4+%E3%83%9B%E3%83%BC%E3%83%AB%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%A2%E3%83%83%E3%82%B5%E3%83%A0CTC+%E3%82%BB%E3%83%83%E3%83%88" class="btn-aff-amz">Amazonで探す ↗</a>
-          <a target="_blank" rel="noopener noreferrer sponsored" href="https://search.rakuten.co.jp/search/mall/%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88/" class="btn-aff-rak">楽天市場で探す ↗</a>
+          <a target="_blank" rel="noopener noreferrer sponsored" href="https://www.amazon.co.jp/s?k=%E3%83%81%E3%83%A3%E3%82%A4+%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%91%E3%83%B3+%E3%82%A2%E3%83%83%E3%82%B5%E3%83%A0CTC" class="btn-aff-amz">Amazonで探す ↗</a>
+          <a target="_blank" rel="noopener noreferrer sponsored" href="https://search.rakuten.co.jp/search/mall/%E3%83%81%E3%83%A3%E3%82%A4+%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%91%E3%83%B3/" class="btn-aff-rak">楽天市場で探す ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- VIEW 1.6: SPICE ENCYCLOPEDIA & AYURVEDA -->
+<div id="view-spices" hidden>
+  <section class="guide-section" aria-labelledby="spice-title">
+    <div class="news-box">
+      <p class="eyebrow">SPICE &amp; AYURVEDA</p>
+      <h2 id="spice-title" style="margin:0 0 10px;font-family:var(--font-serif);font-size:clamp(22px,2.8vw,30px);">チャイの6大スパイス図鑑｜アーユルヴェーダの知恵と巡り</h2>
+      <p style="margin:0 0 18px;font-size:13px;color:var(--soil-muted);">インド5000年の伝統智慧「アーユルヴェーダ」では、スパイスは単なる香りづけではなく、心と体のエネルギー（ドーシャ：ヴァータ・ピッタ・カパ）や消化の火（アグニ）を整える自然の贈り物と考えられてきました。※伝統思想・食文化としての紹介であり、医療上の効能を保証するものではありません。</p>
+      <div class="spice-grid">
+        <div class="spice-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#e7efe6"/><path d="M32 14 C42 20 43 42 32 50 C21 42 22 20 32 14Z" fill="#4f7354" stroke="#2f4b3a" stroke-width="2"/><path d="M32 14 V50 M27 20 C29 32 29 40 28 45 M37 20 C35 32 35 40 36 45" stroke="#e7efe6" stroke-width="1.5" fill="none"/></svg>
+          <span class="spice-en">CARDAMOM｜純粋性（サットヴァ）</span>
+          <h3>カルダモン（スパイスの女王）</h3>
+          <p>爽やかで気品ある香り。アーユルヴェーダでは3つのドーシャすべてに調和し、心のもやを晴らして静かな明晰さ（サットヴァ）をもたらすとされる聖なるスパイス。</p>
+        </div>
+        <div class="spice-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#f4e6d8"/><path d="M16 38 L46 22 C50 20 53 26 49 28 L19 44 C15 46 12 40 16 38Z" fill="#9e4b25" stroke="#5a2c15" stroke-width="2"/><path d="M22 40 L44 28" stroke="#f4e6d8" stroke-width="1.5"/></svg>
+          <span class="spice-en">CINNAMON｜グラウンディング</span>
+          <h3>シナモン（ニッキ・桂皮）</h3>
+          <p>甘く温かな樹皮の香り。冷えや不安で浮足立ちやすい「ヴァータ（風）」のエネルギーをやさしく鎮め、大地に足がつくような安心感と巡りを支えます。</p>
+        </div>
+        <div class="spice-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#f5ecd6"/><path d="M16 36 C13 26 22 18 30 22 C34 14 46 16 46 26 C52 26 54 36 46 42 C46 50 32 52 26 44 C18 48 14 42 16 36Z" fill="#d49b4b" stroke="#7c521c" stroke-width="2"/></svg>
+          <span class="spice-en">GINGER｜消化の火（アグニ）</span>
+          <h3>ジンジャー（生姜）</h3>
+          <p>アーユルヴェーダで「ヴィシュワ・ベシャジャ（万人の薬）」と呼ばれる存在。内なる火（アグニ）をそっと灯し、停滞しがちな冬の気分や巡りを軽やかにします。</p>
+        </div>
+        <div class="spice-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#efe4dc"/><path d="M32 24 L34 48 M32 24 L25 18 M32 24 L39 18" stroke="#5a3822" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="21" r="5" fill="#7c381f"/></svg>
+          <span class="spice-en">CLOVE｜浄化と集中</span>
+          <h3>クローブ（丁子）</h3>
+          <p>深く甘美で神秘的な香り。古来より空間の浄化や瞑想前の切り替えにも用いられ、ひと粒で思考をクリアに整えるような奥行きを与えます。</p>
+        </div>
+        <div class="spice-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#ebe5de"/><circle cx="26" cy="28" r="6" fill="#2b1d14"/><circle cx="39" cy="26" r="5" fill="#463226"/><circle cx="34" cy="39" r="6" fill="#2b1d14"/><circle cx="24" cy="40" r="4" fill="#5a4334"/></svg>
+          <span class="spice-en">BLACK PEPPER｜目覚めと解放</span>
+          <h3>ブラックペッパー（黒胡椒）</h3>
+          <p>重だるい「カパ（水・地）」のエネルギーを吹き飛ばすキレのある刺激。他のスパイスの働きを引き立てる名脇役として、午後のリスタートにぴったりです。</p>
+        </div>
+        <div class="spice-card">
+          <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#f3e5d8"/><g transform="translate(32 32)" fill="#8c4a26" stroke="#4b2612" stroke-width="1.4"><path d="M0-18 C4-10 4-4 0 0 C-4-4 -4-10 0-18Z"/><path d="M18 0 C10 4 4 4 0 0 C4-4 10-4 18 0Z"/><path d="M0 18 C-4 10 -4 4 0 0 C4 4 4 10 0 18Z"/><path d="M-18 0 C-10-4 -4-4 0 0 C-4 4 -10 4 -18 0Z"/><path d="M13-13 C11-5 6-2 0 0 C2-6 5-11 13-13Z"/><path d="M13 13 C5 11 2 6 0 0 C6 2 11 5 13 13Z"/><path d="M-13 13 C-11 5 -6 2 0 0 C-2 6 -5 11 -13 13Z"/><path d="M-13-13 C-5-11 -2-6 0 0 C-6-2 -11-5 -13-13Z"/></g></svg>
+          <span class="spice-en">STAR ANISE｜調和と安らぎ</span>
+          <h3>スターアニス（八角）</h3>
+          <p>美しい星型の果実が象徴するように、心をほどく甘くオリエンタルな香り。夜の静かなリラックスタイムや和漢チャイのアレンジに華やぎを添えます。</p>
+        </div>
+      </div>
+      <div class="affiliate-box" style="margin-top:22px;">
+        <span class="affiliate-pr">PR・ホールスパイスセット</span>
+        <h3>6大スパイスを揃えて、今日の気分でブレンドする</h3>
+        <p>カルダモン・シナモン・クローブ・スターアニスを揃えれば、その日の体調や気分に合わせた自分だけのマサラチャイが楽しめます。</p>
+        <div class="affiliate-btns">
+          <a target="_blank" rel="noopener noreferrer sponsored" href="https://www.amazon.co.jp/s?k=%E3%83%81%E3%83%A3%E3%82%A4+%E3%83%9B%E3%83%BC%E3%83%AB%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88" class="btn-aff-amz">Amazonで探す ↗</a>
+          <a target="_blank" rel="noopener noreferrer sponsored" href="https://search.rakuten.co.jp/search/mall/%E3%83%81%E3%83%A3%E3%82%A4+%E3%83%9B%E3%83%BC%E3%83%AB%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88/" class="btn-aff-rak">楽天市場で探す ↗</a>
         </div>
       </div>
     </div>
@@ -262,8 +296,9 @@
 
 <nav class="mobile-dock" aria-label="クイックナビ">
   <button type="button" class="dock-btn active" data-view="home"><span>ニュース</span></button>
-  <button type="button" class="dock-btn" data-view="guide"><span>作り方</span></button>
-  <button type="button" class="dock-btn" data-view="shops"><span>全国のお店</span></button>
+  <button type="button" class="dock-btn" data-view="recipe"><span>作り方</span></button>
+  <button type="button" class="dock-btn" data-view="spices"><span>スパイス</span></button>
+  <button type="button" class="dock-btn" data-view="shops"><span>お店</span></button>
 </nav>
 
 <div id="copy-toast" class="copy-toast" role="status" aria-live="polite" hidden>コピーしました</div>
