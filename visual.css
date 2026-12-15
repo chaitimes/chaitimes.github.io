@@ -913,6 +913,16 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   }
 }
 
+.x-timeline-section {
+  margin-bottom: 32px;
+}
+
+.x-embed-wrap {
+  max-width: 680px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
 /* Cardless Flowing Editorial Override (Magazine-style open layout, hairlines & whitespace instead of boxed cards) */
 .news-box,
 .ratio-card,

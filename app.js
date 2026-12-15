@@ -101,11 +101,17 @@ function switchView(viewName, skipScroll = false) {
   const target = allowed.includes(viewName) ? viewName : 'home';
   allowed.forEach(k => {
     const el = $('#view-' + k);
-    if (el) el.hidden = k !== target;
+    if (el) {
+      el.hidden = k !== target;
+      if (k === target) {
+        el.querySelectorAll('.flow-reveal').forEach(node => node.classList.add('is-visible'));
+      }
+    }
   });
   document.querySelectorAll('[data-view]').forEach(el => {
     el.classList.toggle('active', el.dataset.view === target);
   });
+  if (target === 'shops') render();
   if (!skipScroll) window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
