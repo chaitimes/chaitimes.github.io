@@ -363,7 +363,7 @@ window.chaiNews = [
     "title": "ゴディバ、サクッと香ばしい「クレームブリュレ」/ホットのダークチョコ「スパイスチャイ」2種のショコリキサー限定発売 - グルメ Watch",
     "summary": "グルメ Watchが2026.10.05に公開した「スイーツ・グルメ」カテゴリのニュースです。チャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。「ゴディバ、サクッと香ばしい「クレームブリュレ」/ホットのダークチョコ「スパイスチャイ」2種のショコリキサー限定発売」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nグルメ Watchより2026.10.05付で公開された「ゴディバ、サクッと香ばしい「クレームブリュレ」/ホットのダークチョコ「スパイスチャイ」2種のショコリキサー限定発売」に関する記事です（カテゴリ：スイーツ・グルメ）。\nチャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。\n\n【掲載情報】\n・配信元：グルメ Watch\n・公開日：2026.10.05\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiakFVX3lxTFBSS2hWWmhSRDVJRmxubEtST0NPanVwaGNPWGpqNDZkTm5BcGJIcG9tQmFhNEdIcjdpMnNTNU9KUUVhZkJ6Vms5ckdTeW44ZHdrTXpNVTZPbHhoMmktZ0RQMFRyVWlOQUNBTGc?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSS2hWWmhSRDVJRmxubEtST0NPanVwaGNPWGpqNDZkTm5BcGJIcG9tQmFhNEdIcjdpMnNTNU9KUUVhZkJ6Vms5ckdTeW44ZHdrTXpNVTZPbHhoMmktZ0RQMFRyVWlOQUNBTGc?oc=5",
+    "url": "https://www.ama-dan.com/news/356340",
     "source": "グルメ Watch（Google News RSS）",
     "affiliate": {
       "id": "spice_set",
@@ -373,7 +373,8 @@ window.chaiNews = [
       "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/s?k=%E7%A5%9E%E6%88%B8%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88",
       "rakuten": "https://item.rakuten.co.jp/kobe-spice/10004836/"
-    }
+    },
+    "quoteImg": "https://www.ama-dan.com/admin/wp-content/uploads/2026/10/godiva-creme-brulee5.jpg"
   },
   {
     "id": "rss-be12a200-be12a200",
@@ -384,7 +385,7 @@ window.chaiNews = [
     "title": "ゴディバ新作「クレームブリュレ ショコリキサー」「ホットショコリキサー スパイスチャイ」発売 - ama-dan.com",
     "summary": "ama-dan.comが2026.10.02に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「ゴディバ新作「クレームブリュレ ショコリキサー」「ホットショコリキサー スパイスチャイ」発売」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
     "body": "【記事要点】\nama-dan.comより2026.10.02付で公開された「ゴディバ新作「クレームブリュレ ショコリキサー」「ホットショコリキサー スパイスチャイ」発売」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：ama-dan.com\n・公開日：2026.10.02\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiS0FVX3lxTFBzdXJTSnhEYlBKUV9DanR0MjFHVG9pNk0yUXhRTzRKc1A4RnhWcGhqbUhYTHRGSzRHTnJ1WWdfOUNxcjZxc0ktZnpwWQ?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzdXJTSnhEYlBKUV9DanR0MjFHVG9pNk0yUXhRTzRKc1A4RnhWcGhqbUhYTHRGSzRHTnJ1WWdfOUNxcjZxc0ktZnpwWQ?oc=5",
+    "url": "https://www.ama-dan.com/news/356340",
     "source": "ama-dan.com（Google News RSS）",
     "affiliate": {
       "id": "prana_chai",
@@ -394,7 +395,8 @@ window.chaiNews = [
       "cite": "画像引用：PRANA CHAI 正規取扱店（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%A9%E3%83%8A%E3%83%81%E3%83%A3%E3%82%A4+250g",
       "rakuten": "https://item.rakuten.co.jp/goodplants/prc250/"
-    }
+    },
+    "quoteImg": "https://www.ama-dan.com/admin/wp-content/uploads/2026/10/godiva-creme-brulee5.jpg"
   },
   {
     "id": "world-tea-culture-2026",
