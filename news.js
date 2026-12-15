@@ -228,27 +228,6 @@ window.chaiNews = [
     }
   },
   {
-    "id": "rss-11-13-2-6a41ab78",
-    "date": "2026.11.13",
-    "category": "スイーツ・グルメ",
-    "area": "全国・東京",
-    "thumb": "p2",
-    "title": "【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ - えん食べ [グルメニュース]",
-    "summary": "えん食べ [グルメニュース]が2026.11.13に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
-    "body": "【記事要点】\nえん食べ [グルメニュース]より2026.11.13付で公開された「【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：えん食べ [グルメニュース]\n・公開日：2026.11.13\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQVEMxZGphbGk3WnA4cXJ3M1IyV2RfWlduYk9lNU9KbmRvb0VUc0lxX2J3ZHpadmc3VkdSSHpPcWNndDFnVjJVUFBUaXVRQjdGQTJjV3JDSTFicVluQ2NyU193ZFIwWHR5ZU9sa0lnWWNPRG4wWGU4MFQ2cmRTU1kza3dvZ3NJcy1rWmlDRHQxNmtXYXhxdnl1MTd3UTF0V3EtYUVIeTJiV0ZrOFcwTmJnZV9PcDJvUEswRTh0czBQZlFSMW9pU2RMaHd30gHPAUFVX3lxTE9vUDN3MkdzOWRmQWxWSllEb3dhUTBRQkVUUEV1UXdUSk5uTzFuYnlvWjBJNk9KXzVla3JIR1dpRUQxVE5TamNua0dxcFhJa2d4MEdHSFpib2ZjVDhMQkFvV0M0M29raEllQlJ3Q1Mtc19MUnBINnJ6anRaUFdwdGZTU1V1OWRhZUNxS2dvRDFUdWpvaXoyVWVZc0hTUDdiczRnWWpvQVJVY0lZT3V5bEdmdVpBRmNUTGpBV0pyOTNqekQtLVF3R2JmSWJaNWZYZw?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEMxZGphbGk3WnA4cXJ3M1IyV2RfWlduYk9lNU9KbmRvb0VUc0lxX2J3ZHpadmc3VkdSSHpPcWNndDFnVjJVUFBUaXVRQjdGQTJjV3JDSTFicVluQ2NyU193ZFIwWHR5ZU9sa0lnWWNPRG4wWGU4MFQ2cmRTU1kza3dvZ3NJcy1rWmlDRHQxNmtXYXhxdnl1MTd3UTF0V3EtYUVIeTJiV0ZrOFcwTmJnZV9PcDJvUEswRTh0czBQZlFSMW9pU2RMaHd30gHPAUFVX3lxTE9vUDN3MkdzOWRmQWxWSllEb3dhUTBRQkVUUEV1UXdUSk5uTzFuYnlvWjBJNk9KXzVla3JIR1dpRUQxVE5TamNua0dxcFhJa2d4MEdHSFpib2ZjVDhMQkFvV0M0M29raEllQlJ3Q1Mtc19MUnBINnJ6anRaUFdwdGZTU1V1OWRhZUNxS2dvRDFUdWpvaXoyVWVZc0hTUDdiczRnWWpvQVJVY0lZT3V5bEdmdVpBRmNUTGpBV0pyOTNqekQtLVF3R2JmSWJaNWZYZw?oc=5",
-    "source": "えん食べ [グルメニュース]（Google News RSS）",
-    "affiliate": {
-      "id": "chai_syrup",
-      "title": "イトク食品 クラフトジンジャーチャイ 濃縮シロップ 200ml",
-      "desc": "牛乳やオーツミルクで割るだけで、ホットもアイスも30秒で完成する国産生姜＆スパイスのクラフトチャイベース。",
-      "img": "https://m.media-amazon.com/images/I/61EGnf9uvjL._AC_SL1500_.jpg",
-      "cite": "画像引用：Amazon.co.jp 商品ページ",
-      "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
-      "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
-    }
-  },
-  {
     "id": "rss-b5a8393d-b5a8393d",
     "date": "2026.11.06",
     "category": "スイーツ・グルメ",
@@ -396,26 +375,6 @@ window.chaiNews = [
     }
   },
   {
-    "id": "itoen-tullys-spice-chai-2026",
-    "date": "2026.10.05",
-    "category": "チェーン・メーカー",
-    "area": "全国（伊藤園×タリーズ）",
-    "thumb": "p3",
-    "title": "伊藤園「TULLY'S &TEA スパイスチャイ」ティーバッグ新発売",
-    "summary": "伊藤園より「TULLY'S &TEA」ブランドの期間限定ティーバッグ「スパイスチャイ」が2026年10月5日に新発売されました。カテゴリは「チェーン・メーカー」（全国展開）。タリーズコーヒーのコンセプトショップの味わいをミルクだけで手軽に再現できる仕様が特徴です。",
-    "body": "【記事要点】\n伊藤園より「TULLY'S &TEA」ブランドの期間限定ティーバッグ「スパイスチャイ」が、2026年10月5日に発売されました。\nタリーズコーヒーのコンセプトショップの味わいを自宅で再現できるよう、ミルクだけで手軽に作れる仕様として展開されているほか、タリーズ店舗でも秋季限定でチャイ系ミルクティーが提供されています。\n\n【掲載情報】\n・情報元：伊藤園・タリーズ公式発表\n・発売日：2026.10.05\n・カテゴリ：チェーン・メーカー\n・エリア：全国（伊藤園×タリーズ）",
-    "source": "伊藤園・タリーズ公式発表",
-    "affiliate": {
-      "id": "tullys_itoen",
-      "title": "伊藤園 TULLY'S &TEA スパイスチャイ ティーバッグ（8袋入）",
-      "desc": "タリーズ監修の無糖スパイスチャイ。アッサム紅茶にカルダモン等が爽やかに香り、ミルクとレンジで手軽に楽しめます。",
-      "img": "https://m.media-amazon.com/images/I/71v-cFX9wfL._AC_SL1500_.jpg",
-      "cite": "画像引用：Amazon.co.jp 商品ページ",
-      "amazon": "https://www.amazon.co.jp/dp/B0HJQ7Q44C",
-      "rakuten": "https://search.rakuten.co.jp/search/mall/%E4%BC%8A%E8%97%A4%E5%9C%92+%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%BA+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E3%83%81%E3%83%A3%E3%82%A4/"
-    }
-  },
-  {
     "id": "rss-be12a200-be12a200",
     "date": "2026.10.02",
     "category": "スイーツ・グルメ",
@@ -434,27 +393,6 @@ window.chaiNews = [
       "cite": "画像引用：PRANA CHAI 正規取扱店（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%A9%E3%83%8A%E3%83%81%E3%83%A3%E3%82%A4+250g",
       "rakuten": "https://item.rakuten.co.jp/goodplants/prc250/"
-    }
-  },
-  {
-    "id": "rss-tully-s-tea-10-5-1b16bf34",
-    "date": "2026.09.17",
-    "category": "チェーン・メーカー",
-    "area": "全国・東京",
-    "thumb": "p3",
-    "title": "「TULLY’S &TEA スパイスチャイ」(期間限定)「同 カフェインレス アールグレイ＆ラベンダー」を、10月5日（月）に新発売 - 伊藤園 企業情報",
-    "summary": "伊藤園 企業情報が2026.09.17に公開した「チェーン・メーカー」カテゴリのニュースです。大手飲料メーカーやカフェチェーンによるチャイ関連商品の発売・展開情報です。「「TULLY’S &TEA スパイスチャイ」(期間限定)「同 カフェインレス アールグレイ＆ラベンダー」を、10月5日（月）に新発売」に関する最新情報を取り上げています。",
-    "body": "【記事要点】\n伊藤園 企業情報より2026.09.17付で公開された「「TULLY’S &TEA スパイスチャイ」(期間限定)「同 カフェインレス アールグレイ＆ラベンダー」を、10月5日（月）に新発売」に関する記事です（カテゴリ：チェーン・メーカー）。\n大手飲料メーカーやカフェチェーンによるチャイ関連商品の発売・展開情報です。\n\n【掲載情報】\n・配信元：伊藤園 企業情報\n・公開日：2026.09.17\n・カテゴリ：チェーン・メーカー\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiVkFVX3lxTE8tZkpHRG1QdjJRU1BFakw4Wk54OXR6UDdGdTlvN2xab0dNTWctSDJMWWxobHpDemc2TnpvSjhsMzVNTlAtMnctQ1pwN0Y5REFpcHRtX2ln?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tZkpHRG1QdjJRU1BFakw4Wk54OXR6UDdGdTlvN2xab0dNTWctSDJMWWxobHpDemc2TnpvSjhsMzVNTlAtMnctQ1pwN0Y5REFpcHRtX2ln?oc=5",
-    "source": "伊藤園 企業情報（Google News RSS）",
-    "affiliate": {
-      "id": "tullys_itoen",
-      "title": "伊藤園 TULLY'S &TEA スパイスチャイ ティーバッグ（8袋入）",
-      "desc": "タリーズ監修の無糖スパイスチャイ。アッサム紅茶にカルダモン等が爽やかに香り、ミルクとレンジで手軽に楽しめます。",
-      "img": "https://m.media-amazon.com/images/I/71v-cFX9wfL._AC_SL1500_.jpg",
-      "cite": "画像引用：Amazon.co.jp 商品ページ",
-      "amazon": "https://www.amazon.co.jp/dp/B0HJQ7Q44C",
-      "rakuten": "https://search.rakuten.co.jp/search/mall/%E4%BC%8A%E8%97%A4%E5%9C%92+%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%BA+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E3%83%81%E3%83%A3%E3%82%A4/"
     }
   },
   {
@@ -624,27 +562,6 @@ window.chaiNews = [
     }
   },
   {
-    "id": "rss-tynk-8b45ba14",
-    "date": "2026.07.04",
-    "category": "新店舗",
-    "area": "全国・東京",
-    "thumb": "kuramae-nb",
-    "title": "五感を満たす「余白」の時間♡日本橋兜町にクラフトハーブティー＆チャイ専門店「TYNK」オープン - カワコレメディア",
-    "summary": "カワコレメディアが2026.07.04に公開した「新店舗」カテゴリのチャイ関連トピックです。記事では「五感を満たす「余白」の時間♡日本橋兜町にクラフトハーブティー＆チャイ専門店「TYNK」オープン」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
-    "body": "【記事要点】\nカワコレメディアより2026.07.04付で公開された「五感を満たす「余白」の時間♡日本橋兜町にクラフトハーブティー＆チャイ専門店「TYNK」オープン」に関するニュースです（カテゴリ：新店舗）。\n\n【掲載情報】\n・配信元：カワコレメディア\n・公開日：2026.07.04\n・カテゴリ：新店舗\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiUkFVX3lxTE41VTRiVF9SNi1pcE16bUZWSWcwd25rYlNGaTVnVGV1UmFWR3ZZLUNJUmhSc2RqdkRyOTFmWnVocFBSMmMtMy15cFlXM09fODUydGc?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41VTRiVF9SNi1pcE16bUZWSWcwd25rYlNGaTVnVGV1UmFWR3ZZLUNJUmhSc2RqdkRyOTFmWnVocFBSMmMtMy15cFlXM09fODUydGc?oc=5",
-    "source": "カワコレメディア（Google News RSS）",
-    "affiliate": {
-      "id": "decaf_rooibos",
-      "title": "SONNENTOR（ゾネントア）オーガニック ルイボスチャイ 18袋",
-      "desc": "有機ルイボスにシナモン・カルダモン・クローブ等をブレンド。夜のリラックスタイムにも安心なノンカフェインチャイ。",
-      "img": "https://m.media-amazon.com/images/I/61Mg+7+hKJL._AC_SL1001_.jpg",
-      "cite": "画像引用：Amazon.co.jp 商品ページ",
-      "amazon": "https://www.amazon.co.jp/dp/B0FNR4TPJP",
-      "rakuten": "https://item.rakuten.co.jp/your-sales-shop/2b96nqrd88/"
-    }
-  },
-  {
     "id": "rss-neeli-titri-genic-kobe-8efa1d13",
     "date": "2026.07.02",
     "category": "新店舗",
@@ -663,47 +580,6 @@ window.chaiNews = [
       "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/dp/B0967ZLVYK",
       "rakuten": "https://item.rakuten.co.jp/kobe-spice/10001366/"
-    }
-  },
-  {
-    "id": "rss-0bd47c6b-0bd47c6b",
-    "date": "2026.07.02",
-    "category": "新店舗",
-    "area": "全国・東京",
-    "thumb": "kuramae-nb",
-    "title": "クラフトハーブティー＆チャイ専門店「ティンク」初の実店舗が日本橋にオープン｜レッツエンジョイ東京 - レッツエンジョイ東京",
-    "summary": "レッツエンジョイ東京が2026.07.02に公開した「新店舗」カテゴリのニュースです。チャイ専門店やカフェスタンドなど、新規オープン・リニューアル店舗の注目トピックです。「クラフトハーブティー＆チャイ専門店「ティンク」初の実店舗が日本橋にオープン｜レッツエンジョイ東京」に関する最新情報を取り上げています。",
-    "body": "【記事要点】\nレッツエンジョイ東京より2026.07.02付で公開された「クラフトハーブティー＆チャイ専門店「ティンク」初の実店舗が日本橋にオープン｜レッツエンジョイ東京」に関する記事です（カテゴリ：新店舗）。\nチャイ専門店やカフェスタンドなど、新規オープン・リニューアル店舗の注目トピックです。\n\n【掲載情報】\n・配信元：レッツエンジョイ東京\n・公開日：2026.07.02\n・カテゴリ：新店舗\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiT0FVX3lxTE5vaVdZcWtjbDc2RUk4Y2lmVzBPalpnanRjMjZJa0pxVWJTNTNwRHA0ci1UaXU0NjlVdVdldjlvWmcwSElNZi1aWFBHLS1oMnc?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vaVdZcWtjbDc2RUk4Y2lmVzBPalpnanRjMjZJa0pxVWJTNTNwRHA0ci1UaXU0NjlVdVdldjlvWmcwSElNZi1aWFBHLS1oMnc?oc=5",
-    "source": "レッツエンジョイ東京（Google News RSS）",
-    "affiliate": {
-      "id": "decaf_rooibos",
-      "title": "SONNENTOR（ゾネントア）オーガニック ルイボスチャイ 18袋",
-      "desc": "有機ルイボスにシナモン・カルダモン・クローブ等をブレンド。夜のリラックスタイムにも安心なノンカフェインチャイ。",
-      "img": "https://m.media-amazon.com/images/I/61Mg+7+hKJL._AC_SL1001_.jpg",
-      "cite": "画像引用：Amazon.co.jp 商品ページ",
-      "amazon": "https://www.amazon.co.jp/dp/B0FNR4TPJP",
-      "rakuten": "https://item.rakuten.co.jp/your-sales-shop/2b96nqrd88/"
-    }
-  },
-  {
-    "id": "ocher-shimokitazawa-2026",
-    "date": "2026.07",
-    "category": "新店舗",
-    "area": "下北沢（世田谷区）",
-    "thumb": "p5",
-    "title": "OCHER（オーカー）下北沢駅前 オープン",
-    "summary": "2026年夏に下北沢駅前へオープンした「OCHER（オーカー）」の新店舗情報です。カテゴリは「新店舗」（下北沢・世田谷区）。和紅茶やほうじ茶にクロモジなどの和スパイスを合わせた「ジャパニーズチャイ」を提供するカフェ＆バーとして営業しています。",
-    "body": "【記事要点】\n2026年夏、下北沢駅前に日本茶とスパイスを掛け合わせた「ジャパニーズチャイ」を提供するカフェ＆バー「OCHER（オーカー）」がオープンしました。\n和紅茶やほうじ茶をベースにクロモジ等のスパイスを組み合わせた独自のチャイメニューを軸に、昼のカフェ利用から夜のバータイムまで幅広く展開しています。\n\n【掲載情報】\n・情報元：公開記事・店舗情報\n・開業時期：2026.07\n・カテゴリ：新店舗\n・エリア：下北沢（世田谷区）",
-    "source": "公開記事・店舗情報",
-    "affiliate": {
-      "id": "wakocha_chai",
-      "title": "国産茶葉の和紅茶チャイ・スパイスブレンド（ティーバッグ）",
-      "desc": "渋みが少なくやさしい甘みの国産和紅茶とスパイスを組み合わせたジャパニーズチャイ。ストレートでもミルクでも。",
-      "img": "https://tshop.r10s.jp/tea-agent/cabinet/black_tea/06201453/imgrc0118333495.jpg?fitin=500:500",
-      "cite": "画像引用：楽天市場 公式商品画像",
-      "amazon": "https://www.amazon.co.jp/dp/B0HFNTMYBY",
-      "rakuten": "https://item.rakuten.co.jp/tea-agent/10000672b/"
     }
   },
   {
@@ -999,4 +875,3 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.14 18:48 JST", "totalNews": 48};

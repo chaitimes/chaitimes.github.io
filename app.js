@@ -177,52 +177,85 @@ function renderInFeedPr(idx) {
   </li>`;
 }
 
+let headlineTimer = null;
 function renderHeadlines() {
   const grid = $('#headline-grid');
   if (!grid) return;
-  const items = getSortedNews();
+  const items = getSortedNews().slice(0, 5);
   if (!items.length) {
     grid.innerHTML = '<p style="margin:0;color:var(--soil-muted);">現在表示できるニュースはありません。</p>';
     return;
   }
-  const lead = items[0];
-  const subs = items.slice(1, 3);
-  const leadMedia = lead.quoteImg
-    ? `<img class="headline-lead-media" src="${esc(lead.quoteImg)}" alt="${esc(lead.title)}" referrerpolicy="no-referrer">`
-    : `<div class="photo headline-lead-media ${esc(lead.thumb || 'hero-nb')}" aria-hidden="true"></div>`;
 
-  const leadHtml = `<a class="headline-lead" href="#news/${esc(lead.id)}">
-    ${leadMedia}
-    <div class="headline-lead-body">
-      <h2 class="headline-lead-title">${esc(lead.title)}</h2>
-      <div class="news-row-meta" style="margin:6px 0;">
-        <span class="news-date">${esc(lead.date)}</span>
-        <span class="news-badge${newsBadgeClass(lead.category)}">${esc(lead.category)}</span>
-        ${lead.area ? `<span class="headline-area">${esc(lead.area)}</span>` : ''}
-      </div>
-      <p class="headline-lead-summary">${esc(lead.summary)}</p>
-      <span class="headline-lead-cta">記事の全文＆関連商品を見る →</span>
+  grid.style.display = 'block';
+  grid.innerHTML = `<div class="headline-slider-wrap" id="hl-wrap">
+    <div class="headline-track" id="hl-track">
+      ${items
+        .map(item => {
+          const media = item.quoteImg
+            ? `<img class="headline-slide-media" src="${esc(item.quoteImg)}" alt="${esc(item.title)}" referrerpolicy="no-referrer">`
+            : `<div class="photo headline-slide-media ${esc(item.thumb || 'hero-nb')}" aria-hidden="true"></div>`;
+          return `<a class="headline-slide" href="#news/${esc(item.id)}">
+            ${media}
+            <div class="headline-slide-body">
+              <h2>${esc(item.title)}</h2>
+              <div class="news-row-meta" style="margin:6px 0;">
+                <span class="news-date">${esc(item.date)}</span>
+                <span class="news-badge${newsBadgeClass(item.category)}">${esc(item.category)}</span>
+                ${item.area ? `<span class="headline-area">${esc(item.area)}</span>` : ''}
+              </div>
+              <p>${esc(item.summary)}</p>
+              <span class="headline-lead-cta">記事の全文＆関連商品を見る →</span>
+            </div>
+          </a>`;
+        })
+        .join('')}
     </div>
-  </a>`;
-
-  const subsHtml = `<div class="headline-subs">
-    ${subs
-      .map(
-        item => `<a class="headline-sub-card" href="#news/${esc(item.id)}">
-          <h3 class="headline-sub-title">${esc(item.title)}</h3>
-          <div class="news-row-meta" style="margin:4px 0 6px;">
-            <span class="news-date">${esc(item.date)}</span>
-            <span class="news-badge${newsBadgeClass(item.category)}">${esc(item.category)}</span>
-            ${item.area ? `<span class="headline-area">${esc(item.area)}</span>` : ''}
-          </div>
-          <p class="headline-sub-summary">${esc(item.summary)}</p>
-          <span class="headline-lead-cta">記事を読む →</span>
-        </a>`
-      )
-      .join('')}
+    <div class="headline-slider-ctrl">
+      <div class="headline-dots" id="hl-dots">
+        ${items.map((_, i) => `<button type="button" class="headline-dot${i === 0 ? ' active' : ''}" data-idx="${i}" aria-label="スライド${i + 1}"></button>`).join('')}
+      </div>
+      <div class="headline-arrows">
+        <button type="button" id="hl-prev" aria-label="前のニュース">←</button>
+        <button type="button" id="hl-next" aria-label="次のニュース">→</button>
+      </div>
+    </div>
   </div>`;
 
-  grid.innerHTML = leadHtml + subsHtml;
+  const track = $('#hl-track');
+  const wrap = $('#hl-wrap');
+  const dots = [...document.querySelectorAll('#hl-dots .headline-dot')];
+  let idx = 0;
+
+  function go(n) {
+    idx = (n + items.length) % items.length;
+    track.scrollTo({
+      left: idx * track.clientWidth,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    });
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === idx));
+  }
+
+  track.addEventListener('scroll', () => {
+    if (!track.clientWidth) return;
+    idx = Math.round(track.scrollLeft / track.clientWidth);
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === idx));
+  }, { passive: true });
+
+  dots.forEach(dot => (dot.onclick = () => go(Number(dot.dataset.idx))));
+  $('#hl-prev').onclick = () => go(idx - 1);
+  $('#hl-next').onclick = () => go(idx + 1);
+
+  if (headlineTimer) clearInterval(headlineTimer);
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && items.length > 1) {
+    let paused = false;
+    wrap.addEventListener('mouseenter', () => (paused = true));
+    wrap.addEventListener('mouseleave', () => (paused = false));
+    wrap.addEventListener('touchstart', () => (paused = true), { passive: true });
+    headlineTimer = setInterval(() => {
+      if (!paused && !d.open) go(idx + 1);
+    }, 4500);
+  }
 }
 renderHeadlines();
 

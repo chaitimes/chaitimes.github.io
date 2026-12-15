@@ -170,6 +170,136 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   flex: 1;
 }
 
+/* Top Auto-Sliding News Card Carousel */
+.headline-slider-wrap {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--earth-card);
+  border: 1px solid var(--line);
+  box-shadow: 0 16px 38px rgba(43, 29, 20, 0.14);
+}
+
+.headline-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+.headline-track::-webkit-scrollbar {
+  display: none;
+}
+
+.headline-slide {
+  flex: 0 0 100%;
+  min-width: 100%;
+  scroll-snap-align: start;
+  display: grid;
+  grid-template-columns: minmax(260px, 44%) 1fr;
+  text-decoration: none;
+  color: inherit;
+}
+
+.headline-slide-media {
+  width: 100%;
+  min-height: 270px;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.headline-slide-body {
+  padding: 24px 28px 54px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.headline-slide-body h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: clamp(20px, 2.4vw, 26px);
+  line-height: 1.38;
+  color: var(--soil);
+}
+
+.headline-slide-body p {
+  margin: 8px 0 14px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--soil-muted);
+}
+
+.headline-slider-ctrl {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.headline-dots {
+  display: flex;
+  gap: 6px;
+  pointer-events: auto;
+}
+
+.headline-dot {
+  width: 18px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(43, 29, 20, 0.22);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.headline-dot.active {
+  width: 34px;
+  background: var(--terracotta);
+}
+
+.headline-arrows {
+  display: flex;
+  gap: 6px;
+  pointer-events: auto;
+}
+
+.headline-arrows button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(43, 29, 20, 0.82);
+  color: #fcf6ea;
+  font-size: 15px;
+  display: grid;
+  place-items: center;
+}
+
+.headline-arrows button:hover {
+  background: var(--terracotta);
+}
+
+@media (max-width: 780px) {
+  .headline-slide {
+    grid-template-columns: 1fr;
+  }
+  .headline-slide-media {
+    min-height: 190px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+  }
+  .headline-slide-body {
+    padding: 18px 18px 52px;
+  }
+}
+
 .infeed-pr {
   padding: 14px 0;
 }
