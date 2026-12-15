@@ -913,6 +913,113 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   }
 }
 
+/* Flowing Editorial Polish: Progress Bar, Sticky Glass Header, Smooth Reveal & Micro-interactions */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2.5px;
+  width: 0%;
+  z-index: 50;
+  background: linear-gradient(90deg, var(--terracotta), var(--ochre), var(--cardamom));
+  transition: width 0.08s linear;
+  pointer-events: none;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  margin: 0 calc(clamp(16px, 4vw, 44px) * -1) 20px;
+  padding: 14px clamp(16px, 4vw, 44px);
+  background: rgba(223, 208, 186, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(150, 124, 94, 0.24);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-header.scrolled {
+  background: rgba(247, 239, 225, 0.9);
+  box-shadow: 0 8px 28px rgba(43, 29, 20, 0.08);
+}
+
+#view-home:not([hidden]),
+#view-recipe:not([hidden]),
+#view-spices:not([hidden]),
+#view-shops:not([hidden]) {
+  animation: viewFlowIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes viewFlowIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.flow-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flow-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.news-box,
+.aff-card,
+.shop-banner-card,
+.step-card,
+.spice-card,
+.dosha-card,
+.qa-card,
+.ratio-card {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+}
+
+.aff-card:hover,
+.step-card:hover,
+.spice-card:hover,
+.dosha-card:hover,
+.qa-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(43, 29, 20, 0.13);
+  border-color: var(--line-strong);
+}
+
+.news-row {
+  border-radius: 10px;
+  transition: background 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.news-row:hover {
+  transform: translateX(4px);
+}
+
+.news-row:hover .news-row-arrow {
+  transform: translateX(4px);
+}
+
+.news-row-arrow {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.feature-hero img {
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.feature-hero:hover img {
+  transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 /* Header */
 .site-header {
   display: flex;

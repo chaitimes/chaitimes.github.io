@@ -886,3 +886,46 @@ onhashchange = handleHash;
 render();
 handleHash();
 if (typeof window.applyAffiliateLinks === 'function') window.applyAffiliateLinks(document);
+
+/* Flowing Scroll Progress Bar, Sticky Header State & IntersectionObserver Reveal */
+(function initFlowPolish() {
+  const bar = document.createElement('div');
+  bar.className = 'scroll-progress';
+  document.body.prepend(bar);
+
+  const header = $('.site-header');
+  const onScroll = () => {
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    bar.style.width = max > 0 ? Math.min(100, (window.scrollY / max) * 100) + '%' : '0%';
+    if (header) header.classList.toggle('scrolled', window.scrollY > 18);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(
+    entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          io.unobserve(e.target);
+        }
+      });
+    },
+    { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+  );
+
+  function observeFlow() {
+    document
+      .querySelectorAll('section, .aff-card, .step-card, .spice-card, .dosha-card, .qa-card, .visual-nav-card')
+      .forEach(el => {
+        if (!el.classList.contains('is-visible')) {
+          el.classList.add('flow-reveal');
+          io.observe(el);
+        }
+      });
+  }
+  observeFlow();
+  window.addEventListener('hashchange', () => setTimeout(observeFlow, 60));
+})();
