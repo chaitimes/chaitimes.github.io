@@ -102,6 +102,25 @@
     <div id="aff-grid" class="aff-grid"></div>
   </section>
 
+  <section class="visual-nav-section" aria-label="特集コンテンツ">
+    <div class="visual-nav-grid">
+      <button type="button" class="visual-nav-card" data-view="recipe">
+        <img src="recipe-hero.jpg" alt="本格マサラチャイの作り方" loading="lazy">
+        <div class="visual-nav-overlay">
+          <span>HOW TO MAKE CHAI</span>
+          <h3>おうちで失敗しない本格マサラチャイの作り方 →</h3>
+        </div>
+      </button>
+      <button type="button" class="visual-nav-card" data-view="spices">
+        <img src="spice-hero.jpg" alt="チャイの6大スパイスとアーユルヴェーダ" loading="lazy">
+        <div class="visual-nav-overlay">
+          <span>SPICE &amp; AYURVEDA</span>
+          <h3>6大スパイス図鑑｜アーユルヴェーダの知恵と巡り →</h3>
+        </div>
+      </button>
+    </div>
+  </section>
+
   <section class="shop-banner-section">
     <div class="shop-banner-card">
       <div>
@@ -122,9 +141,14 @@
 <div id="view-recipe" hidden>
   <section class="guide-section" aria-labelledby="recipe-title">
     <div class="news-box">
-      <p class="eyebrow">HOW TO MAKE CHAI</p>
-      <h2 id="recipe-title" style="margin:0 0 10px;font-family:var(--font-serif);font-size:clamp(22px,2.8vw,30px);">おうちで失敗しない本格マサラチャイの作り方</h2>
-      <p style="margin:0 0 18px;font-size:14px;color:var(--soil-muted);">専門店のような濃厚なコクと香りを引き出す基本の黄金比（1杯分）と、イラストで見る4ステップ。</p>
+      <div class="feature-hero">
+        <img src="recipe-hero.jpg" alt="本格マサラチャイの作り方" loading="lazy">
+        <div class="feature-hero-overlay">
+          <p class="eyebrow" style="color:#f2c47c;">HOW TO MAKE CHAI</p>
+          <h2 id="recipe-title">おうちで失敗しない本格マサラチャイの作り方</h2>
+        </div>
+      </div>
+      <p style="margin:14px 0 18px;font-size:14px;color:var(--soil-muted);">専門店のような濃厚なコクと香りを引き出す基本の黄金比（1杯分）と、イラストで見る4ステップ。</p>
       <div class="recipe-box" style="margin-bottom:20px;">
         <h3>基本の材料（1杯分）</h3>
         <ul>
@@ -176,9 +200,14 @@
 <div id="view-spices" hidden>
   <section class="guide-section" aria-labelledby="spice-title">
     <div class="news-box">
-      <p class="eyebrow">SPICE &amp; AYURVEDA</p>
-      <h2 id="spice-title" style="margin:0 0 10px;font-family:var(--font-serif);font-size:clamp(22px,2.8vw,30px);">チャイの6大スパイス図鑑｜アーユルヴェーダの知恵と巡り</h2>
-      <p style="margin:0 0 18px;font-size:13px;color:var(--soil-muted);">インド5000年の伝統智慧「アーユルヴェーダ」では、スパイスは単なる香りづけではなく、心と体のエネルギー（ドーシャ：ヴァータ・ピッタ・カパ）や消化の火（アグニ）を整える自然の贈り物と考えられてきました。※伝統思想・食文化としての紹介であり、医療上の効能を保証するものではありません。</p>
+      <div class="feature-hero">
+        <img src="spice-hero.jpg" alt="チャイの6大スパイスとアーユルヴェーダ" loading="lazy">
+        <div class="feature-hero-overlay">
+          <p class="eyebrow" style="color:#f2c47c;">SPICE &amp; AYURVEDA</p>
+          <h2 id="spice-title">チャイの6大スパイス図鑑｜アーユルヴェーダの知恵と巡り</h2>
+        </div>
+      </div>
+      <p style="margin:14px 0 18px;font-size:13px;color:var(--soil-muted);">インド5000年の伝統智慧「アーユルヴェーダ」では、スパイスは単なる香りづけではなく、心と体のエネルギー（ドーシャ：ヴァータ・ピッタ・カパ）や消化の火（アグニ）を整える自然の贈り物と考えられてきました。※伝統思想・食文化としての紹介であり、医療上の効能を保証するものではありません。</p>
       <div class="spice-grid">
         <div class="spice-card">
           <svg viewBox="0 0 64 64" class="illust-svg" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#e7efe6"/><path d="M32 14 C42 20 43 42 32 50 C21 42 22 20 32 14Z" fill="#4f7354" stroke="#2f4b3a" stroke-width="2"/><path d="M32 14 V50 M27 20 C29 32 29 40 28 45 M37 20 C35 32 35 40 36 45" stroke="#e7efe6" stroke-width="1.5" fill="none"/></svg>
