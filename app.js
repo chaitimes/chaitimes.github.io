@@ -288,11 +288,10 @@ function renderNewsHome() {
   const filtered = activeHomeNewsCat ? items.filter(x => x.category === activeHomeNewsCat) : items;
   const rows = [];
   filtered.slice(0, 20).forEach((item, i) => {
+    const srcName = (item.source || 'CHAI NEWS').split(/[（(]/)[0].trim().slice(0, 14);
     const thumbMedia = item.quoteImg
       ? `<img class="news-thumb" src="${esc(item.quoteImg)}" alt="" loading="lazy" referrerpolicy="no-referrer" style="object-fit:cover;">`
-      : item.affiliate && item.affiliate.img
-        ? `<img class="news-thumb news-thumb-prod" src="${esc(item.affiliate.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`
-        : `<div class="photo news-thumb ${esc(item.thumb || 'p0')}" aria-hidden="true"></div>`;
+      : `<div class="news-source-box" aria-hidden="true"><span>${esc(item.category)}</span><strong>${esc(srcName)}</strong></div>`;
 
     rows.push(`<li>
       <a class="news-row" href="#news/${esc(item.id)}">
