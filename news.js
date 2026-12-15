@@ -20,6 +20,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-2026-6-93f470d3",
+    "date": "2026.12.14",
+    "category": "チェーン・メーカー",
+    "area": "全国・東京",
+    "thumb": "p1",
+    "title": "【料理家・榎本美沙さん】チャイや無印良品のチョコ、一期一会の調理道具、高機能ファッションアイテム…目利きが選ぶ2026年ベストバイアイテム6選 - LEE",
+    "summary": "LEEが2026.12.14に公開した「チェーン・メーカー」カテゴリのチャイ関連トピックです。記事では「【料理家・榎本美沙さん】チャイや無印良品のチョコ、一期一会の調理道具、高機能ファッションアイテム…目利きが選ぶ2026年ベストバイアイテム6選」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nLEEより2026.12.14付で公開された「【料理家・榎本美沙さん】チャイや無印良品のチョコ、一期一会の調理道具、高機能ファッションアイテム…目利きが選ぶ2026年ベストバイアイテム6選」に関するニュースです（カテゴリ：チェーン・メーカー）。\n\n【掲載情報】\n・配信元：LEE\n・公開日：2026.12.14\n・カテゴリ：チェーン・メーカー\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiTkFVX3lxTFBocVh1U1NBOUkwTG9tUEZrRGJPNllrYkVObWY0aXA4R21jV1FNbUkwRkI4S2U2M2JpR0xFWXFlT05aZ3dzUTRmNHVHcjdzZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBocVh1U1NBOUkwTG9tUEZrRGJPNllrYkVObWY0aXA4R21jV1FNbUkwRkI4S2U2M2JpR0xFWXFlT05aZ3dzUTRmNHVHcjdzZw?oc=5",
+    "source": "LEE（Google News RSS）",
+    "affiliate": {
+      "id": "muji_chai",
+      "title": "無印良品 おうちで味わうカフェメニュー マサラチャイ 170g",
+      "desc": "お湯や温めた牛乳に溶かすだけでスパイスの香りとミルクのコクが広がる、無印良品の定番人気マサラチャイ。",
+      "img": "https://m.media-amazon.com/images/I/71Awe-xiO+L._AC_SL1500_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B0HMZL887Y",
+      "rakuten": "https://item.rakuten.co.jp/united-shop01/un0hmzl887y/"
+    }
+  },
+  {
     "id": "rss-1-5-0-7-4ad9c713",
     "date": "2026.12.12",
     "category": "スイーツ・グルメ",
@@ -84,6 +105,27 @@ window.chaiNews = [
       "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
     },
     "quoteImg": "https://news.walkerplus.com/article/1308591/15691804_615.jpg"
+  },
+  {
+    "id": "rss-a13753d7-a13753d7",
+    "date": "2026.12.07",
+    "category": "スイーツ・グルメ",
+    "area": "全国・東京",
+    "thumb": "p4",
+    "title": "ミスタードーナツに夏季限定の「マンゴーラッシー」と「マサラチャイ 豆乳ホイップ」 - ウォーカープラス",
+    "summary": "ウォーカープラスが2026.12.07に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「ミスタードーナツに夏季限定の「マンゴーラッシー」と「マサラチャイ 豆乳ホイップ」」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nウォーカープラスより2026.12.07付で公開された「ミスタードーナツに夏季限定の「マンゴーラッシー」と「マサラチャイ 豆乳ホイップ」」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：ウォーカープラス\n・公開日：2026.12.07\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiVEFVX3lxTE5iczVRb1Vad3lLemMtb0RoMDdmMlo5TW5Xa0NBZzhqYVFPb2lWRnVhcmZuLTQ1VkhaZWZVeTVIVTNSUk1ZZk1yb3c4elBXNTBVZUhGVdIBWkFVX3lxTFBaUW5QQUZMNS1oTk9OY0I3dXhoU2h2OE9MVURTSFFmc2FteHRIZUozRlRfd2NJLVlDUWFCblgwY3NESnlfd1I1d3dyOGVtckxzcVlNOFVtZmZ6Zw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iczVRb1Vad3lLemMtb0RoMDdmMlo5TW5Xa0NBZzhqYVFPb2lWRnVhcmZuLTQ1VkhaZWZVeTVIVTNSUk1ZZk1yb3c4elBXNTBVZUhGVdIBWkFVX3lxTFBaUW5QQUZMNS1oTk9OY0I3dXhoU2h2OE9MVURTSFFmc2FteHRIZUozRlRfd2NJLVlDUWFCblgwY3NESnlfd1I1d3dyOGVtckxzcVlNOFVtZmZ6Zw?oc=5",
+    "source": "ウォーカープラス（Google News RSS）",
+    "affiliate": {
+      "id": "spice_set",
+      "title": "神戸スパイス チャイ用ホールスパイス＆マサラ スターターセット",
+      "desc": "グリーンカルダモン・シナモン・クローブなど、専門店の香りを自宅の鍋で再現するための基本スパイスセット。",
+      "img": "https://tshop.r10s.jp/kobe-spice/cabinet/05573078/imgrc0080367048.jpg?fitin=500:500",
+      "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
+      "amazon": "https://www.amazon.co.jp/s?k=%E7%A5%9E%E6%88%B8%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88",
+      "rakuten": "https://item.rakuten.co.jp/kobe-spice/10004836/"
+    }
   },
   {
     "id": "rss-12-12-t-538c5825",
@@ -211,6 +253,48 @@ window.chaiNews = [
       "cite": "画像引用：Amazon.co.jp 商品ページ",
       "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
       "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
+    }
+  },
+  {
+    "id": "rss-11-13-2-6a41ab78",
+    "date": "2026.11.13",
+    "category": "スイーツ・グルメ",
+    "area": "全国・東京",
+    "thumb": "p2",
+    "title": "【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ - えん食べ [グルメニュース]",
+    "summary": "えん食べ [グルメニュース]が2026.11.13に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nえん食べ [グルメニュース]より2026.11.13付で公開された「【11月13日発売】スターバックス「ポテト スープチーノ」・エクセルシオール カフェ「オレンジショコラマサラチャイティー」・プロント「ホリデースターラテ」2種 冬のカフェドリンクまとめ」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：えん食べ [グルメニュース]\n・公開日：2026.11.13\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQVEMxZGphbGk3WnA4cXJ3M1IyV2RfWlduYk9lNU9KbmRvb0VUc0lxX2J3ZHpadmc3VkdSSHpPcWNndDFnVjJVUFBUaXVRQjdGQTJjV3JDSTFicVluQ2NyU193ZFIwWHR5ZU9sa0lnWWNPRG4wWGU4MFQ2cmRTU1kza3dvZ3NJcy1rWmlDRHQxNmtXYXhxdnl1MTd3UTF0V3EtYUVIeTJiV0ZrOFcwTmJnZV9PcDJvUEswRTh0czBQZlFSMW9pU2RMaHd30gHPAUFVX3lxTE9vUDN3MkdzOWRmQWxWSllEb3dhUTBRQkVUUEV1UXdUSk5uTzFuYnlvWjBJNk9KXzVla3JIR1dpRUQxVE5TamNua0dxcFhJa2d4MEdHSFpib2ZjVDhMQkFvV0M0M29raEllQlJ3Q1Mtc19MUnBINnJ6anRaUFdwdGZTU1V1OWRhZUNxS2dvRDFUdWpvaXoyVWVZc0hTUDdiczRnWWpvQVJVY0lZT3V5bEdmdVpBRmNUTGpBV0pyOTNqekQtLVF3R2JmSWJaNWZYZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEMxZGphbGk3WnA4cXJ3M1IyV2RfWlduYk9lNU9KbmRvb0VUc0lxX2J3ZHpadmc3VkdSSHpPcWNndDFnVjJVUFBUaXVRQjdGQTJjV3JDSTFicVluQ2NyU193ZFIwWHR5ZU9sa0lnWWNPRG4wWGU4MFQ2cmRTU1kza3dvZ3NJcy1rWmlDRHQxNmtXYXhxdnl1MTd3UTF0V3EtYUVIeTJiV0ZrOFcwTmJnZV9PcDJvUEswRTh0czBQZlFSMW9pU2RMaHd30gHPAUFVX3lxTE9vUDN3MkdzOWRmQWxWSllEb3dhUTBRQkVUUEV1UXdUSk5uTzFuYnlvWjBJNk9KXzVla3JIR1dpRUQxVE5TamNua0dxcFhJa2d4MEdHSFpib2ZjVDhMQkFvV0M0M29raEllQlJ3Q1Mtc19MUnBINnJ6anRaUFdwdGZTU1V1OWRhZUNxS2dvRDFUdWpvaXoyVWVZc0hTUDdiczRnWWpvQVJVY0lZT3V5bEdmdVpBRmNUTGpBV0pyOTNqekQtLVF3R2JmSWJaNWZYZw?oc=5",
+    "source": "えん食べ [グルメニュース]（Google News RSS）",
+    "affiliate": {
+      "id": "chai_syrup",
+      "title": "イトク食品 クラフトジンジャーチャイ 濃縮シロップ 200ml",
+      "desc": "牛乳やオーツミルクで割るだけで、ホットもアイスも30秒で完成する国産生姜＆スパイスのクラフトチャイベース。",
+      "img": "https://m.media-amazon.com/images/I/61EGnf9uvjL._AC_SL1500_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
+      "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
+    }
+  },
+  {
+    "id": "rss-11-19-6b39e8c5",
+    "date": "2026.11.07",
+    "category": "スイーツ・グルメ",
+    "area": "全国・東京",
+    "thumb": "p4",
+    "title": "『エクセルシオール カフェ』から冬限定「オレンジショコラマサラチャイティー」が登場！新作ガトーショコラも11月19日発売 - ｄメニューニュース",
+    "summary": "ｄメニューニュースが2026.11.07に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「『エクセルシオール カフェ』から冬限定「オレンジショコラマサラチャイティー」が登場！新作ガトーショコラも11月19日発売」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nｄメニューニュースより2026.11.07付で公開された「『エクセルシオール カフェ』から冬限定「オレンジショコラマサラチャイティー」が登場！新作ガトーショコラも11月19日発売」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：ｄメニューニュース\n・公開日：2026.11.07\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMickFVX3lxTFBCTHVzTEdXbEM3N2RCamlxOWp0bmFwNzlvZnFLcmt2aGFMUEREMXA2Umktd3lXeDlLR2pjVnVtZFgzZF9lOXdieHVMYV9NZmd0aDRMVy1rWWstcGVpcFlaUXhmdkpSWDNMQ3d1Z04tc253d9IBd0FVX3lxTFA1X1E3LUdEb1JIbVhjbFFYTmhPc3lIQ3ZCZjhZZTJoemRuQjhBaGpjZi1wV0gzcEFwZHg1Yk1kcENabVl4ZXVweThfMjhCWVc3X0RqQVc1b2txR0dnd0h3ZnlUS2RHYzdBeWlxcmRjZkhya21TQm5N?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTHVzTEdXbEM3N2RCamlxOWp0bmFwNzlvZnFLcmt2aGFMUEREMXA2Umktd3lXeDlLR2pjVnVtZFgzZF9lOXdieHVMYV9NZmd0aDRMVy1rWWstcGVpcFlaUXhmdkpSWDNMQ3d1Z04tc253d9IBd0FVX3lxTFA1X1E3LUdEb1JIbVhjbFFYTmhPc3lIQ3ZCZjhZZTJoemRuQjhBaGpjZi1wV0gzcEFwZHg1Yk1kcENabVl4ZXVweThfMjhCWVc3X0RqQVc1b2txR0dnd0h3ZnlUS2RHYzdBeWlxcmRjZkhya21TQm5N?oc=5",
+    "source": "ｄメニューニュース（Google News RSS）",
+    "affiliate": {
+      "id": "spice_set",
+      "title": "神戸スパイス チャイ用ホールスパイス＆マサラ スターターセット",
+      "desc": "グリーンカルダモン・シナモン・クローブなど、専門店の香りを自宅の鍋で再現するための基本スパイスセット。",
+      "img": "https://tshop.r10s.jp/kobe-spice/cabinet/05573078/imgrc0080367048.jpg?fitin=500:500",
+      "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
+      "amazon": "https://www.amazon.co.jp/s?k=%E7%A5%9E%E6%88%B8%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88",
+      "rakuten": "https://item.rakuten.co.jp/kobe-spice/10004836/"
     }
   },
   {
@@ -387,6 +471,27 @@ window.chaiNews = [
     "quoteImg": "https://www.ama-dan.com/admin/wp-content/uploads/2026/10/godiva-creme-brulee5.jpg"
   },
   {
+    "id": "rss-tully-s-tea-10-5-8a9b7c79",
+    "date": "2026.09.17",
+    "category": "スイーツ・グルメ",
+    "area": "全国・東京",
+    "thumb": "p3",
+    "title": "「TULLY’S &TEA スパイスチャイ」(期間限定)「同 カフェインレス アールグレイ＆ラベンダー」を、10月5日（月）に新発売 - Digital PR Platform",
+    "summary": "Digital PR Platformが2026.09.17に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「「TULLY’S &TEA スパイスチャイ」(期間限定)「同 カフェインレス アールグレイ＆ラベンダー」を、10月5日（月）に新発売」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nDigital PR Platformより2026.09.17付で公開された「「TULLY’S &TEA スパイスチャイ」(期間限定)「同 カフェインレス アールグレイ＆ラベンダー」を、10月5日（月）に新発売」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：Digital PR Platform\n・公開日：2026.09.17\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiQ0FVX3lxTE4tRXdiVjZ1anVMNVk4MVBHem0zVEtyMWVWX3NVUHpJNDYyZXhIM1lPRUVZM3RwdUpXQmppcGZnYUtzeG8?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4tRXdiVjZ1anVMNVk4MVBHem0zVEtyMWVWX3NVUHpJNDYyZXhIM1lPRUVZM3RwdUpXQmppcGZnYUtzeG8?oc=5",
+    "source": "Digital PR Platform（Google News RSS）",
+    "affiliate": {
+      "id": "tullys_itoen",
+      "title": "伊藤園 TULLY'S &TEA スパイスチャイ ティーバッグ（8袋入）",
+      "desc": "タリーズ監修の無糖スパイスチャイ。アッサム紅茶にカルダモン等が爽やかに香り、ミルクとレンジで手軽に楽しめます。",
+      "img": "https://m.media-amazon.com/images/I/71v-cFX9wfL._AC_SL1500_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B0HJQ7Q44C",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E4%BC%8A%E8%97%A4%E5%9C%92+%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%BA+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E3%83%81%E3%83%A3%E3%82%A4/"
+    }
+  },
+  {
     "id": "world-tea-culture-2026",
     "date": "2026.09",
     "category": "イベント",
@@ -553,6 +658,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-tynk-8b45ba14",
+    "date": "2026.07.04",
+    "category": "新店舗",
+    "area": "全国・東京",
+    "thumb": "kuramae-nb",
+    "title": "五感を満たす「余白」の時間♡日本橋兜町にクラフトハーブティー＆チャイ専門店「TYNK」オープン - カワコレメディア",
+    "summary": "カワコレメディアが2026.07.04に公開した「新店舗」カテゴリのチャイ関連トピックです。記事では「五感を満たす「余白」の時間♡日本橋兜町にクラフトハーブティー＆チャイ専門店「TYNK」オープン」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nカワコレメディアより2026.07.04付で公開された「五感を満たす「余白」の時間♡日本橋兜町にクラフトハーブティー＆チャイ専門店「TYNK」オープン」に関するニュースです（カテゴリ：新店舗）。\n\n【掲載情報】\n・配信元：カワコレメディア\n・公開日：2026.07.04\n・カテゴリ：新店舗\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiUkFVX3lxTE41VTRiVF9SNi1pcE16bUZWSWcwd25rYlNGaTVnVGV1UmFWR3ZZLUNJUmhSc2RqdkRyOTFmWnVocFBSMmMtMy15cFlXM09fODUydGc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41VTRiVF9SNi1pcE16bUZWSWcwd25rYlNGaTVnVGV1UmFWR3ZZLUNJUmhSc2RqdkRyOTFmWnVocFBSMmMtMy15cFlXM09fODUydGc?oc=5",
+    "source": "カワコレメディア（Google News RSS）",
+    "affiliate": {
+      "id": "decaf_rooibos",
+      "title": "SONNENTOR（ゾネントア）オーガニック ルイボスチャイ 18袋",
+      "desc": "有機ルイボスにシナモン・カルダモン・クローブ等をブレンド。夜のリラックスタイムにも安心なノンカフェインチャイ。",
+      "img": "https://m.media-amazon.com/images/I/61Mg+7+hKJL._AC_SL1001_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B0FNR4TPJP",
+      "rakuten": "https://item.rakuten.co.jp/your-sales-shop/2b96nqrd88/"
+    }
+  },
+  {
     "id": "rss-neeli-titri-genic-kobe-8efa1d13",
     "date": "2026.07.02",
     "category": "新店舗",
@@ -571,6 +697,27 @@ window.chaiNews = [
       "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
       "amazon": "https://www.amazon.co.jp/dp/B0967ZLVYK",
       "rakuten": "https://item.rakuten.co.jp/kobe-spice/10001366/"
+    }
+  },
+  {
+    "id": "rss-074d6940-074d6940",
+    "date": "2026.07.02",
+    "category": "新店舗",
+    "area": "全国・東京",
+    "thumb": "kuramae-nb",
+    "title": "クラフトハーブティー＆チャイ専門店「ティンク」初の実店舗が日本橋にオープン｜レッツエンジョイ東京 - レッツエンジョイ東京",
+    "summary": "レッツエンジョイ東京が2026.07.02に公開した「新店舗」カテゴリのチャイ関連トピックです。記事では「クラフトハーブティー＆チャイ専門店「ティンク」初の実店舗が日本橋にオープン｜レッツエンジョイ東京」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nレッツエンジョイ東京より2026.07.02付で公開された「クラフトハーブティー＆チャイ専門店「ティンク」初の実店舗が日本橋にオープン｜レッツエンジョイ東京」に関するニュースです（カテゴリ：新店舗）。\n\n【掲載情報】\n・配信元：レッツエンジョイ東京\n・公開日：2026.07.02\n・カテゴリ：新店舗\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiT0FVX3lxTE5vaVdZcWtjbDc2RUk4Y2lmVzBPalpnanRjMjZJa0pxVWJTNTNwRHA0ci1UaXU0NjlVdVdldjlvWmcwSElNZi1aWFBHLS1oMnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vaVdZcWtjbDc2RUk4Y2lmVzBPalpnanRjMjZJa0pxVWJTNTNwRHA0ci1UaXU0NjlVdVdldjlvWmcwSElNZi1aWFBHLS1oMnc?oc=5",
+    "source": "レッツエンジョイ東京（Google News RSS）",
+    "affiliate": {
+      "id": "decaf_rooibos",
+      "title": "SONNENTOR（ゾネントア）オーガニック ルイボスチャイ 18袋",
+      "desc": "有機ルイボスにシナモン・カルダモン・クローブ等をブレンド。夜のリラックスタイムにも安心なノンカフェインチャイ。",
+      "img": "https://m.media-amazon.com/images/I/61Mg+7+hKJL._AC_SL1001_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B0FNR4TPJP",
+      "rakuten": "https://item.rakuten.co.jp/your-sales-shop/2b96nqrd88/"
     }
   },
   {
@@ -803,6 +950,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-bab16e8c-bab16e8c",
+    "date": "2023.11.15",
+    "category": "おうちチャイ",
+    "area": "全国・東京",
+    "thumb": "p2",
+    "title": "【気になるカルディ】牛乳で割る「マサラチャイベース」と「クラフトチャイ」ってどう違うの…？ 比べてみたら味が全然違った！ - ロケットニュース24",
+    "summary": "ロケットニュース24が2023.11.15に公開した「おうちチャイ」カテゴリのチャイ関連トピックです。記事では「【気になるカルディ】牛乳で割る「マサラチャイベース」と「クラフトチャイ」ってどう違うの…？ 比べてみたら味が全然違った！」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nロケットニュース24より2023.11.15付で公開された「【気になるカルディ】牛乳で割る「マサラチャイベース」と「クラフトチャイ」ってどう違うの…？ 比べてみたら味が全然違った！」に関するニュースです（カテゴリ：おうちチャイ）。\n\n【掲載情報】\n・配信元：ロケットニュース24\n・公開日：2023.11.15\n・カテゴリ：おうちチャイ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiV0FVX3lxTE1sanN1Y0lSS0xFU08zVy1aeVRneHNNa0E0dzlIdHRDdG9LZlV4bTNVNjJmVU5LUzNsLXdCb0xrUW9pa3VOZ0ZCejcwbnoxMEd2X092alAwONIBXEFVX3lxTFBzVkJnQ2w3RTlDRU5jcnNiUTFFZk4xM0Vja3g1d1Y3ZDJDX3VhTUhsckdkUG1UTDk1R1ZDVUlKSGk3UHpVdU5QT2tPaGtuakUwWTkyeHAtSWtQdC03?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sanN1Y0lSS0xFU08zVy1aeVRneHNNa0E0dzlIdHRDdG9LZlV4bTNVNjJmVU5LUzNsLXdCb0xrUW9pa3VOZ0ZCejcwbnoxMEd2X092alAwONIBXEFVX3lxTFBzVkJnQ2w3RTlDRU5jcnNiUTFFZk4xM0Vja3g1d1Y3ZDJDX3VhTUhsckdkUG1UTDk1R1ZDVUlKSGk3UHpVdU5QT2tPaGtuakUwWTkyeHAtSWtQdC03?oc=5",
+    "source": "ロケットニュース24（Google News RSS）",
+    "affiliate": {
+      "id": "chai_syrup",
+      "title": "イトク食品 クラフトジンジャーチャイ 濃縮シロップ 200ml",
+      "desc": "牛乳やオーツミルクで割るだけで、ホットもアイスも30秒で完成する国産生姜＆スパイスのクラフトチャイベース。",
+      "img": "https://m.media-amazon.com/images/I/61EGnf9uvjL._AC_SL1500_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
+      "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
+    }
+  },
+  {
     "id": "rss-9-9ed9bafd",
     "date": "2023.09.28",
     "category": "新店舗",
@@ -866,3 +1034,4 @@ window.chaiNews = [
     }
   }
 ];
+window.chaiMeta = {"updatedAt": "2026.12.15 16:25 JST", "totalNews": 49};
