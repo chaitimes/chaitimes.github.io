@@ -866,6 +866,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-2025-1d4d5904",
+    "date": "2025.11.26",
+    "category": "おうちチャイ",
+    "area": "全国・東京",
+    "thumb": "p2",
+    "title": "【2025年冬】チャイ新商品まとめ「リプトン チャイティーラテ」「エクセルシオール カフェ アップルマサラチャイティー」など - えん食べ [グルメニュース]",
+    "summary": "えん食べ [グルメニュース]が2025.11.26に公開した「おうちチャイ」カテゴリのチャイ関連トピックです。記事では「【2025年冬】チャイ新商品まとめ「リプトン チャイティーラテ」「エクセルシオール カフェ アップルマサラチャイティー」など」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nえん食べ [グルメニュース]より2025.11.26付で公開された「【2025年冬】チャイ新商品まとめ「リプトン チャイティーラテ」「エクセルシオール カフェ アップルマサラチャイティー」など」に関するニュースです（カテゴリ：おうちチャイ）。\n\n【掲載情報】\n・配信元：えん食べ [グルメニュース]\n・公開日：2025.11.26\n・カテゴリ：おうちチャイ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiYkFVX3lxTE1obVpOOUlQTEJ6R0g4TVU1RkN5UWs1QzRtV1I5SEtvVk15b1pNTDBOT1lMMnVOS3FIdHN1X3hsTVpleTY5WkY2Tk9zQjBWeURnUHZlN1VOdk0yTzBXOHpKQk5n0gFnQVVfeXFMTnBEVUxpR0hZc1VRclpYMGU5SEV4cXJReHVFYW9jQWl0bFdpR3FYd3RSRUpLU3RmZFF2X1lETTZ6RUJHY2xvQld0NGNfMmlPakxyV1gwcmZubExEOTVWSmV5V1NNdWEwYw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1obVpOOUlQTEJ6R0g4TVU1RkN5UWs1QzRtV1I5SEtvVk15b1pNTDBOT1lMMnVOS3FIdHN1X3hsTVpleTY5WkY2Tk9zQjBWeURnUHZlN1VOdk0yTzBXOHpKQk5n0gFnQVVfeXFMTnBEVUxpR0hZc1VRclpYMGU5SEV4cXJReHVFYW9jQWl0bFdpR3FYd3RSRUpLU3RmZFF2X1lETTZ6RUJHY2xvQld0NGNfMmlPakxyV1gwcmZubExEOTVWSmV5V1NNdWEwYw?oc=5",
+    "source": "えん食べ [グルメニュース]（Google News RSS）",
+    "affiliate": {
+      "id": "chai_syrup",
+      "title": "イトク食品 クラフトジンジャーチャイ 濃縮シロップ 200ml",
+      "desc": "牛乳やオーツミルクで割るだけで、ホットもアイスも30秒で完成する国産生姜＆スパイスのクラフトチャイベース。",
+      "img": "https://m.media-amazon.com/images/I/61EGnf9uvjL._AC_SL1500_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
+      "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
+    }
+  },
+  {
     "id": "rss-0e9d842e-0e9d842e",
     "date": "2025.09.03",
     "category": "おうちチャイ",
@@ -1013,4 +1034,4 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.16 07:01 JST", "totalNews": 48};
+window.chaiMeta = {"updatedAt": "2026.12.16 18:45 JST", "totalNews": 49};

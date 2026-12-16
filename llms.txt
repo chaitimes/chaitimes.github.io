@@ -6,7 +6,7 @@
 - Website: https://chaitimes.github.io/
 - Official X: https://x.com/chaitimes_jp
 - Sitemap: https://chaitimes.github.io/sitemap.xml
-- ニュースアーカイブ（41件）: https://chaitimes.github.io/news/index.html
+- ニュースアーカイブ（49件）: https://chaitimes.github.io/news/index.html
 - 全国のチャイ専門店一覧（33店舗）: https://chaitimes.github.io/area/index.html
 - 主要駅別ガイド: https://chaitimes.github.io/station/index.html
 
