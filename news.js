@@ -950,6 +950,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-bab16e8c-bab16e8c",
+    "date": "2023.11.15",
+    "category": "おうちチャイ",
+    "area": "全国・東京",
+    "thumb": "p2",
+    "title": "【気になるカルディ】牛乳で割る「マサラチャイベース」と「クラフトチャイ」ってどう違うの…？ 比べてみたら味が全然違った！ - ロケットニュース24",
+    "summary": "ロケットニュース24が2023.11.15に公開した「おうちチャイ」カテゴリのチャイ関連トピックです。記事では「【気になるカルディ】牛乳で割る「マサラチャイベース」と「クラフトチャイ」ってどう違うの…？ 比べてみたら味が全然違った！」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nロケットニュース24より2023.11.15付で公開された「【気になるカルディ】牛乳で割る「マサラチャイベース」と「クラフトチャイ」ってどう違うの…？ 比べてみたら味が全然違った！」に関するニュースです（カテゴリ：おうちチャイ）。\n\n【掲載情報】\n・配信元：ロケットニュース24\n・公開日：2023.11.15\n・カテゴリ：おうちチャイ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiV0FVX3lxTE1sanN1Y0lSS0xFU08zVy1aeVRneHNNa0E0dzlIdHRDdG9LZlV4bTNVNjJmVU5LUzNsLXdCb0xrUW9pa3VOZ0ZCejcwbnoxMEd2X092alAwONIBXEFVX3lxTFBzVkJnQ2w3RTlDRU5jcnNiUTFFZk4xM0Vja3g1d1Y3ZDJDX3VhTUhsckdkUG1UTDk1R1ZDVUlKSGk3UHpVdU5QT2tPaGtuakUwWTkyeHAtSWtQdC03?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sanN1Y0lSS0xFU08zVy1aeVRneHNNa0E0dzlIdHRDdG9LZlV4bTNVNjJmVU5LUzNsLXdCb0xrUW9pa3VOZ0ZCejcwbnoxMEd2X092alAwONIBXEFVX3lxTFBzVkJnQ2w3RTlDRU5jcnNiUTFFZk4xM0Vja3g1d1Y3ZDJDX3VhTUhsckdkUG1UTDk1R1ZDVUlKSGk3UHpVdU5QT2tPaGtuakUwWTkyeHAtSWtQdC03?oc=5",
+    "source": "ロケットニュース24（Google News RSS）",
+    "affiliate": {
+      "id": "chai_syrup",
+      "title": "イトク食品 クラフトジンジャーチャイ 濃縮シロップ 200ml",
+      "desc": "牛乳やオーツミルクで割るだけで、ホットもアイスも30秒で完成する国産生姜＆スパイスのクラフトチャイベース。",
+      "img": "https://m.media-amazon.com/images/I/61EGnf9uvjL._AC_SL1500_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
+      "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
+    }
+  },
+  {
     "id": "rss-9-9ed9bafd",
     "date": "2023.09.28",
     "category": "新店舗",
@@ -1034,4 +1055,4 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.16 18:45 JST", "totalNews": 49};
+window.chaiMeta = {"updatedAt": "2026.12.17 11:07 JST", "totalNews": 50};
