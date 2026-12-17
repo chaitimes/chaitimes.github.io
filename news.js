@@ -20,6 +20,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-4-8-12-4-hot-503fda3e",
+    "date": "2026.12.16",
+    "category": "スイーツ・グルメ",
+    "area": "全国・東京",
+    "thumb": "p4",
+    "title": "画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー” - ウォーカープラス",
+    "summary": "ウォーカープラスが2026.12.16に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nウォーカープラスより2026.12.16付で公開された「画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：ウォーカープラス\n・公開日：2026.12.16\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMibkFVX3lxTE1XVU01c2dEaUJ1YWZHUlJleE9IbmlYVHkwempnRV91dmhMb3luZGprMjNIMUZ1b1JORm80Y0QyWXZId1lBTlBQaEU4Y2RhUld6SkhKOVVqVzg3ZEVOYS1OR0RDWHZ4R0FHclVaSWJ3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XVU01c2dEaUJ1YWZHUlJleE9IbmlYVHkwempnRV91dmhMb3luZGprMjNIMUZ1b1JORm80Y0QyWXZId1lBTlBQaEU4Y2RhUld6SkhKOVVqVzg3ZEVOYS1OR0RDWHZ4R0FHclVaSWJ3?oc=5",
+    "source": "ウォーカープラス（Google News RSS）",
+    "affiliate": {
+      "id": "prana_chai",
+      "title": "PRANA CHAI（プラナチャイ）オリジナルブレンド 250g",
+      "desc": "メルボルン発の100%セイロン紅茶とホールスパイス、蜂蜜を絡めた人気スティッキーチャイ。全国のカフェでも採用。",
+      "img": "https://tshop.r10s.jp/goodplants/cabinet/13886937/chai250_1.jpg?fitin=500:500",
+      "cite": "画像引用：PRANA CHAI 正規取扱店（楽天市場公式商品画像）",
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%A9%E3%83%8A%E3%83%81%E3%83%A3%E3%82%A4+250g",
+      "rakuten": "https://item.rakuten.co.jp/goodplants/prc250/"
+    }
+  },
+  {
     "id": "rss-1-5-0-7-4ad9c713",
     "date": "2026.12.12",
     "category": "スイーツ・グルメ",
@@ -127,6 +148,27 @@ window.chaiNews = [
       "rakuten": "https://item.rakuten.co.jp/kobe-spice/10004836/"
     },
     "quoteImg": "https://www.fashion-press.net/img/news/152135/Pts.jpg"
+  },
+  {
+    "id": "rss-11-19-ebffec6c",
+    "date": "2026.12.03",
+    "category": "スイーツ・グルメ",
+    "area": "全国・東京",
+    "thumb": "p4",
+    "title": "エクセルシオール カフェ「オレンジショコラマサラチャイティー」11月19日発売 - えん食べ [グルメニュース]",
+    "summary": "えん食べ [グルメニュース]が2026.12.03に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「エクセルシオール カフェ「オレンジショコラマサラチャイティー」11月19日発売」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nえん食べ [グルメニュース]より2026.12.03付で公開された「エクセルシオール カフェ「オレンジショコラマサラチャイティー」11月19日発売」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：えん食べ [グルメニュース]\n・公開日：2026.12.03\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiWEFVX3lxTE1QZHQtY0VYUTlqTkNZdzJEbGhORk9ab1c0bzZ4WFdXU3VtbmdUeDNNcE1JTXJLdFdJRGI1N1h6Y0RSdngxUHhSMExNQUxrZ1BteWE4amp3UU8?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QZHQtY0VYUTlqTkNZdzJEbGhORk9ab1c0bzZ4WFdXU3VtbmdUeDNNcE1JTXJLdFdJRGI1N1h6Y0RSdngxUHhSMExNQUxrZ1BteWE4amp3UU8?oc=5",
+    "source": "えん食べ [グルメニュース]（Google News RSS）",
+    "affiliate": {
+      "id": "spice_set",
+      "title": "神戸スパイス チャイ用ホールスパイス＆マサラ スターターセット",
+      "desc": "グリーンカルダモン・シナモン・クローブなど、専門店の香りを自宅の鍋で再現するための基本スパイスセット。",
+      "img": "https://tshop.r10s.jp/kobe-spice/cabinet/05573078/imgrc0080367048.jpg?fitin=500:500",
+      "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
+      "amazon": "https://www.amazon.co.jp/s?k=%E7%A5%9E%E6%88%B8%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%83%81%E3%83%A3%E3%82%A4+%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9+%E3%82%BB%E3%83%83%E3%83%88",
+      "rakuten": "https://item.rakuten.co.jp/kobe-spice/10004836/"
+    }
   },
   {
     "id": "muji-chai-chocolat-2026",
@@ -863,27 +905,6 @@ window.chaiNews = [
       "cite": "画像引用：Amazon.co.jp 商品ページ",
       "amazon": "https://www.amazon.co.jp/dp/B0895YNC9X",
       "rakuten": "https://item.rakuten.co.jp/kumorizora/388548/"
-    }
-  },
-  {
-    "id": "rss-2025-1d4d5904",
-    "date": "2025.11.26",
-    "category": "おうちチャイ",
-    "area": "全国・東京",
-    "thumb": "p2",
-    "title": "【2025年冬】チャイ新商品まとめ「リプトン チャイティーラテ」「エクセルシオール カフェ アップルマサラチャイティー」など - えん食べ [グルメニュース]",
-    "summary": "えん食べ [グルメニュース]が2025.11.26に公開した「おうちチャイ」カテゴリのチャイ関連トピックです。記事では「【2025年冬】チャイ新商品まとめ「リプトン チャイティーラテ」「エクセルシオール カフェ アップルマサラチャイティー」など」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
-    "body": "【記事要点】\nえん食べ [グルメニュース]より2025.11.26付で公開された「【2025年冬】チャイ新商品まとめ「リプトン チャイティーラテ」「エクセルシオール カフェ アップルマサラチャイティー」など」に関するニュースです（カテゴリ：おうちチャイ）。\n\n【掲載情報】\n・配信元：えん食べ [グルメニュース]\n・公開日：2025.11.26\n・カテゴリ：おうちチャイ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiYkFVX3lxTE1obVpOOUlQTEJ6R0g4TVU1RkN5UWs1QzRtV1I5SEtvVk15b1pNTDBOT1lMMnVOS3FIdHN1X3hsTVpleTY5WkY2Tk9zQjBWeURnUHZlN1VOdk0yTzBXOHpKQk5n0gFnQVVfeXFMTnBEVUxpR0hZc1VRclpYMGU5SEV4cXJReHVFYW9jQWl0bFdpR3FYd3RSRUpLU3RmZFF2X1lETTZ6RUJHY2xvQld0NGNfMmlPakxyV1gwcmZubExEOTVWSmV5V1NNdWEwYw?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1obVpOOUlQTEJ6R0g4TVU1RkN5UWs1QzRtV1I5SEtvVk15b1pNTDBOT1lMMnVOS3FIdHN1X3hsTVpleTY5WkY2Tk9zQjBWeURnUHZlN1VOdk0yTzBXOHpKQk5n0gFnQVVfeXFMTnBEVUxpR0hZc1VRclpYMGU5SEV4cXJReHVFYW9jQWl0bFdpR3FYd3RSRUpLU3RmZFF2X1lETTZ6RUJHY2xvQld0NGNfMmlPakxyV1gwcmZubExEOTVWSmV5V1NNdWEwYw?oc=5",
-    "source": "えん食べ [グルメニュース]（Google News RSS）",
-    "affiliate": {
-      "id": "chai_syrup",
-      "title": "イトク食品 クラフトジンジャーチャイ 濃縮シロップ 200ml",
-      "desc": "牛乳やオーツミルクで割るだけで、ホットもアイスも30秒で完成する国産生姜＆スパイスのクラフトチャイベース。",
-      "img": "https://m.media-amazon.com/images/I/61EGnf9uvjL._AC_SL1500_.jpg",
-      "cite": "画像引用：Amazon.co.jp 商品ページ",
-      "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
-      "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
     }
   },
   {
