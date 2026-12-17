@@ -1260,7 +1260,7 @@ def generate_news_pages(
 </article>
 """
         iso_date = re.sub(r"[^0-9-]", "-", date_str)
-        if not re.match(r"^\d{4}-\d{2}-\d{2}$", iso_date):
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", iso_date) or iso_date > today:
             iso_date = today
 
         ld = {
@@ -1443,7 +1443,6 @@ def generate_all(site_url: str = "https://chaitimes.github.io") -> List[Tuple[st
 
     urls: List[Tuple[str, str, str, str]] = [
         (f"{site_url}/", today, "daily", "1.0"),
-        (f"{site_url}/index.html", today, "daily", "0.9"),
     ]
     urls.extend(generate_guide_pages(site_url, today))
     urls.extend(generate_area_pages(site_url, shops, today))

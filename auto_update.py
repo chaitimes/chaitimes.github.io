@@ -134,7 +134,6 @@ def build_sitemap_xml(
     if entries is None:
         entries = [
             (f"{site_url}/", today, "daily", "1.0"),
-            (f"{site_url}/index.html", today, "daily", "0.9"),
         ]
     for loc, lastmod, changefreq, priority in entries:
         url_el = ET.SubElement(urlset, f"{{{ns}}}url")
