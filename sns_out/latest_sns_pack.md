@@ -1,5 +1,5 @@
 # CHAI TIMES SNS発信パック
-生成日時：2026.12.17 11:07 JST
+生成日時：2026.12.18 10:18 JST
 
 ---
 
@@ -16,10 +16,10 @@ https://chaitimes.github.io/#news/milk-tea-service-harajuku-2026
 
 ### パターンB：全国のお店紹介
 ```text
-【全国のチャイのお店】THE AU（ジ オウ）（福岡県・福岡県）
-福岡県福岡市南区にあるチャイ専門カフェ。ネパール産スパイスを使った複数種のチャイを展開している。
+【全国のチャイのお店】Chai Tea Heron（チャイティーヘロン）（福岡県・福岡県）
+福岡県福岡市中央区・大宮エリアにあるチャイ専門店。
 
-https://chaitimes.github.io/#shop-page/theau
+https://chaitimes.github.io/#shop-page/heron
 #チャイ専門店 #チャイ
 ```
 
@@ -37,14 +37,14 @@ https://www.amazon.co.jp/dp/B0967ZLVYK?tag=yangyang0217-22
 ## 2. Instagram フィード・リール用キャプション案
 
 ```text
-☕ 今日のチャイまとめ（2026/12/17）
+☕ 今日のチャイまとめ（2026/12/18）
 
 ① 最新ニュース
 MILK TEA SERVICE 原宿店 オープン予定（外部メディア）
 
 ② 今日のお店ピックアップ
-THE AU（ジ オウ）（福岡県・福岡県）
-福岡県福岡市南区にあるチャイ専門カフェ。ネパール産スパイスを使った複数種のチャイを展開している。
+Chai Tea Heron（チャイティーヘロン）（福岡県・福岡県）
+福岡県福岡市中央区・大宮エリアにあるチャイ専門店。
 
 ③ おうちで楽しむチャイ（PR）
 神戸スパイス アッサムCTC 紅茶 茶葉＆チャイマサラ
