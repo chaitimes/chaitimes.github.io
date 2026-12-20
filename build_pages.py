@@ -14,13 +14,87 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
-from urllib.parse import quote
+from urllib.parse import parse_qsl, quote, urlencode, urlparse, urlunparse
 
 import fetch_news_rss
+
+AMAZON_TAG = os.environ.get("AMAZON_TAG", "yangyang0217-22").strip()
+RAKUTEN_ID = os.environ.get("RAKUTEN_ID", "").strip()
+
+GUIDE_AFF_MAP: Dict[str, List[str]] = {
+    "masala-chai-recipe": ["assam_ctc", "spice_set"],
+    "chai-spices": ["spice_set", "assam_ctc"],
+    "ayurveda-chai-dosha": ["spice_set", "decaf_rooibos"],
+    "commercial-chai-comparison": ["muji_chai", "prana_chai"],
+    "caffeine-free-chai": ["decaf_rooibos", "wakocha_chai"],
+    "chai-tea-bag-ranking": ["tullys_itoen", "assort_chai"],
+    "milk-pan-pot-guide": ["milk_pan", "assam_ctc"],
+    "chai-gift-guide": ["prana_chai", "assort_chai"],
+    "iced-chai-recipe": ["chai_syrup", "assam_ctc"],
+    "soy-oat-milk-chai": ["chai_syrup", "prana_chai"],
+    "home-chai-cost": ["assam_ctc", "muji_chai"],
+    "chai-latte-vs-masala-chai": ["spice_set", "muji_chai"],
+    "spice-tea-benefits": ["decaf_rooibos", "spice_set"],
+    "what-is-chai": ["assam_ctc", "assort_chai"],
+    "tokyo-chai-guide": ["moksha_chai", "prana_chai"],
+    "osaka-kyoto-chai-guide": ["prana_chai", "wakocha_chai"],
+}
+
+
+def build_aff_url(raw_url: str, platform: str = "") -> str:
+    if not raw_url:
+        return ""
+    is_amz = platform == "amazon" or "amazon.co.jp" in raw_url.lower()
+    is_rak = platform == "rakuten" or "rakuten.co.jp" in raw_url.lower()
+    if is_amz and AMAZON_TAG:
+        parsed = urlparse(raw_url)
+        qs = dict(parse_qsl(parsed.query, keep_blank_values=True))
+        qs["tag"] = AMAZON_TAG
+        return urlunparse(parsed._replace(query=urlencode(qs)))
+    if is_rak and RAKUTEN_ID and "hb.afl.rakuten.co.jp" not in raw_url.lower():
+        enc = quote(raw_url, safe="")
+        return f"https://hb.afl.rakuten.co.jp/hgc/{quote(RAKUTEN_ID, safe='')}/?pc={enc}&m={enc}"
+    return raw_url
+
+
+def render_aff_box(aff: Dict[str, Any]) -> str:
+    if not isinstance(aff, dict) or not aff.get("title"):
+        return ""
+    aff_img = str(aff.get("img", "") or "")
+    img_tag = f'<img src="{esc(aff_img)}" alt="{esc(aff.get("title"))}" loading="lazy">' if aff_img else ""
+    desc = str(aff.get("desc", "") or "")
+    desc_tag = f'<p style="font-size:13px;line-height:1.65;margin:4px 0 0;color:#463d35;">{esc(desc)}</p>' if desc else ""
+    cite = str(aff.get("cite", "") or "")
+    cite_tag = f'<div style="font-size:11px;color:#6c6258;margin-top:6px;">{esc(cite)}</div>' if cite else ""
+    amz_url = build_aff_url(str(aff.get("amazon", "") or ""), "amazon")
+    rak_url = build_aff_url(str(aff.get("rakuten", "") or ""), "rakuten")
+    amz = (
+        f'<a class="seo-btn seo-btn-primary" data-aff="amazon" href="{esc(amz_url)}" '
+        f'target="_blank" rel="noopener noreferrer sponsored">Amazonで見る ↗</a>'
+        if amz_url else ""
+    )
+    rak = (
+        f'<a class="seo-btn seo-btn-outline" data-aff="rakuten" href="{esc(rak_url)}" '
+        f'target="_blank" rel="noopener noreferrer sponsored">楽天で見る ↗</a>'
+        if rak_url else ""
+    )
+    return (
+        f'<div class="aff-box">{img_tag}'
+        f'<div class="aff-box-body"><strong>{esc(aff.get("title"))}</strong>{desc_tag}'
+        f'<div class="seo-actions">{amz}{rak}</div>{cite_tag}</div></div>'
+    )
+
+
+def render_aff_section(items: List[Dict[str, Any]], heading: str = "おうちで楽しめる関連チャイアイテム（PR）") -> str:
+    boxes = "".join(render_aff_box(it) for it in items if isinstance(it, dict) and it.get("title"))
+    if not boxes:
+        return ""
+    return f'<section class="seo-card"><h2>{esc(heading)}</h2>{boxes}</section>'
 
 ROOT = Path(__file__).resolve().parent
 SHOPS_JS = ROOT / "shops.js"
@@ -888,7 +962,7 @@ def generate_shop_pages(
       </tbody>
     </table>
   </section>
-
+{f'  {render_aff_section([fetch_news_rss.AFFILIATE_CATALOG[k] for k in (["moksha_chai", "assam_ctc"] if "moksha" in sid.lower() or "モクシャ" in name else ["assam_ctc", "prana_chai"]) if k in fetch_news_rss.AFFILIATE_CATALOG], "おうちでも専門店の味を楽しむ（PR）")}'}
   {f'<section class="seo-card"><h2>{esc(pref)}の他のチャイ専門店</h2><div class="seo-grid">{sib_html}</div></section>' if sib_html else ''}
 </article>
 """
@@ -1123,6 +1197,10 @@ def generate_guide_pages(site_url: str, today: str) -> List[Tuple[str, str, str,
         if faq_ld_entities:
             graph.append({"@type": "FAQPage", "mainEntity": faq_ld_entities})
 
+        guide_aff_keys = GUIDE_AFF_MAP.get(g["slug"], ["assam_ctc", "spice_set"])
+        guide_aff_items = [fetch_news_rss.AFFILIATE_CATALOG[k] for k in guide_aff_keys if k in fetch_news_rss.AFFILIATE_CATALOG]
+        guide_aff_html = render_aff_section(guide_aff_items, "この記事とあわせてチェックしたいチャイアイテム（PR）")
+
         body = f"""
 <article>
   <header class="seo-hero">
@@ -1132,6 +1210,7 @@ def generate_guide_pages(site_url: str, today: str) -> List[Tuple[str, str, str,
     <div class="seo-meta"><span>最終更新：{esc(today)}</span><span>CHAI TIMES編集部</span></div>
   </header>
   {sec_html}
+  {guide_aff_html}
   {faq_html}
 </article>
 """
@@ -1213,24 +1292,7 @@ def generate_news_pages(
         canon = f"{site_url}/news/{nid}.html"
         desc = (summary or body_text)[:140]
 
-        aff_html = ""
-        if isinstance(aff, dict) and aff.get("title"):
-            aff_img = aff.get("img", "")
-            img_tag = f'<img src="{esc(aff_img)}" alt="{esc(aff.get("title"))}" loading="lazy">' if aff_img else ""
-            amz = f'<a class="seo-btn seo-btn-primary" href="{esc(aff["amazon"])}" target="_blank" rel="noopener noreferrer sponsored">Amazonで見る ↗</a>' if aff.get("amazon") else ""
-            rak = f'<a class="seo-btn seo-btn-outline" href="{esc(aff["rakuten"])}" target="_blank" rel="noopener noreferrer sponsored">楽天で見る ↗</a>' if aff.get("rakuten") else ""
-            aff_html = f"""
-<section class="seo-card">
-  <h2>おうちで楽しめる関連チャイアイテム（PR）</h2>
-  <div class="aff-box">
-    {img_tag}
-    <div class="aff-box-body">
-      <strong>{esc(aff.get("title"))}</strong>
-      <div class="seo-actions">{amz}{rak}</div>
-    </div>
-  </div>
-</section>
-"""
+        aff_html = render_aff_section([aff], "おうちで楽しめる関連チャイアイテム（PR）") if isinstance(aff, dict) and aff.get("title") else ""
 
         recent_links = "".join(
             f'<a class="seo-mini-card" href="{sanitize_slug(r.get("id", ""))}.html">'

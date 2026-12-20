@@ -1,5 +1,5 @@
 # CHAI TIMES SNS発信パック
-生成日時：2026.12.20 09:37 JST
+生成日時：2026.12.20 13:46 JST
 
 ---
 
@@ -10,7 +10,7 @@
 【今日のチャイニュース】
 MILK TEA SERVICE 原宿店 オープン予定
 
-https://chaitimes.github.io/#news/milk-tea-service-harajuku-2026
+https://chaitimes.github.io/news/milk-tea-service-harajuku-2026.html
 #チャイ #CHAITIMES
 ```
 
@@ -19,7 +19,7 @@ https://chaitimes.github.io/#news/milk-tea-service-harajuku-2026
 【全国のチャイのお店】SMITH TEAMAKER YOKOHAMA（神奈川県・横浜）
 ニュウマン横浜2Fにあるポートランド発スペシャルティ・ティーブランドのカフェ。No.33マサラチャイや横浜店限定のナイトロチャイ等を展開してい…
 
-https://chaitimes.github.io/#shop-page/smithteayokohama
+https://chaitimes.github.io/shops/smithteayokohama.html
 #チャイ専門店 #チャイ
 ```
 
@@ -50,7 +50,7 @@ SMITH TEAMAKER YOKOHAMA（神奈川県・横浜）
 神戸スパイス アッサムCTC 紅茶 茶葉＆チャイマサラ
 濃厚なミルクに負けないインド産アッサムCTC茶葉。鍋で短時間煮出すだけで専門店のようなコクが出せます。
 
-最新ニュースと全国23店舗の詳細はプロフィールのリンク（CHAI TIMES）からチェックできます。
+最新ニュースと全国33店舗の詳細はプロフィールのリンク（CHAI TIMES）からチェックできます。
 https://chaitimes.github.io/
 
 #チャイ #マサラチャイ #チャイ専門店 #おうちチャイ #スパイスチャイ #チャイ好き #CHAITIMES

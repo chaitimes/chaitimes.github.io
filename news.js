@@ -67,7 +67,7 @@ window.chaiNews = [
     "category": "スイーツ・グルメ",
     "area": "全国・東京",
     "thumb": "p4",
-    "title": "画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー” - ウォーカープラス",
+    "title": "エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー” - ウォーカープラス",
     "summary": "ウォーカープラスが2026.12.16に公開した「スイーツ・グルメ」カテゴリのチャイ関連トピックです。記事では「画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
     "body": "【記事要点】\nウォーカープラスより2026.12.16付で公開された「画像4 / 8＞エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」に関するニュースです（カテゴリ：スイーツ・グルメ）。\n\n【掲載情報】\n・配信元：ウォーカープラス\n・公開日：2026.12.16\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMibkFVX3lxTE1XVU01c2dEaUJ1YWZHUlJleE9IbmlYVHkwempnRV91dmhMb3luZGprMjNIMUZ1b1JORm80Y0QyWXZId1lBTlBQaEU4Y2RhUld6SkhKOVVqVzg3ZEVOYS1OR0RDWHZ4R0FHclVaSWJ3?oc=5",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XVU01c2dEaUJ1YWZHUlJleE9IbmlYVHkwempnRV91dmhMb3luZGprMjNIMUZ1b1JORm80Y0QyWXZId1lBTlBQaEU4Y2RhUld6SkhKOVVqVzg3ZEVOYS1OR0RDWHZ4R0FHclVaSWJ3?oc=5",
@@ -127,28 +127,6 @@ window.chaiNews = [
     "quoteImg": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1504229888520079093/origin_1.jpg"
   },
   {
-    "id": "rss-12-4-hot-7c96a205",
-    "date": "2026.12.08",
-    "category": "おうちチャイ",
-    "area": "全国・東京",
-    "thumb": "p4",
-    "title": "エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー” - ウォーカープラス",
-    "summary": "ウォーカープラスが2026.12.08に公開した「おうちチャイ」カテゴリのニュースです。自宅で楽しめるクラフトチャイシロップ・茶葉・レシピや関連メニューの情報です。「エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」に関する最新情報を取り上げています。",
-    "body": "【記事要点】\nウォーカープラスより2026.12.08付で公開された「エクセルシオール カフェに12月4日から新登場！「マサラチャイティー」「蟹とトマトのチーズドリア」など冬に味わいたい“HOTなメニュー”」に関する記事です（カテゴリ：おうちチャイ）。\n自宅で楽しめるクラフトチャイシロップ・茶葉・レシピや関連メニューの情報です。\n\n【掲載情報】\n・配信元：ウォーカープラス\n・公開日：2026.12.08\n・カテゴリ：おうちチャイ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiVkFVX3lxTE40d2JHN3drUXhmMzhLNEQwdU1uUGZLNW85b0xmcUFGZUVVTkZqSUVubG1TWTJuQkRLZEMxWU1aZ2ZRM2RIQjlHVEY1dFhRLW40XzBxV05B0gFbQVVfeXFMT2JfRWRxRy1zR3lQWExjX2EtZFpWbUlVcEl2TUNrOHZudDlRUWJja25QS2xIUThqOVdzRE1ETF9HaU5fdkR1RW1vbDU4ZDJ2LWYzZXpmTTJWS3lzOA?oc=5",
-    "url": "https://www.walkerplus.com/article/1308591/",
-    "source": "ウォーカープラス（Google News RSS）",
-    "affiliate": {
-      "id": "chai_syrup",
-      "title": "イトク食品 クラフトジンジャーチャイ 濃縮シロップ 200ml",
-      "desc": "牛乳やオーツミルクで割るだけで、ホットもアイスも30秒で完成する国産生姜＆スパイスのクラフトチャイベース。",
-      "img": "https://m.media-amazon.com/images/I/61EGnf9uvjL._AC_SL1500_.jpg",
-      "cite": "画像引用：Amazon.co.jp 商品ページ",
-      "amazon": "https://www.amazon.co.jp/dp/B09VYVWWBS",
-      "rakuten": "https://item.rakuten.co.jp/faspc/chaibase/"
-    },
-    "quoteImg": "https://news.walkerplus.com/article/1308591/15691804_615.jpg"
-  },
-  {
     "id": "rss-a13753d7-a13753d7",
     "date": "2026.12.07",
     "category": "スイーツ・グルメ",
@@ -175,7 +153,7 @@ window.chaiNews = [
     "category": "スイーツ・グルメ",
     "area": "全国・東京",
     "thumb": "p4",
-    "title": "写真12/12｜キス トリーツ”パンプキン×チャイ”の限定アイス、かぼちゃ畑着想のTシャツやスウェットも - ファッションプレス",
+    "title": "キス トリーツ”パンプキン×チャイ”の限定アイス、かぼちゃ畑着想のTシャツやスウェットも - ファッションプレス",
     "summary": "ファッションプレスが2026.12.04に公開した「スイーツ・グルメ」カテゴリのニュースです。チャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。「写真12/12｜キス トリーツ”パンプキン×チャイ”の限定アイス、かぼちゃ畑着想のTシャツやスウェットも」に関する最新情報を取り上げています。",
     "body": "【記事要点】\nファッションプレスより2026.12.04付で公開された「写真12/12｜キス トリーツ”パンプキン×チャイ”の限定アイス、かぼちゃ畑着想のTシャツやスウェットも」に関する記事です（カテゴリ：スイーツ・グルメ）。\nチャイ風味のスイーツ・ドリンク・フードなど、グルメ領域の注目トピックです。\n\n【掲載情報】\n・配信元：ファッションプレス\n・公開日：2026.12.04\n・カテゴリ：スイーツ・グルメ\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiaEFVX3lxTFBPOC11NmxNMVpwVmY1Tlh5RTdITUtXQzFBYWxDd3ZjMi14dmZEa2RHZkc4V3R4QWVmZ1JLU0VvXy1Fb29MRm0wV0VDSmk5UXRUR2pScFFZY2o2WnFSQUpIMklIOVVYUm9W?oc=5",
     "url": "https://www.fashion-press.net/news/gallery/152135/2571982",
@@ -1139,4 +1117,4 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.20 09:37 JST", "totalNews": 54};
+window.chaiMeta = {"updatedAt": "2026.12.20 13:46 JST", "totalNews": 53};

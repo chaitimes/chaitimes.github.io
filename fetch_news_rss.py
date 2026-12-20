@@ -244,15 +244,31 @@ def strip_html(raw_html: str) -> str:
     return text
 
 
+MEDIA_PREFIX_RE = re.compile(
+    r"^(?:画像|写真|動画|フォト|図版|スライド)\s*\d+\s*[/／]\s*\d+\s*[>＞｜|：:\-・\s]+",
+)
+
+
+def strip_media_prefix(title: str) -> str:
+    """メディア側の『画像4 / 8＞』『写真12/12｜』等のギャラリー用プレフィックスを除去する。"""
+    t = title.strip()
+    while True:
+        nt = MEDIA_PREFIX_RE.sub("", t).strip()
+        if nt == t:
+            break
+        t = nt
+    return t
+
+
 def split_title_and_source(raw_title: str, source_tag: str = "") -> Tuple[str, str]:
     source = source_tag.strip()
-    clean_title = raw_title.strip()
+    clean_title = strip_media_prefix(raw_title)
     if " - " in clean_title:
         head, tail = clean_title.rsplit(" - ", 1)
         if not source and tail.strip():
             source = tail.strip()
         if head.strip():
-            clean_title = head.strip()
+            clean_title = strip_media_prefix(head)
     return clean_title, (source or "外部メディア")
 
 
@@ -383,7 +399,8 @@ def run(dry_run: bool = False, limit: int = 6, refresh_affiliate: bool = True) -
     enriched_existing = 0
 
     for item in existing_raw:
-        title = str(item.get("title", ""))
+        title = strip_media_prefix(str(item.get("title", "")))
+        item["title"] = title
         summary = str(item.get("summary", ""))
         if is_noise_article(title, summary):
             removed_noise += 1
