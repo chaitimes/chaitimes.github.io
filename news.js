@@ -20,6 +20,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-2026-6-lee-fd706f93",
+    "date": "2026.12.19",
+    "category": "チェーン・メーカー",
+    "area": "全国・東京",
+    "thumb": "p1",
+    "title": "【料理家・榎本美沙さん】チャイや無印良品のチョコ、一期一会の調理道具…目利きが選ぶ2026年ベストバイアイテム6選（LEE） - Yahoo!ニュース",
+    "summary": "Yahoo!ニュースが2026.12.19に公開した「チェーン・メーカー」カテゴリのチャイ関連トピックです。記事では「【料理家・榎本美沙さん】チャイや無印良品のチョコ、一期一会の調理道具…目利きが選ぶ2026年ベストバイアイテム6選（LEE）」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nYahoo!ニュースより2026.12.19付で公開された「【料理家・榎本美沙さん】チャイや無印良品のチョコ、一期一会の調理道具…目利きが選ぶ2026年ベストバイアイテム6選（LEE）」に関するニュースです（カテゴリ：チェーン・メーカー）。\n\n【掲載情報】\n・配信元：Yahoo!ニュース\n・公開日：2026.12.19\n・カテゴリ：チェーン・メーカー\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTE9hZFNvM2puUjZ1a2JTNWpRWDBNUkthUUFILUJ5OWRvQk0zdzZ5U3RxZ1NQR2hUSEFNVHRDdC1ZTjZoaS1yTXhmakpFT3lwRHN2WDBNU2FHVEJuNlFGVEJzNVd3cFhnX3FKbW5UMnA3V1dNV3lhUm1VRGlRU1RZb2c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hZFNvM2puUjZ1a2JTNWpRWDBNUkthUUFILUJ5OWRvQk0zdzZ5U3RxZ1NQR2hUSEFNVHRDdC1ZTjZoaS1yTXhmakpFT3lwRHN2WDBNU2FHVEJuNlFGVEJzNVd3cFhnX3FKbW5UMnA3V1dNV3lhUm1VRGlRU1RZb2c?oc=5",
+    "source": "Yahoo!ニュース（Google News RSS）",
+    "affiliate": {
+      "id": "muji_chai",
+      "title": "無印良品 おうちで味わうカフェメニュー マサラチャイ 170g",
+      "desc": "お湯や温めた牛乳に溶かすだけでスパイスの香りとミルクのコクが広がる、無印良品の定番人気マサラチャイ。",
+      "img": "https://m.media-amazon.com/images/I/71Awe-xiO+L._AC_SL1500_.jpg",
+      "cite": "画像引用：Amazon.co.jp 商品ページ",
+      "amazon": "https://www.amazon.co.jp/dp/B0HMZL887Y",
+      "rakuten": "https://item.rakuten.co.jp/united-shop01/un0hmzl887y/"
+    }
+  },
+  {
     "id": "rss-4-92d51a8e",
     "date": "2026.12.17",
     "category": "チェーン・メーカー",
@@ -617,6 +638,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-neeli-titri-84920619",
+    "date": "2026.07.17",
+    "category": "新店舗",
+    "area": "全国・東京",
+    "thumb": "hero-nb",
+    "title": "南京町の路地に、チャイスタンド『NEELI TITRI』ができてる。新しい“違和感”を楽しめるチャイ - 神戸ジャーナル",
+    "summary": "神戸ジャーナルが2026.07.17に公開した「新店舗」カテゴリのチャイ関連トピックです。記事では「南京町の路地に、チャイスタンド『NEELI TITRI』ができてる。新しい“違和感”を楽しめるチャイ」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\n神戸ジャーナルより2026.07.17付で公開された「南京町の路地に、チャイスタンド『NEELI TITRI』ができてる。新しい“違和感”を楽しめるチャイ」に関するニュースです（カテゴリ：新店舗）。\n\n【掲載情報】\n・配信元：神戸ジャーナル\n・公開日：2026.07.17\n・カテゴリ：新店舗\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiXkFVX3lxTE1abGhnTjZ0Uzh4Z1lLQ2U1U1FQemJadXNFWnBzNWI0c0NnZnBnZkM2LTZieVUxVWxiWWNDa3I5c0Y2UzdrT0xZeTBQcjFYVHdxXzBSYjMzRzlPSzkzalE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1abGhnTjZ0Uzh4Z1lLQ2U1U1FQemJadXNFWnBzNWI0c0NnZnBnZkM2LTZieVUxVWxiWWNDa3I5c0Y2UzdrT0xZeTBQcjFYVHdxXzBSYjMzRzlPSzkzalE?oc=5",
+    "source": "神戸ジャーナル（Google News RSS）",
+    "affiliate": {
+      "id": "assam_ctc",
+      "title": "神戸スパイス アッサムCTC 紅茶 茶葉＆チャイマサラ",
+      "desc": "濃厚なミルクに負けないインド産アッサムCTC茶葉。鍋で短時間煮出すだけで専門店のようなコクが出せます。",
+      "img": "https://tshop.r10s.jp/kobe-spice/cabinet/05573078/imgrc0069512987.jpg?fitin=500:500",
+      "cite": "画像引用：神戸スパイス（楽天市場公式商品画像）",
+      "amazon": "https://www.amazon.co.jp/dp/B0967ZLVYK",
+      "rakuten": "https://item.rakuten.co.jp/kobe-spice/10001366/"
+    }
+  },
+  {
     "id": "rss-502c7f59-502c7f59",
     "date": "2026.07.16",
     "category": "新店舗",
@@ -1097,4 +1139,4 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.19 10:05 JST", "totalNews": 52};
+window.chaiMeta = {"updatedAt": "2026.12.20 09:37 JST", "totalNews": 54};
