@@ -27,6 +27,10 @@
 - [チャイ作りの道具・ミルクパン選び](https://chaitimes.github.io/guides/milk-pan-pot-guide.html): おうちチャイが劇的に美味しく・洗いやすくなる片手ミルクパン、細かい茶こし（ストレーナー）、スパイスを潰すすり鉢の選び方を解説。
 - [アーユルヴェーダ体質別チャイ診断](https://chaitimes.github.io/guides/ayurveda-chai-dosha.html): インドの伝統医学アーユルヴェーダの3ドーシャ（ヴァータ・ピッタ・カパ）の考え方に基づき、その日の体調・気分に合わせたチャイのスパイス選びを整理。
 - [おうちチャイの1杯あたりコスパ比較](https://chaitimes.github.io/guides/home-chai-cost.html): カフェで飲むチャイ（550〜750円）と、市販パウダー・濃縮ベース・本格手作りチャイの1杯あたりのコスト目安を比較整理しました。
+- [チャイシロップ・濃縮ベース比較](https://chaitimes.github.io/guides/chai-syrup-guide.html): 牛乳やオーツミルクで割るだけで本格スパイスチャイが作れる濃縮チャイシロップの選び方を徹底解説。甘さ・無糖・スパイス感の違いとホット／アイス／炭酸割りの楽しみ方を整理。
+- [無印良品・カルディのチャイ比較](https://chaitimes.github.io/guides/muji-kaldi-chai-guide.html): 店頭や通販で手軽に買える無印良品とカルディ（および市販定番ブランド）のチャイの特徴を比較。粉末インスタント・ティーバッグ・シロップの選び方とスパイス足しアレンジを紹介。
+- [スティッキーチャイ（プラナチャイ）](https://chaitimes.github.io/guides/sticky-chai-guide.html): メルボルン発のカフェ文化から広まったスティッキーチャイ（蜂蜜×ホールスパイス×茶葉）の特徴を解説。通常のマサラチャイとの違い、プラナチャイの基本的な淹れ方と保存のコツ。
+- [ホールスパイスの買い方・保存法](https://chaitimes.github.io/guides/chai-spice-starter-guide.html): 自宅でおうちチャイを始めるときに最初に揃えるべき基本ホールスパイス4種（カルダモン・シナモン・クローブ・生姜）の選び方、パウダーとの違い、香りが長持ちする保存方法を解説。
 
 ## 都道府県別チャイ専門店ガイド
 - [東京都のチャイ専門店](https://chaitimes.github.io/area/tokyo.html)
