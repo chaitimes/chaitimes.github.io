@@ -76,10 +76,10 @@ def generate() -> Dict[str, str]:
 
     now_str = datetime.now(JST).strftime("%Y.%m.%d %H:%M JST")
     lead_clean_title, lead_pub = fetch_news_rss.split_title_and_source(lead["title"], "")
-    lead_url = f"{SITE_URL}#news/{lead['id']}"
+    lead_url = f"{SITE_URL}news/{re.sub(r'[^a-zA-Z0-9_-]', '-', str(lead['id'])).strip('-')}.html"
     shop_pref = (shop.get("pref") or {}).get("value", "東京都")
     shop_station = (shop.get("station") or {}).get("value", "")
-    shop_url = f"{SITE_URL}#shop-page/{shop['id']}"
+    shop_url = f"{SITE_URL}shops/{re.sub(r'[^a-zA-Z0-9_-]', '-', str(shop['id'])).strip('-')}.html"
     aff_amz = with_amazon_tag(aff.get("amazon", ""))
 
     # X Post 1: Latest News
@@ -118,7 +118,7 @@ def generate() -> Dict[str, str]:
 {aff.get('title', '')}
 {aff.get('desc', '')}
 
-最新ニュースと全国23店舗の詳細はプロフィールのリンク（CHAI TIMES）からチェックできます。
+最新ニュースと全国{len(shops)}店舗の詳細はプロフィールのリンク（CHAI TIMES）からチェックできます。
 {SITE_URL}
 
 #チャイ #マサラチャイ #チャイ専門店 #おうちチャイ #スパイスチャイ #チャイ好き #CHAITIMES"""
@@ -247,7 +247,7 @@ def generate() -> Dict[str, str]:
         <p class="sub">{html.escape(shop_ov)}</p>
         <p class="sub" style="font-size:12px;color:#5a4334;">住所：{html.escape(shop_pref + shop['address']['value'])}</p>
       </div>
-      <div class="foot">全国23店舗のチャイ専門店ガイドに掲載中</div>
+      <div class="foot">全国{len(shops)}店舗のチャイ専門店ガイドに掲載中</div>
     </div>
 
     <div class="card">
