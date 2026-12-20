@@ -7,7 +7,7 @@
       "version": 1,
       "parameters": {},
       "mapper": {
-        "url": "https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/feed_ig.xml",
+        "url": "https://chaitimes.github.io/feed_ig.xml",
         "maxResults": 1
       },
       "metadata": {

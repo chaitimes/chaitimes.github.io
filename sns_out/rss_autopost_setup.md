@@ -4,9 +4,9 @@
 
 すでにサイト側から以下の **Nano Banana 自撮り風写真付き RSS フィード** が毎日 07:00 JST に自動配信される状態になっています：
 
-- **Instagram 用 RSS**：`https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/feed_ig.xml`
-- **X 用 RSS（140字最適化）**：`https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/feed_x.xml`
-- **共通 RSS**：`https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/feed.xml`
+- **Instagram 用 RSS**：`https://chaitimes.github.io/feed_ig.xml`
+- **X 用 RSS（140字最適化）**：`https://chaitimes.github.io/feed_x.xml`
+- **共通 RSS**：`https://chaitimes.github.io/feed.xml`
 
 ---
 
@@ -25,5 +25,5 @@
 ## 3. IFTTT を使う場合（スマホから3分で設定）
 1. `https://ifttt.com/join` に `tsumasns@gmail.com` で登録
 2. **Create → If This: RSS Feed (New feed item)**
-   - Feed URL に `https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/feed_x.xml` を入力
+   - Feed URL に `https://chaitimes.github.io/feed_x.xml` を入力
 3. **Then That: X (Post a tweet with image)** または **Buffer (Add to queue)** を選択して完了！
