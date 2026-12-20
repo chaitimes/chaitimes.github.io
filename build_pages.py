@@ -24,7 +24,7 @@ from urllib.parse import parse_qsl, quote, urlencode, urlparse, urlunparse
 import fetch_news_rss
 
 AMAZON_TAG = os.environ.get("AMAZON_TAG", "yangyang0217-22").strip()
-RAKUTEN_ID = os.environ.get("RAKUTEN_ID", "").strip()
+RAKUTEN_ID = os.environ.get("RAKUTEN_ID", "58de3b3d.ee744f08.58de3b49.0e859933").strip()
 
 GUIDE_AFF_MAP: Dict[str, List[str]] = {
     "masala-chai-recipe": ["assam_ctc", "spice_set"],
@@ -58,7 +58,7 @@ def build_aff_url(raw_url: str, platform: str = "") -> str:
         return urlunparse(parsed._replace(query=urlencode(qs)))
     if is_rak and RAKUTEN_ID and "hb.afl.rakuten.co.jp" not in raw_url.lower():
         enc = quote(raw_url, safe="")
-        return f"https://hb.afl.rakuten.co.jp/hgc/{quote(RAKUTEN_ID, safe='')}/?pc={enc}&m={enc}"
+        return f"https://hb.afl.rakuten.co.jp/ichiba/{quote(RAKUTEN_ID, safe='')}/?pc={enc}&m={enc}"
     return raw_url
 
 
@@ -782,6 +782,7 @@ def render_shell(
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}visual.css">
+<script src="{prefix}analytics_config.js" defer></script>
 {page_css()}
 </head>
 <body>
