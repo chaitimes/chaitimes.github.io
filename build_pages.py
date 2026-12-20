@@ -981,6 +981,7 @@ def generate_shop_pages(
                     "@type": "CafeOrCoffeeShop",
                     "name": name,
                     "url": canon,
+                    "image": f"{site_url}/shop-kuramae.jpg",
                     "address": {
                         "@type": "PostalAddress",
                         "addressRegion": pref,
@@ -1189,9 +1190,16 @@ def generate_guide_pages(site_url: str, today: str) -> List[Tuple[str, str, str,
                 "@type": "Article",
                 "headline": g["title"],
                 "description": g["description"],
+                "image": [f"{site_url}/recipe-hero.jpg"],
+                "datePublished": "2026-12-13",
                 "dateModified": today,
-                "author": {"@type": "Organization", "name": "CHAI TIMES編集部"},
-                "publisher": {"@type": "Organization", "name": "CHAI TIMES編集部"},
+                "inLanguage": "ja",
+                "author": {"@type": "Organization", "name": "CHAI TIMES編集部", "url": f"{site_url}/"},
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "CHAI TIMES編集部",
+                    "logo": {"@type": "ImageObject", "url": f"{site_url}/hero-main.jpg"},
+                },
                 "mainEntityOfPage": canon,
             },
         ]
@@ -1201,6 +1209,15 @@ def generate_guide_pages(site_url: str, today: str) -> List[Tuple[str, str, str,
         guide_aff_keys = GUIDE_AFF_MAP.get(g["slug"], ["assam_ctc", "spice_set"])
         guide_aff_items = [fetch_news_rss.AFFILIATE_CATALOG[k] for k in guide_aff_keys if k in fetch_news_rss.AFFILIATE_CATALOG]
         guide_aff_html = render_aff_section(guide_aff_items, "この記事とあわせてチェックしたいチャイアイテム（PR）")
+
+        g_idx = next((i for i, x in enumerate(GUIDES) if x["slug"] == g["slug"]), 0)
+        rel_guides = [GUIDES[(g_idx + offset) % len(GUIDES)] for offset in (1, 2, 3) if GUIDES[(g_idx + offset) % len(GUIDES)]["slug"] != g["slug"]]
+        rel_guides_html = "".join(
+            f'<a class="seo-mini-card" href="{rg["slug"]}.html">'
+            f'<strong>{esc(rg["short_title"])}</strong>'
+            f'<span>{esc(rg["description"][:68])}…</span></a>'
+            for rg in rel_guides
+        )
 
         body = f"""
 <article>
@@ -1213,6 +1230,10 @@ def generate_guide_pages(site_url: str, today: str) -> List[Tuple[str, str, str,
   {sec_html}
   {guide_aff_html}
   {faq_html}
+  <section class="seo-card">
+    <h2>あわせて読みたい特集ガイド</h2>
+    <div class="seo-grid">{rel_guides_html}</div>
+  </section>
 </article>
 """
         html_doc = render_shell(
@@ -1326,6 +1347,7 @@ def generate_news_pages(
         if not re.match(r"^\d{4}-\d{2}-\d{2}$", iso_date) or iso_date > today:
             iso_date = today
 
+        seo_title_body = clean_t if len(clean_t) <= 50 else clean_t[:49].rstrip() + "…"
         ld = {
             "@context": "https://schema.org",
             "@graph": [
@@ -1333,17 +1355,23 @@ def generate_news_pages(
                 {
                     "@type": "NewsArticle",
                     "headline": clean_t,
+                    "image": [f"{site_url}/hero-main.jpg"],
                     "datePublished": iso_date,
                     "dateModified": iso_date,
+                    "inLanguage": "ja",
                     "description": desc,
-                    "author": {"@type": "Organization", "name": "CHAI TIMES編集部"},
-                    "publisher": {"@type": "Organization", "name": "CHAI TIMES編集部"},
+                    "author": {"@type": "Organization", "name": "CHAI TIMES編集部", "url": f"{site_url}/"},
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": "CHAI TIMES編集部",
+                        "logo": {"@type": "ImageObject", "url": f"{site_url}/hero-main.jpg"},
+                    },
                     "mainEntityOfPage": canon,
                 },
             ],
         }
         html_doc = render_shell(
-            title=f"{clean_t} | CHAI TIMES",
+            title=f"{seo_title_body} | CHAI TIMES",
             description=desc,
             canonical_url=canon,
             og_image=f"{site_url}/hero-main.jpg",
@@ -1412,7 +1440,10 @@ def generate_station_pages(
         pref = val(items[0].get("pref")) or "東京都"
         canon = f"{site_url}/station/{slug}.html"
         title = f"{st}のチャイ専門店・おすすめカフェまとめ（{len(items)}選）｜CHAI TIMES"
-        desc = f"{st}駅周辺（{pref}）で本格チャイが飲める人気専門店・カフェ{len(items)}店舗を徹底整理。メニュー価格・住所・経路を比較。"
+        desc = (
+            f"{st}駅周辺（{pref}）で本格マサラチャイやスパイスチャイが飲める人気専門店・カフェ{len(items)}店舗を徹底整理。"
+            f"各店のメニュー・価格帯・住所・Googleマップ経路・関連するおうちチャイ情報までひと目で比較できます。"
+        )
 
         cards = ""
         item_list = []
