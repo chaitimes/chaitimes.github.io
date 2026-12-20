@@ -7,7 +7,7 @@
  */
 window.AFFILIATE_CONFIG = {
   amazonTag: 'yangyang0217-22', // AmazonアソシエイトID
-  rakutenId: ''  // 例: '12345678.abcdef01.12345678.abcdef01'
+  rakutenId: '58de3b3d.ee744f08.58de3b49.0e859933' // 楽天アフィリエイトID
 };
 
 window.SNS_CONFIG = {
@@ -186,7 +186,7 @@ window.buildAffiliateUrl = function buildAffiliateUrl(rawUrl, platform) {
     if (!rid) return rawUrl;
     if (/^https?:\/\/hb\.afl\.rakuten\.co\.jp\//i.test(rawUrl)) return rawUrl;
     const enc = encodeURIComponent(rawUrl);
-    return `https://hb.afl.rakuten.co.jp/hgc/${encodeURIComponent(rid)}/?pc=${enc}&m=${enc}`;
+    return `https://hb.afl.rakuten.co.jp/ichiba/${encodeURIComponent(rid)}/?pc=${enc}&m=${enc}`;
   }
 
   return rawUrl;
