@@ -182,10 +182,12 @@ def main() -> int:
 
     if target_x:
         clean_title, _ = fetch_news_rss.split_title_and_source(target_x["title"], "")
+        import re as _re
+        x_slug = _re.sub(r"[^a-zA-Z0-9_-]", "-", str(target_x["id"])).strip("-")
         x_text = generate_sns_posts.format_x_post(
             "【今日のチャイニュース】",
             clean_title,
-            f"{SITE_URL}#news/{target_x['id']}",
+            f"{SITE_URL}news/{x_slug}.html",
             "#チャイ #CHAITIMES",
         )
         res_x = post_to_x(x_text, dry_run=args.dry_run)
@@ -197,12 +199,14 @@ def main() -> int:
         clean_title, pub = fetch_news_rss.split_title_and_source(target_ig["title"], "")
         aff = target_ig.get("affiliate") or {}
         ig_img = aff.get("img") if str(aff.get("img", "")).startswith("https://") else DEFAULT_IG_IMAGE
+        import re as _re
+        ig_slug = _re.sub(r"[^a-zA-Z0-9_-]", "-", str(target_ig["id"])).strip("-")
         ig_caption = (
             f"☕ {clean_title}（{pub}）\n\n"
             f"{target_ig.get('summary', '')}\n\n"
             f"おすすめアイテム：{aff.get('title', '')}\n"
             f"続きと全国のチャイ専門店ガイドはプロフィールのリンク（CHAI TIMES）へ。\n"
-            f"{SITE_URL}#news/{target_ig['id']}\n\n"
+            f"{SITE_URL}news/{ig_slug}.html\n\n"
             f"#チャイ #マサラチャイ #チャイ専門店 #おうちチャイ #CHAITIMES"
         )
         res_ig = post_to_instagram(ig_img, ig_caption, dry_run=args.dry_run)
