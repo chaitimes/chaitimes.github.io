@@ -1,5 +1,5 @@
 # CHAI TIMES SNS発信パック
-生成日時：2026.12.22 12:09 JST
+生成日時：2026.12.23 11:01 JST
 
 ---
 
@@ -16,10 +16,10 @@ https://chaitimes.github.io/news/milk-tea-service-harajuku-2026.html
 
 ### パターンB：全国のお店紹介
 ```text
-【全国のチャイのお店】Chai Lab.（チャイラボ）（宮城県・中野栄）
-仙台市宮城野区にあるスパイス研究家監修のチャイ・スパイスカフェ。本格スパイスを使ったマサラチャイ等を提供している。
+【全国のチャイのお店】COBACHI CHAI OSAKA（大阪府・中崎町）
+大阪・中崎町エリア（大阪市北区豊崎）にあるチャイ専門店。東京・蔵前のCOBACHI CHAIの大阪拠点としてクラフトチャイを展開している。
 
-https://chaitimes.github.io/shops/chailabsendai.html
+https://chaitimes.github.io/shops/cobachiosaka.html
 #チャイ専門店 #チャイ
 ```
 
@@ -37,14 +37,14 @@ https://www.amazon.co.jp/dp/B0967ZLVYK?tag=yangyang0217-22
 ## 2. Instagram フィード・リール用キャプション案
 
 ```text
-☕ 今日のチャイまとめ（2026/12/22）
+☕ 今日のチャイまとめ（2026/12/23）
 
 ① 最新ニュース
 MILK TEA SERVICE 原宿店 オープン予定（外部メディア）
 
 ② 今日のお店ピックアップ
-Chai Lab.（チャイラボ）（宮城県・中野栄）
-仙台市宮城野区にあるスパイス研究家監修のチャイ・スパイスカフェ。本格スパイスを使ったマサラチャイ等を提供している。
+COBACHI CHAI OSAKA（大阪府・中崎町）
+大阪・中崎町エリア（大阪市北区豊崎）にあるチャイ専門店。東京・蔵前のCOBACHI CHAIの大阪拠点としてクラフトチャイを展開している。
 
 ③ おうちで楽しむチャイ（PR）
 神戸スパイス アッサムCTC 紅茶 茶葉＆チャイマサラ
