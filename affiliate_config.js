@@ -12,8 +12,8 @@ window.AFFILIATE_CONFIG = {
 
 window.SNS_CONFIG = {
   siteUrl: 'https://chaitimes.github.io/',
-  xHandle: '',        // 例: 'chaitimes_jp'（@なし）
-  xUrl: '',           // 例: 'https://x.com/chaitimes_jp'
+  xHandle: 'chaitimes_jp',
+  xUrl: 'https://x.com/chaitimes_jp',
   instagramHandle: 'chaitimes',
   instagramUrl: 'https://www.instagram.com/chaitimes/'
 };
