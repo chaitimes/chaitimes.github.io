@@ -1096,6 +1096,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-4-24-cafe-4-15-100-the-m-84506cc0",
+    "date": "2021.04.22",
+    "category": "新店舗",
+    "area": "全国・東京",
+    "thumb": "p2",
+    "title": "中目黒にチャイの聖地が誕生！4/24(土）チャイ専門店Cafeモクシャチャイがグランドオープン！4月末まで毎日先着15名累計100名様にテイクアウトのチャイドリンク無料プレゼント！ | The Moksha Japan株式会社のプレスリリース - PR TIMES",
+    "summary": "PR TIMESが2021.04.22に公開した「新店舗」カテゴリのチャイ関連トピックです。記事では「中目黒にチャイの聖地が誕生！4/24(土）チャイ専門店Cafeモクシャチャイがグランドオープン！4月末まで毎日先着15名累計100名様にテイクアウトのチャイドリンク無料プレゼント！ | The Moksha Japan株式会社のプレスリリース」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nPR TIMESより2021.04.22付で公開された「中目黒にチャイの聖地が誕生！4/24(土）チャイ専門店Cafeモクシャチャイがグランドオープン！4月末まで毎日先着15名累計100名様にテイクアウトのチャイドリンク無料プレゼント！ | The Moksha Japan株式会社のプレスリリース」に関するニュースです（カテゴリ：新店舗）。\n\n【掲載情報】\n・配信元：PR TIMES\n・公開日：2021.04.22\n・カテゴリ：新店舗\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMia0FVX3lxTE5Ya3B6aldoaTNQT09qRk9jTGlxYjRWYm9ja0xiREp4SHMxTkZxeGZleUtmQUxDV3JwZGh5VG5POHRZZE5kSm5GUXA5LWd3RHpZWlNXMnhuYkFqN2NWYmRpbkY0RTR2RWlCM3Fz?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ya3B6aldoaTNQT09qRk9jTGlxYjRWYm9ja0xiREp4SHMxTkZxeGZleUtmQUxDV3JwZGh5VG5POHRZZE5kSm5GUXA5LWd3RHpZWlNXMnhuYkFqN2NWYmRpbkY0RTR2RWlCM3Fz?oc=5",
+    "source": "PR TIMES（Google News RSS）",
+    "affiliate": {
+      "id": "moksha_chai",
+      "title": "中目黒モクシャチャイ ロイヤルマサラチャイ＆レンジdeチャイ",
+      "desc": "中目黒の人気チャイ専門店「モクシャチャイ」公式ブレンド。電子レンジや鍋で専門店の味をそのまま再現できます。",
+      "img": "https://tshop.r10s.jp/mokshachai/cabinet/items/chai_50.jpg?fitin=500:500",
+      "cite": "画像引用：モクシャチャイ公式ショップ（楽天市場）",
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%82%AF%E3%82%B7%E3%83%A3%E3%83%81%E3%83%A3%E3%82%A4",
+      "rakuten": "https://item.rakuten.co.jp/mokshachai/10000001/"
+    }
+  },
+  {
     "id": "rss-093df40a-093df40a",
     "date": "2018.04.20",
     "category": "おうちチャイ",
@@ -1117,4 +1138,4 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.23 11:01 JST", "totalNews": 53};
+window.chaiMeta = {"updatedAt": "2026.12.24 11:19 JST", "totalNews": 54};
