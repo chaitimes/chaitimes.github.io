@@ -14,8 +14,8 @@ window.SNS_CONFIG = {
   siteUrl: 'https://chaitimes.github.io/',
   xHandle: 'chaitimes_jp',
   xUrl: 'https://x.com/chaitimes_jp',
-  instagramHandle: 'cahitimes',
-  instagramUrl: 'https://www.instagram.com/cahitimes/'
+  instagramHandle: 'chaitimes_jp',
+  instagramUrl: 'https://www.instagram.com/chaitimes_jp/'
 };
 
 /**
