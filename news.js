@@ -804,6 +804,27 @@ window.chaiNews = [
     }
   },
   {
+    "id": "rss-1a048852-1a048852",
+    "date": "2026.06.25",
+    "category": "イベント",
+    "area": "全国・東京",
+    "thumb": "p7",
+    "title": "手作りする「スパイスチャイ」＝渋谷にスパイスチャイとインドカレーパンの「スパイシア」 - シブヤ経済新聞",
+    "summary": "シブヤ経済新聞が2026.06.25に公開した「イベント」カテゴリのチャイ関連トピックです。記事では「手作りする「スパイスチャイ」＝渋谷にスパイスチャイとインドカレーパンの「スパイシア」」について報じています。詳細な内容や最新情報は配信元の元記事にて確認できます。",
+    "body": "【記事要点】\nシブヤ経済新聞より2026.06.25付で公開された「手作りする「スパイスチャイ」＝渋谷にスパイスチャイとインドカレーパンの「スパイシア」」に関するニュースです（カテゴリ：イベント）。\n\n【掲載情報】\n・配信元：シブヤ経済新聞\n・公開日：2026.06.25\n・カテゴリ：イベント\n\n【元記事のご案内】\n本記事はRSSフィードで配信された公開情報をもとに要点を整理しています。写真・価格・開催期間などの最新かつ詳細な情報は、以下の元記事URLよりご確認ください。\nhttps://news.google.com/rss/articles/CBMiVEFVX3lxTE9DMHRqSUFrQ1Fpc1lJYU9mY0daTzJBbXlpbktQTzlZQ0h4N0dOSUQwRWM1SDZKLXJQd3RTMVM1bWNqYTdWMURVWTFYLVk3am5WSEw1aw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DMHRqSUFrQ1Fpc1lJYU9mY0daTzJBbXlpbktQTzlZQ0h4N0dOSUQwRWM1SDZKLXJQd3RTMVM1bWNqYTdWMURVWTFYLVk3am5WSEw1aw?oc=5",
+    "source": "シブヤ経済新聞（Google News RSS）",
+    "affiliate": {
+      "id": "assort_chai",
+      "title": "本格スパイスチャイ 6種飲み比べセット／AHMAD TEA チャイスパイス",
+      "desc": "カルダモン・ジンジャー・マサラなど多彩なスパイス配合を自宅で飲み比べできるアソート＆定番ティーバッグ。",
+      "img": "https://tshop.r10s.jp/inspice/cabinet/sets/imgrc0107827397.jpg?fitin=500:500",
+      "cite": "画像引用：INSPICE（楽天市場公式商品画像）",
+      "amazon": "https://www.amazon.co.jp/dp/B07VTNMT6B",
+      "rakuten": "https://item.rakuten.co.jp/inspice/set-chai6/"
+    }
+  },
+  {
     "id": "rss-c46d1f04-c46d1f04",
     "date": "2026.05.26",
     "category": "イベント",
@@ -1180,4 +1201,4 @@ window.chaiNews = [
     }
   }
 ];
-window.chaiMeta = {"updatedAt": "2026.12.29 13:09 JST", "totalNews": 56};
+window.chaiMeta = {"updatedAt": "2026.12.30 11:32 JST", "totalNews": 57};

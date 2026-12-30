@@ -1,5 +1,5 @@
 # CHAI TIMES SNS発信パック
-生成日時：2026.12.29 13:09 JST
+生成日時：2026.12.30 11:32 JST
 
 ---
 
@@ -16,10 +16,10 @@ https://chaitimes.github.io/news/milk-tea-service-harajuku-2026.html
 
 ### パターンB：全国のお店紹介
 ```text
-【全国のチャイのお店】COBACHI CHAI（東京都・蔵前）
-台東区蔵前に店舗を構えるチャイ専門店。公式情報では linen・wool・silk・cotton の4種類のチャイが掲載されており、公式オンラ…
+【全国のチャイのお店】Single O Ryogoku（東京都・両国）
+墨田区亀沢（両国エリア）にあるカフェ。公式PDFメニューにてチャイラテ（730円 / 780円）の提供が確認されており、公式通販ではチャイラテ…
 
-https://chaitimes.github.io/shops/cobachi.html
+https://chaitimes.github.io/shops/single.html
 #チャイ専門店 #チャイ
 ```
 
@@ -37,14 +37,14 @@ https://www.amazon.co.jp/dp/B0967ZLVYK?tag=yangyang0217-22
 ## 2. Instagram フィード・リール用キャプション案
 
 ```text
-☕ 今日のチャイまとめ（2026/12/29）
+☕ 今日のチャイまとめ（2026/12/30）
 
 ① 最新ニュース
 MILK TEA SERVICE 原宿店 オープン予定（外部メディア）
 
 ② 今日のお店ピックアップ
-COBACHI CHAI（東京都・蔵前）
-台東区蔵前に店舗を構えるチャイ専門店。公式情報では linen・wool・silk・cotton の4種類のチャイが掲載されており、公式オンラインストアも展開している。
+Single O Ryogoku（東京都・両国）
+墨田区亀沢（両国エリア）にあるカフェ。公式PDFメニューにてチャイラテ（730円 / 780円）の提供が確認されており、公式通販ではチャイラテキットも取り扱っている。
 
 ③ おうちで楽しむチャイ（PR）
 神戸スパイス アッサムCTC 紅茶 茶葉＆チャイマサラ
