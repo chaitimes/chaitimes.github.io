@@ -10,9 +10,9 @@
 - **ユーザー名候補**：`@chaitimes_jp`（使用済みなら `@tokyo_chai_times` / `@chaitimes_tea`）
 - **自己紹介文（160字以内）**：
 ```text
-チャイの新店舗・チェーン新作・スイーツ・おうちチャイの最新ニュースと全国23店舗のチャイ専門店ガイドを毎日発信中☕✨ #チャイ #マサラチャイ
+チャイの新店舗・チェーン新作・スイーツ・おうちチャイの最新ニュースと全国33店舗のチャイ専門店ガイドを毎日発信中☕✨ #チャイ #マサラチャイ
 ```
-- **Webサイト**：`https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/`
+- **Webサイト**：`https://chaitimes.github.io/`
 
 ---
 
@@ -25,9 +25,9 @@
 ☕ チャイの最新ニュース＆全国のお店ガイド
 ・新店舗オープン / 大手チェーン新作
 ・おうちで本格チャイの茶葉・シロップ紹介
-👇 全ニュース＆全国23店舗マップはこちら
+👇 全ニュース＆全国33店舗マップはこちら
 ```
-- **Webサイト**：`https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/`
+- **Webサイト**：`https://chaitimes.github.io/`
 - **自動投稿のための切替**：「設定」→「アカウントの種類とツール」→「プロアカウント（クリエイター/ビジネス）に切り替える」→ Facebookページとリンク
 
 ---
@@ -37,14 +37,16 @@
 ### 方法A：GitHub Actions 直接API投稿（`post_to_sns.py` 稼働済み）
 X Developer Portal / Meta for Developers で取得したキーを GitHub Secrets に登録すると、毎日 07:00 JST に `daily-update.yml` が自動で X と Instagram に投稿します。
 ```bash
-gh secret set X_API_KEY --repo hiroyuki0217-lgtm/tokyo-chai-map
-gh secret set X_API_SECRET --repo hiroyuki0217-lgtm/tokyo-chai-map
-gh secret set X_ACCESS_TOKEN --repo hiroyuki0217-lgtm/tokyo-chai-map
-gh secret set X_ACCESS_SECRET --repo hiroyuki0217-lgtm/tokyo-chai-map
-gh secret set IG_USER_ID --repo hiroyuki0217-lgtm/tokyo-chai-map
-gh secret set IG_ACCESS_TOKEN --repo hiroyuki0217-lgtm/tokyo-chai-map
+gh secret set X_API_KEY --repo chaitimes/chaitimes.github.io
+gh secret set X_API_SECRET --repo chaitimes/chaitimes.github.io
+gh secret set X_ACCESS_TOKEN --repo chaitimes/chaitimes.github.io
+gh secret set X_ACCESS_SECRET --repo chaitimes/chaitimes.github.io
+gh secret set IG_USER_ID --repo chaitimes/chaitimes.github.io
+gh secret set IG_ACCESS_TOKEN --repo chaitimes/chaitimes.github.io
 ```
 
 ### 方法B：RSS連携サービス（Buffer / Make / IFTTT 等・開発者登録不要）
 サイトが標準 RSS 2.0 フィードを配信しているため、アカウント作成後すぐに以下の URL を登録するだけで自動投稿が動きます：
-- **RSSフィードURL**：`https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/feed.xml`
+- **RSSフィードURL**：`https://chaitimes.github.io/feed.xml`
+- **X 用 RSS**：`https://chaitimes.github.io/feed_x.xml`
+- **Instagram 用 RSS**：`https://chaitimes.github.io/feed_ig.xml`
