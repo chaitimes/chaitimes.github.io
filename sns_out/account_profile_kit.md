@@ -19,7 +19,7 @@
 ## 2. Instagram 推奨プロフィール設定（プロアカウント推奨）
 - **新規登録URL**：`https://www.instagram.com/accounts/emailsignup/`
 - **名前**：`CHAI TIMES｜チャイ専門ニュース＆お店ガイド`
-- **ユーザーネーム候補**：`chaitimes_jp`（使用済みなら `chaitimes_official`）
+- **ユーザーネーム**：`chaitimes_official`（設定済み：`https://www.instagram.com/chaitimes_official/`）
 - **自己紹介文（150字以内）**：
 ```text
 ☕ チャイの最新ニュース＆全国のお店ガイド
