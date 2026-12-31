@@ -1202,6 +1202,7 @@ def generate_area_pages(
   <h2>都道府県から探す</h2>
   <div class="seo-grid">{index_cards}</div>
 </section>
+{render_aff_section([fetch_news_rss.AFFILIATE_CATALOG[k] for k in ("assam_ctc", "prana_chai") if k in fetch_news_rss.AFFILIATE_CATALOG], "おうちでも専門店の味を楽しむ（PR）")}
 """,
     )
     (out_dir / "index.html").write_text(idx_html, encoding="utf-8")
@@ -1241,6 +1242,7 @@ def generate_area_pages(
   <h2>掲載店舗一覧</h2>
   <div class="seo-grid">{cards}</div>
 </section>
+{render_aff_section([fetch_news_rss.AFFILIATE_CATALOG[k] for k in ("assam_ctc", "prana_chai") if k in fetch_news_rss.AFFILIATE_CATALOG], "おうちでも専門店の味を楽しむ（PR）")}
 """
         ld = {
             "@context": "https://schema.org",
